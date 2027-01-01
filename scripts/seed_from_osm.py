@@ -55,6 +55,27 @@ def overpass(query: str) -> dict:
     raise SystemExit(f"Overpass non raggiungibile: {last}")
 
 
+PORTAL_FILE = ROOT / "data" / "cai-portale.json"
+SAME_HUT_M = 300
+
+
+def portal_points() -> list[tuple[float, float]]:
+    """Posizioni delle strutture del portale CAI: un rifugio vicino a una di queste è già coperto dal portale."""
+    if not PORTAL_FILE.exists():
+        return []
+    return [(r["lat"], r["lon"]) for r in json.loads(PORTAL_FILE.read_text("utf-8")).get("rifugi", [])
+            if isinstance(r.get("lat"), (int, float)) and isinstance(r.get("lon"), (int, float))]
+
+
+def near_portal(lat, lon, points: list[tuple[float, float]]) -> bool:
+    if lat is None or lon is None:
+        return False
+    import math
+    k = math.cos(math.radians(lat))
+    return any(6371000 * math.hypot(math.radians(plat - lat), math.radians(plon - lon) * k) < SAME_HUT_M
+               for plat, plon in points)
+
+
 def safe_url(u: str | None) -> str | None:
     if not u:
         return None
@@ -67,6 +88,7 @@ def safe_url(u: str | None) -> str | None:
 
 def main(bboxes: list[str]) -> None:  # bboxes: riquadri o codici di paese
     huts = json.loads(HUTS_FILE.read_text("utf-8")) if HUTS_FILE.exists() else []
+    portal = portal_points()
     seen: set[str] = set()
     boxes: list[tuple[float, float, float, float]] = []
     whole_country = False
@@ -99,6 +121,8 @@ def main(bboxes: list[str]) -> None:  # bboxes: riquadri o codici di paese
             seen.add(osm)
             lat = el.get("lat", (el.get("center") or {}).get("lat"))
             lon = el.get("lon", (el.get("center") or {}).get("lon"))
+            if osm not in by_osm and near_portal(lat, lon, portal):
+                continue  # già nel portale CAI
             if osm in by_osm:
                 if lat is not None:
                     by_osm[osm].update(lat=round(lat, 5), lon=round(lon, 5))
@@ -123,7 +147,7 @@ def main(bboxes: list[str]) -> None:  # bboxes: riquadri o codici di paese
         lat, lon = h.get("lat"), h.get("lon")
         return lat is not None and any(s <= lat <= n and w <= lon <= e for s, w, n, e in boxes)
 
-    huts = [h for h in huts if h.get("manuale") or not h.get("osm") or h["osm"] in seen or not covered(h)]
+    huts = [h for h in huts if h.get("manuale") or h.get("fonte") == "cai" or not h.get("osm") or h["osm"] in seen or not covered(h)]
     removed = before - len(huts)
     huts.sort(key=lambda h: h.get("nome", "").lower())
     HUTS_FILE.parent.mkdir(parents=True, exist_ok=True)

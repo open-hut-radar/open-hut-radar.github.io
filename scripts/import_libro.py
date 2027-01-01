@@ -25,7 +25,7 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from seed_from_osm import overpass, safe_url  # noqa: E402
+from seed_from_osm import near_portal, overpass, portal_points, safe_url  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOK_FILE = ROOT / "data" / "libro-cai.txt"
@@ -235,6 +235,7 @@ def main() -> None:
     by_osm = {h.get("osm"): h for h in huts if h.get("osm")}
 
     report, added = [], 0
+    portal = portal_points()
     for r in results:
         hut = r["hut"]
         tags = hut["tags"] if hut else {}
@@ -253,6 +254,9 @@ def main() -> None:
         if not hut or r["esito"] not in ("sicuro", "forzato"):
             continue
         h = by_osm.get(hut["osm"])
+        if h is None and near_portal(hut["lat"], hut["lon"], portal):
+            entry["nel_portale_cai"] = True  # c'è già la scheda ufficiale: niente doppione
+            continue
         if h is None:
             h = {"id": hut["osm"].replace("/", "-"), "osm": hut["osm"], "nome": tags.get("name") or r["nome"],
                  "url": site, "gestore": entry["gestore"], "lat": hut["lat"], "lon": hut["lon"], "fonte": "libro"}

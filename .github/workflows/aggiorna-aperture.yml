@@ -24,6 +24,10 @@ jobs:
         with:
           persist-credentials: false   # il token GitHub non resta nel repository durante lo script
 
+      - name: Aggiorna le strutture dal portale rifugi CAI
+        continue-on-error: true   # se il portale non risponde si usano i dati della settimana prima
+        run: python3 scripts/seed_from_cai.py
+
       - name: Leggi i siti ed estrai le date
         run: python3 scripts/update_hours.py
 
