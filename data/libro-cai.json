@@ -40,7 +40,10 @@
       "pagina": 102,
       "regione": "Valle d'Aosta",
       "nome": "Francesco Chiarella - Amiante",
-      "esito": "non_trovato"
+      "esito": "non_trovato",
+      "simili": [
+        "Rifugio Franco Chiarella all'Amianthe"
+      ]
     },
     {
       "pagina": 88,
@@ -162,8 +165,8 @@
       "lat": 45.80058,
       "lon": 6.93089,
       "alternative": [
-        "Capanna Quintino Sella ai Rochers",
-        "Rifugio Quintino Sella al Felik"
+        "Rifugio Quintino Sella al Felik",
+        "Capanna Quintino Sella ai Rochers"
       ]
     },
     {
@@ -212,16 +215,13 @@
       "pagina": 103,
       "regione": "Valle d'Aosta",
       "nome": "Vittorio Emanuele II",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/58526794",
       "osm_nome": "Rifugio Vittorio Emanuele II Nuovo",
       "gestore": "CAI Sezione di Torino",
       "sito": "https://www.rifugiovittorioemanuele.com",
       "lat": 45.51267,
-      "lon": 7.22961,
-      "alternative": [
-        "Rifugio Vittorio Emanuele II Vecchio"
-      ]
+      "lon": 7.22961
     },
     {
       "pagina": 178,
@@ -386,16 +386,13 @@
       "pagina": 193,
       "regione": "Piemonte",
       "nome": "Boffalora - Paolo Majerna",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "node/12179754462",
       "osm_nome": "Rifugio G.P. Majerna",
       "gestore": "CAI Sezione di Boffalora sopra Ticino",
       "sito": "https://organizzazione.cai.it/sez-boffalora-sopra-ticino/rifugio/",
       "lat": 45.91933,
-      "lon": 8.06261,
-      "alternative": [
-        "Rifugio G.P. Majerna"
-      ]
+      "lon": 8.06261
     },
     {
       "pagina": 182,
@@ -413,17 +410,13 @@
       "pagina": 129,
       "regione": "Piemonte",
       "nome": "Lorenzo Bozano",
-      "esito": "da_verificare",
-      "osm": "node/411844465",
+      "esito": "sicuro",
+      "osm": "way/152010654",
       "osm_nome": "Rifugio Bozano",
-      "gestore": "",
-      "sito": null,
-      "lat": 44.1844,
-      "lon": 7.2693,
-      "alternative": [
-        "Rifugio Bozano",
-        "Rifugio Lorenzo Nicola"
-      ]
+      "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
+      "sito": "https://www.rifugiobozano.it/",
+      "lat": 44.18536,
+      "lon": 7.29367
     },
     {
       "pagina": 177,
@@ -675,16 +668,13 @@
       "pagina": 180,
       "regione": "Piemonte",
       "nome": "Antonio Fantoli",
-      "esito": "da_verificare",
-      "osm": "node/5626722258",
-      "osm_nome": "Rifugio Fantoli",
-      "gestore": "Club Alpino Italiano Sezione di Pallanza",
-      "sito": null,
-      "lat": 45.98499,
-      "lon": 8.46196,
-      "alternative": [
-        "Rifugio CAI Fantoli"
-      ]
+      "esito": "sicuro",
+      "osm": "way/152004021",
+      "osm_nome": "Rifugio CAI Fantoli",
+      "gestore": "CAI Pallanza",
+      "sito": "https://www.rifugiofantoli.it/",
+      "lat": 45.98513,
+      "lon": 8.46202
     },
     {
       "pagina": 116,
@@ -726,16 +716,13 @@
       "pagina": 112,
       "regione": "Piemonte",
       "nome": "Gardetta",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151776547",
       "osm_nome": "Rifugio Gardetta",
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiogardetta.it/",
       "lat": 44.40923,
-      "lon": 7.01217,
-      "alternative": [
-        "Rifugio della Gardetta"
-      ]
+      "lon": 7.01217
     },
     {
       "pagina": 113,
@@ -885,16 +872,13 @@
       "pagina": 172,
       "regione": "Piemonte",
       "nome": "Maria Luisa",
-      "esito": "da_verificare",
-      "osm": "node/3091611084",
+      "esito": "sicuro",
+      "osm": "way/152004899",
       "osm_nome": "Rifugio Maria Luisa",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.43498,
-      "lon": 8.42828,
-      "alternative": [
-        "Rifugio Maria Luisa"
-      ]
+      "gestore": "CAI Sezione di Busto Arsizio",
+      "sito": "http://www.rifugiomarialuisa.it/",
+      "lat": 46.43471,
+      "lon": 8.42793
     },
     {
       "pagina": 152,
@@ -912,17 +896,13 @@
       "pagina": 134,
       "regione": "Piemonte",
       "nome": "Guglielmo Migliorero",
-      "esito": "da_verificare",
-      "osm": "node/12945303925",
+      "esito": "sicuro",
+      "osm": "way/152014504",
       "osm_nome": "Rifugio Guglielmo Migliorero",
-      "gestore": "",
-      "sito": null,
-      "lat": 44.28283,
-      "lon": 7.01903,
-      "alternative": [
-        "Rifugio Guglielmo Migliorero",
-        "Rifugio Guglielmo Jervis"
-      ]
+      "gestore": "Club Alpino Italiano sezione Fossano",
+      "sito": "https://www.caifossano.it/migliorero/",
+      "lat": 44.28285,
+      "lon": 7.01909
     },
     {
       "pagina": 123,
@@ -940,16 +920,13 @@
       "pagina": 108,
       "regione": "Piemonte",
       "nome": "Monte Barone",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/531224184",
       "osm_nome": "Rifugio Monte Barone",
       "gestore": "",
       "sito": null,
       "lat": 45.72806,
-      "lon": 8.16171,
-      "alternative": [
-        "Rifugio Monte Barone"
-      ]
+      "lon": 8.16171
     },
     {
       "pagina": 111,
@@ -991,13 +968,7 @@
       "pagina": 176,
       "regione": "Piemonte",
       "nome": "Gaspare Oberto - Paolo Maroli",
-      "esito": "forzato",
-      "osm": "node/9427942453",
-      "osm_nome": "Rifugio Gaspare Oberto e Paolo Maroli",
-      "gestore": "Club Alpino Italiano sezione di Macugnaga",
-      "sito": null,
-      "lat": 45.99651,
-      "lon": 7.97883
+      "esito": "forzato_non_trovato"
     },
     {
       "pagina": 188,
@@ -1141,17 +1112,13 @@
       "pagina": 138,
       "regione": "Piemonte",
       "nome": "Camillo Scarfiotti",
-      "esito": "da_verificare",
-      "osm": "node/8661723700",
+      "esito": "sicuro",
+      "osm": "way/151782165",
       "osm_nome": "Rifugio Scarfiotti",
       "gestore": "",
       "sito": "http://www.rifugioscarfiotti.com",
-      "lat": 45.13257,
-      "lon": 6.80188,
-      "alternative": [
-        "Rifugio Scarfiotti",
-        "Bivacco San Camillo"
-      ]
+      "lat": 45.13253,
+      "lon": 6.80186
     },
     {
       "pagina": 115,
@@ -1391,32 +1358,25 @@
       "pagina": 226,
       "regione": "Trentino-Alto Adige",
       "nome": "Altissimo - Damiano Chiesa",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/60442163",
       "osm_nome": "Rifugio Altissimo \"Damiano Chiesa\"",
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 45.81038,
-      "lon": 10.89038,
-      "alternative": [
-        "Rifugio Altissimo",
-        "Rifugio Croz dell'Altissimo"
-      ]
+      "lon": 10.89038
     },
     {
       "pagina": 234,
       "regione": "Trentino-Alto Adige",
       "nome": "Antermoia",
-      "esito": "da_verificare",
-      "osm": "node/929126466",
+      "esito": "sicuro",
+      "osm": "way/74495656",
       "osm_nome": "Rifugio Antermoia",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.47711,
-      "lon": 11.66383,
-      "alternative": [
-        "Rifugio Antermoia"
-      ]
+      "gestore": "Società degli Alpinisti Tridentini",
+      "sito": "https://www.rifugioantermoia.com/",
+      "lat": 46.47705,
+      "lon": 11.66394
     },
     {
       "pagina": 227,
@@ -1434,16 +1394,13 @@
       "pagina": 258,
       "regione": "Trentino-Alto Adige",
       "nome": "Bindesi - Pino Prati",
-      "esito": "da_verificare",
-      "osm": "node/762889129",
-      "osm_nome": "Rif. Bindesi Pino Prati",
-      "gestore": "",
+      "esito": "sicuro",
+      "osm": "way/118394979",
+      "osm_nome": "Rifugio Bindesi - Pino Prati",
+      "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
-      "lat": 46.03632,
-      "lon": 11.15426,
-      "alternative": [
-        "Rifugio Bindesi - Pino Prati"
-      ]
+      "lat": 46.03617,
+      "lon": 11.15394
     },
     {
       "pagina": 247,
@@ -1497,22 +1454,22 @@
       "pagina": 221,
       "regione": "Trentino-Alto Adige",
       "nome": "Umberto Canziani",
-      "esito": "non_trovato"
+      "esito": "non_trovato",
+      "simili": [
+        "Höchsterhütte am Grünsee - Rifugio Canziani al Lago Verde"
+      ]
     },
     {
       "pagina": 238,
       "regione": "Trentino-Alto Adige",
       "nome": "Carè Alto - Dante Ongari",
-      "esito": "da_verificare",
-      "osm": "node/919133272",
+      "esito": "sicuro",
+      "osm": "way/62030411",
       "osm_nome": "Rifugio Carè Alto",
-      "gestore": "SAT",
-      "sito": null,
-      "lat": 46.10752,
-      "lon": 10.62592,
-      "alternative": [
-        "Rifugio Carè Alto"
-      ]
+      "gestore": "Società degli Alpinisti Tridentini",
+      "sito": "http://www.carealto.it/",
+      "lat": 46.10765,
+      "lon": 10.6261
     },
     {
       "pagina": 230,
@@ -1590,13 +1547,7 @@
       "pagina": 211,
       "regione": "Trentino-Alto Adige",
       "nome": "Città di Bressanone alla Plose",
-      "esito": "forzato",
-      "osm": "node/439594940",
-      "osm_nome": "Plosehütte - Rifugio Plose",
-      "gestore": "",
-      "sito": "https://www.plosehuette.com/",
-      "lat": 46.69499,
-      "lon": 11.73217
+      "esito": "forzato_non_trovato"
     },
     {
       "pagina": 208,
@@ -1614,13 +1565,7 @@
       "pagina": 210,
       "regione": "Trentino-Alto Adige",
       "nome": "Cremona",
-      "esito": "forzato",
-      "osm": "node/9917807793",
-      "osm_nome": "Magdeburger Hütte - Rif. Cremona alla Stua",
-      "gestore": "Frida Lanthaler",
-      "sito": "https://www.magdeburger.13h.de/",
-      "lat": 46.97357,
-      "lon": 11.28417
+      "esito": "forzato_non_trovato"
     },
     {
       "pagina": 248,
@@ -1692,17 +1637,13 @@
       "pagina": 244,
       "regione": "Trentino-Alto Adige",
       "nome": "Maria e Alberto ai Brentei",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/38612573",
       "osm_nome": "Rifugio Maria e Alberto al Brentei",
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiobrentei.it",
       "lat": 46.17524,
-      "lon": 10.87603,
-      "alternative": [
-        "Rifugio ai Brentei",
-        "Rifugio ai Brentei"
-      ]
+      "lon": 10.87603
     },
     {
       "pagina": 255,
@@ -1714,16 +1655,13 @@
       "pagina": 241,
       "regione": "Trentino-Alto Adige",
       "nome": "Monzoni - Torquato Taramelli",
-      "esito": "da_verificare",
-      "osm": "node/3667759489",
+      "esito": "sicuro",
+      "osm": "way/122374780",
       "osm_nome": "Rifugio Taramelli",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.3945,
-      "lon": 11.74053,
-      "alternative": [
-        "Rifugio Taramelli"
-      ]
+      "gestore": "Società degli Alpinisti Tridentini",
+      "sito": "https://www.rifugiotaramelli.it/",
+      "lat": 46.39462,
+      "lon": 11.74031
     },
     {
       "pagina": 220,
@@ -1897,16 +1835,13 @@
       "pagina": 250,
       "regione": "Trentino-Alto Adige",
       "nome": "Tosa - Tommaso Pedrotti",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/183878988",
       "osm_nome": "Rifugio Tommaso Pedrotti",
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiotosapedrotti.it/",
       "lat": 46.15416,
-      "lon": 10.89874,
-      "alternative": [
-        "Rifugio Tosa"
-      ]
+      "lon": 10.89874
     },
     {
       "pagina": 256,
@@ -1924,7 +1859,10 @@
       "pagina": 246,
       "regione": "Trentino-Alto Adige",
       "nome": "Tuckett e Sella",
-      "esito": "non_trovato"
+      "esito": "non_trovato",
+      "simili": [
+        "Rifugio Francis Fox Tuckett"
+      ]
     },
     {
       "pagina": 240,
@@ -2026,17 +1964,13 @@
       "pagina": 282,
       "regione": "Veneto",
       "nome": "Giovanni Angelini - Sora 'l Sass",
-      "esito": "da_verificare",
-      "osm": "node/1386444066",
-      "osm_nome": "Rif.G.Angelini Sora 'l Sass",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.32637,
-      "lon": 12.17509,
-      "alternative": [
-        "Rifugio Giovanni Angelini",
-        "Baita Valentino Angelini"
-      ]
+      "esito": "sicuro",
+      "osm": "way/165632946",
+      "osm_nome": "Rifugio Giovanni Angelini",
+      "gestore": "CAI Val di Zoldo",
+      "sito": "https://rifugiosoralsass.com/",
+      "lat": 46.32639,
+      "lon": 12.17485
     },
     {
       "pagina": 286,
@@ -2150,32 +2084,25 @@
       "pagina": 273,
       "regione": "Veneto",
       "nome": "Bruno Boz",
-      "esito": "da_verificare",
-      "osm": "node/8891964993",
+      "esito": "sicuro",
+      "osm": "way/180141573",
       "osm_nome": "Rifugio Bruno Boz",
-      "gestore": "CAI Feltre",
-      "sito": null,
-      "lat": 46.14651,
-      "lon": 11.91672,
-      "alternative": [
-        "Rifugio Bruno Boz",
-        "Osteria Rifugio al Boz"
-      ]
+      "gestore": "De Bortoli Erika",
+      "sito": "https://www.rifugioboz.it/",
+      "lat": 46.14658,
+      "lon": 11.91652
     },
     {
       "pagina": 265,
       "regione": "Veneto",
       "nome": "Giosuè Carducci",
-      "esito": "da_verificare",
-      "osm": "way/186518394",
-      "osm_nome": "Capanna Carducci",
+      "esito": "sicuro",
+      "osm": "way/196574944",
+      "osm_nome": "Rifugio Carducci",
       "gestore": "",
-      "sito": null,
-      "lat": 46.61642,
-      "lon": 12.24312,
-      "alternative": [
-        "Rifugio Carducci"
-      ]
+      "sito": "http://www.rifugiocarducci.eu/",
+      "lat": 46.61514,
+      "lon": 12.37358
     },
     {
       "pagina": 263,
@@ -2464,17 +2391,13 @@
       "pagina": 294,
       "regione": "Veneto",
       "nome": "Venezia - Albamaria De Luca",
-      "esito": "da_verificare",
-      "osm": "node/7200020311",
-      "osm_nome": "Rifugio Venezia Alba Maria De Luca",
+      "esito": "sicuro",
+      "osm": "way/383696227",
+      "osm_nome": "Rifugio \"Alba Maria De Luca\" Venezia",
       "gestore": "",
-      "sito": null,
-      "lat": 46.41585,
-      "lon": 12.15609,
-      "alternative": [
-        "Rifugio Enel Venezia",
-        "Rifugio \"Alba Maria De Luca\" Venezia"
-      ]
+      "sito": "https://www.rifugiovenezia.it/",
+      "lat": 46.41558,
+      "lon": 12.15653
     },
     {
       "pagina": 279,
@@ -2732,16 +2655,13 @@
       "pagina": 396,
       "regione": "Lombardia",
       "nome": "Quinto Alpini - Guido Bertarelli",
-      "esito": "da_verificare",
-      "osm": "node/11149553830",
+      "esito": "sicuro",
+      "osm": "way/151750040",
       "osm_nome": "Rifugio Quinto Alpini",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.48164,
-      "lon": 10.53833,
-      "alternative": [
-        "Rifugio Quinto Alpini"
-      ]
+      "gestore": "CAI sezione di Milano",
+      "sito": "https://www.rifugioquintoalpini.it/",
+      "lat": 46.48168,
+      "lon": 10.53826
     },
     {
       "pagina": 343,
@@ -2867,16 +2787,13 @@
       "pagina": 345,
       "regione": "Lombardia",
       "nome": "Bozzi Angelino",
-      "esito": "da_verificare",
-      "osm": "node/6721959135",
+      "esito": "sicuro",
+      "osm": "way/68760152",
       "osm_nome": "Rifugio Angelino Bozzi",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.30289,
-      "lon": 10.56947,
-      "alternative": [
-        "Rifugio Angelino Bozzi"
-      ]
+      "gestore": "Club Alpino Italiano - Sezione di Brescia",
+      "sito": "http://www.cai.bs.it/vedit/pagina.asp?pagina=1274",
+      "lat": 46.30306,
+      "lon": 10.56954
     },
     {
       "pagina": 393,
@@ -3068,7 +2985,13 @@
       "pagina": 384,
       "regione": "Lombardia",
       "nome": "Bruno De Dosso",
-      "esito": "non_trovato"
+      "esito": "sicuro",
+      "osm": "way/285981481",
+      "osm_nome": "Rifugio Bruno De Dosso",
+      "gestore": "CAI di Sondrio",
+      "sito": null,
+      "lat": 46.25293,
+      "lon": 9.94087
     },
     {
       "pagina": 404,
@@ -3521,16 +3444,13 @@
       "pagina": 353,
       "regione": "Lombardia",
       "nome": "Prabello",
-      "esito": "da_verificare",
-      "osm": "node/408890966",
+      "esito": "sicuro",
+      "osm": "way/34525787",
       "osm_nome": "Rifugio Prabello",
-      "gestore": "Comunità Montana Lario-Intelvese",
-      "sito": null,
-      "lat": 45.91317,
-      "lon": 9.07318,
-      "alternative": [
-        "Rifugio Prabello"
-      ]
+      "gestore": "CAI Monteolimpino",
+      "sito": "https://www.prabello.it/",
+      "lat": 45.91324,
+      "lon": 9.07284
     },
     {
       "pagina": 347,
@@ -3698,13 +3618,16 @@
       "pagina": 408,
       "regione": "Emilia-Romagna",
       "nome": "Duca degli Abruzzi",
-      "esito": "sicuro",
+      "esito": "da_verificare",
       "osm": "node/4887192560",
       "osm_nome": "rif. Duca degli Abruzzi",
       "gestore": "",
       "sito": null,
       "lat": 44.11907,
-      "lon": 10.80925
+      "lon": 10.80925,
+      "alternative": [
+        "Rifugio Duca Degli Abruzzi - Lago Scaffaiolo"
+      ]
     },
     {
       "pagina": 409,
@@ -3771,12 +3694,12 @@
       "regione": "Toscana",
       "nome": "Garnerone",
       "esito": "sicuro",
-      "osm": "node/9675124048",
+      "osm": "way/700763967",
       "osm_nome": "Capanna Garnerone",
       "gestore": "Sezione CAI Carrara",
       "sito": null,
-      "lat": 44.12099,
-      "lon": 10.18126
+      "lat": 44.12097,
+      "lon": 10.18129
     },
     {
       "pagina": 417,
@@ -3944,17 +3867,13 @@
       "pagina": 440,
       "regione": "Abruzzo",
       "nome": "Duca degli Abruzzi al Gran Sasso",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/126705553",
       "osm_nome": "Rifugio Duca degli Abruzzi",
       "gestore": "CAI Roma",
       "sito": "https://www.rifugioducadegliabruzzi.it/",
       "lat": 42.44812,
-      "lon": 13.5521,
-      "alternative": [
-        "Rifugio del Gran Sasso",
-        "Sasso Vivo"
-      ]
+      "lon": 13.5521
     },
     {
       "pagina": 445,
