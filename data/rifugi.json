@@ -27,6 +27,18 @@
     "lon": 12.58937
   },
   {
+    "id": "way-151773322",
+    "osm": "way/151773322",
+    "nome": "Baita Gimont",
+    "url": null,
+    "gestore": "",
+    "lat": 44.92149,
+    "lon": 6.76575,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 148
+  },
+  {
     "id": "way-173086106",
     "osm": "way/173086106",
     "nome": "Baita Monte Alto",
@@ -43,6 +55,30 @@
     "gestore": "CAI Sezione di Rivoli",
     "lat": 45.11224,
     "lon": 6.90046
+  },
+  {
+    "id": "way-306849261",
+    "osm": "way/306849261",
+    "nome": "Bivacco Amedeo Pirozzini",
+    "url": "https://www.estmonterosa.it/bivacco-rifugio-amedeo-pirozzini.html",
+    "gestore": "",
+    "lat": 45.96783,
+    "lon": 8.23037,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 167
+  },
+  {
+    "id": "way-237576854",
+    "osm": "way/237576854",
+    "nome": "Bivacco Bartolomeo Longa",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione di Macugnaga",
+    "lat": 45.98843,
+    "lon": 8.06203,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 168
   },
   {
     "id": "way-1414138413",
@@ -68,7 +104,9 @@
     "nome": "Camillo Giussani",
     "url": "https://www.rifugiogiussani.com/",
     "lat": 46.54466,
-    "lon": 12.06081
+    "lon": 12.06081,
+    "manuale": true,
+    "libro": 278
   },
   {
     "id": "way-86554746",
@@ -80,13 +118,87 @@
     "lon": 9.46513
   },
   {
+    "id": "way-74615052",
+    "osm": "way/74615052",
+    "nome": "Capanna Como",
+    "url": null,
+    "gestore": "CAI Como",
+    "lat": 46.22389,
+    "lon": 9.25852,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 355
+  },
+  {
+    "id": "node-2949696747",
+    "osm": "node/2949696747",
+    "nome": "Capanna Fratelli Gugliermina",
+    "url": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/capanna-gugliermina/",
+    "gestore": "C.A.I. Varallo Sesia",
+    "lat": 45.91245,
+    "lon": 7.88302,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 191
+  },
+  {
+    "id": "way-700763967",
+    "osm": "way/700763967",
+    "nome": "Capanna Garnerone",
+    "url": null,
+    "gestore": "Sezione CAI Carrara",
+    "lat": 44.12097,
+    "lon": 10.18129,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 420
+  },
+  {
+    "id": "node-13100829531",
+    "osm": "node/13100829531",
+    "nome": "Capanna Luigina Resegotti",
+    "url": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/capanna-resegotti/",
+    "gestore": "C.A.I. Varallo Sesia",
+    "lat": 45.92637,
+    "lon": 7.9003,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 185
+  },
+  {
+    "id": "way-36020656",
+    "osm": "way/36020656",
+    "nome": "Casa Alpina \"Julius Kugy\"",
+    "url": "https://www.rifugiokugy.com/",
+    "gestore": "",
+    "lat": 46.49278,
+    "lon": 13.49227,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 313
+  },
+  {
+    "id": "way-84679331",
+    "osm": "way/84679331",
+    "nome": "Dreizinnenhütte - Rifugio Antonio Locatelli/Sepp Innerkofler",
+    "url": "https://www.dreizinnenhuette.com/",
+    "gestore": "Pintossi Angelo",
+    "lat": 46.63694,
+    "lon": 12.31049,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 216
+  },
+  {
     "id": "node-9917747160",
     "osm": "node/9917747160",
     "nome": "Europahütte - Rifugio Europa",
     "url": "https://www.europahuette.it/",
     "gestore": "CAI / Familie Holzer",
     "lat": 46.99714,
-    "lon": 11.58062
+    "lon": 11.58062,
+    "manuale": true,
+    "libro": 222
   },
   {
     "id": "way-201971488",
@@ -95,7 +207,33 @@
     "url": "https://www.rifugiogigicasentini.it/",
     "gestore": "Sezione CAI Lucca",
     "lat": 44.11332,
-    "lon": 10.61284
+    "lon": 10.61284,
+    "manuale": true,
+    "libro": 413
+  },
+  {
+    "id": "way-259894228",
+    "osm": "way/259894228",
+    "nome": "Giuseppe Del Freo",
+    "url": null,
+    "gestore": "Sezione CAI Viareggio",
+    "lat": 44.0326,
+    "lon": 10.30541,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 417
+  },
+  {
+    "id": "way-122593477",
+    "osm": "way/122593477",
+    "nome": "Ifinger Hütte - Rifugio Ivigna",
+    "url": "https://www.visitmeran.it/ifingerhuette",
+    "gestore": "",
+    "lat": 46.69451,
+    "lon": 11.23933,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 218
   },
   {
     "id": "way-106224699",
@@ -112,7 +250,9 @@
     "nome": "Klausner Hütte - Rifugio Chiusa al Campaccio",
     "url": "https://www.klausnerhuette.it",
     "lat": 46.6999,
-    "lon": 11.52127
+    "lon": 11.52127,
+    "manuale": true,
+    "libro": 213
   },
   {
     "id": "way-152250684",
@@ -141,6 +281,54 @@
     "lon": 10.5434
   },
   {
+    "id": "way-151713751",
+    "osm": "way/151713751",
+    "nome": "Rif. Antonio ed Elia Longoni",
+    "url": "http://www.caiseregno.it/rifugi/longoni",
+    "gestore": "Davide Luzzani Valery Gurini Gestori",
+    "lat": 46.33026,
+    "lon": 9.81957,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 374
+  },
+  {
+    "id": "way-383696227",
+    "osm": "way/383696227",
+    "nome": "Rifugio \"Alba Maria De Luca\" Venezia",
+    "url": "https://www.rifugiovenezia.it/",
+    "gestore": "",
+    "lat": 46.41558,
+    "lon": 12.15653,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 294
+  },
+  {
+    "id": "way-151711050",
+    "osm": "way/151711050",
+    "nome": "Rifugio \"il Biondo\"",
+    "url": "http://www.caibarzano.it/rifugio/",
+    "gestore": "Consorzio Forestale di Prata Camportaccio - CAI sezione di Barzanò",
+    "lat": 46.29158,
+    "lon": 9.44131,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 390
+  },
+  {
+    "id": "way-200649892",
+    "osm": "way/200649892",
+    "nome": "Rifugio \"Patrick Gambino\" ai Gerri di Grammondo",
+    "url": null,
+    "gestore": "CAI Ventimiglia",
+    "lat": 43.84766,
+    "lon": 7.50232,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 199
+  },
+  {
     "id": "way-111825720",
     "osm": "way/111825720",
     "nome": "Rifugio 7° Alpini",
@@ -149,12 +337,50 @@
     "lon": 12.18877
   },
   {
+    "id": "way-56096110",
+    "osm": "way/56096110",
+    "nome": "Rifugio Achille Papa",
+    "url": null,
+    "gestore": "Club Alpino Italiano",
+    "lat": 45.78396,
+    "lon": 11.18592,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 300
+  },
+  {
+    "id": "way-451584927",
+    "osm": "way/451584927",
+    "nome": "Rifugio Adelmo Puliti",
+    "url": null,
+    "gestore": "Sezione CAI Pietrasanta",
+    "lat": 44.06474,
+    "lon": 10.24663,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 415
+  },
+  {
     "id": "way-200218638",
     "osm": "way/200218638",
     "nome": "Rifugio Adolfo Sonino al Coldai",
     "url": "https://www.rifugiocoldai.com/",
     "lat": 46.39938,
-    "lon": 12.06887
+    "lon": 12.06887,
+    "manuale": true,
+    "libro": 296
+  },
+  {
+    "id": "way-254760036",
+    "osm": "way/254760036",
+    "nome": "Rifugio al Cedo",
+    "url": "https://www.caivigezzo.org/rifugi/rifugio-d-castelnuovo-al-cedo/",
+    "gestore": "CAI Vigezzo",
+    "lat": 46.09655,
+    "lon": 8.43921,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 178
   },
   {
     "id": "way-152022713",
@@ -163,7 +389,9 @@
     "url": "http://www.caibiella.it/wptemp/rifugi/",
     "gestore": "CAI - Club Alpino Italiano sezione di Biella",
     "lat": 45.71918,
-    "lon": 7.93585
+    "lon": 7.93585,
+    "manuale": true,
+    "libro": 107
   },
   {
     "id": "node-2414426628",
@@ -181,7 +409,21 @@
     "url": "http://www.caibergamo.it/uo.php?uo=ALPEC",
     "gestore": "CAI Bergamo - Sez. A. Locatelli",
     "lat": 45.9578,
-    "lon": 9.82399
+    "lon": 9.82399,
+    "manuale": true,
+    "libro": 336
+  },
+  {
+    "id": "way-151999944",
+    "osm": "way/151999944",
+    "nome": "Rifugio Alpe il Laghetto",
+    "url": null,
+    "gestore": "CAI Somma Lombarda, Sottosezione di Arsago Seprio",
+    "lat": 46.12809,
+    "lon": 8.14702,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 166
   },
   {
     "id": "way-36743997",
@@ -190,7 +432,9 @@
     "url": "https://rifugiolancia.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 45.82729,
-    "lon": 11.14472
+    "lon": 11.14472,
+    "manuale": true,
+    "libro": 257
   },
   {
     "id": "node-353049771",
@@ -208,7 +452,9 @@
     "url": "https://www.rifugioalpetto.it/",
     "gestore": "Club Alpino Italiano sezione Cavour",
     "lat": 44.6589,
-    "lon": 7.12644
+    "lon": 7.12644,
+    "manuale": true,
+    "libro": 121
   },
   {
     "id": "way-36052390",
@@ -217,7 +463,21 @@
     "url": "https://www.cividale.com/it/il_rifugio_pelizzo",
     "gestore": "Club Alpino Italiano sezione di Cividale",
     "lat": 46.20296,
-    "lon": 13.53851
+    "lon": 13.53851,
+    "manuale": true,
+    "libro": 318
+  },
+  {
+    "id": "way-60442163",
+    "osm": "way/60442163",
+    "nome": "Rifugio Altissimo \"Damiano Chiesa\"",
+    "url": null,
+    "gestore": "Società degli Alpinisti Tridentini",
+    "lat": 45.81038,
+    "lon": 10.89038,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 226
   },
   {
     "id": "way-152017549",
@@ -226,7 +486,9 @@
     "url": "https://rifugidellossola.it/project/rifugio-andolla/",
     "gestore": "Club Alpino Italiano Sezione di Villadossola",
     "lat": 46.09501,
-    "lon": 8.0706
+    "lon": 8.0706,
+    "manuale": true,
+    "libro": 163
   },
   {
     "id": "way-68760152",
@@ -235,7 +497,9 @@
     "url": "http://www.cai.bs.it/vedit/pagina.asp?pagina=1274",
     "gestore": "Club Alpino Italiano - Sezione di Brescia",
     "lat": 46.30306,
-    "lon": 10.56954
+    "lon": 10.56954,
+    "manuale": true,
+    "libro": 345
   },
   {
     "id": "way-441925375",
@@ -244,7 +508,21 @@
     "url": "https://cairieti.it/",
     "gestore": "CAI Rieti",
     "lat": 42.46971,
-    "lon": 13.01018
+    "lon": 13.01018,
+    "manuale": true,
+    "libro": 435
+  },
+  {
+    "id": "way-202148123",
+    "osm": "way/202148123",
+    "nome": "Rifugio Antelao",
+    "url": "https://www.caitreviso.it/rifugi/rifugio-antelao/",
+    "gestore": "",
+    "lat": 46.44804,
+    "lon": 12.32474,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 286
   },
   {
     "id": "way-74495656",
@@ -252,7 +530,21 @@
     "nome": "Rifugio Antermoia",
     "url": "https://www.rifugioantermoia.com/",
     "lat": 46.47705,
-    "lon": 11.66394
+    "lon": 11.66394,
+    "manuale": true,
+    "libro": 234
+  },
+  {
+    "id": "way-116694073",
+    "osm": "way/116694073",
+    "nome": "Rifugio Antonella Panepucci-Alessandri",
+    "url": null,
+    "gestore": "CAI - Sezione L'Aquila",
+    "lat": 42.47536,
+    "lon": 13.40713,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 442
   },
   {
     "id": "way-151524218",
@@ -261,7 +553,81 @@
     "url": "http://www.rifugio-brunone.appspot.com/",
     "gestore": "CAI sezione di Bergamo",
     "lat": 46.06229,
-    "lon": 9.96052
+    "lon": 9.96052,
+    "manuale": true,
+    "libro": 334
+  },
+  {
+    "id": "way-196574943",
+    "osm": "way/196574943",
+    "nome": "Rifugio Antonio Berti",
+    "url": "https://www.rifugioberti.it/",
+    "gestore": "",
+    "lat": 46.63097,
+    "lon": 12.40581,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 274
+  },
+  {
+    "id": "way-73138332",
+    "osm": "way/73138332",
+    "nome": "Rifugio Antonio Curò",
+    "url": "https://www.antoniocuro.it/",
+    "gestore": "Fabio Arizzi, Marzia Albricci, Angelo Ghilardini",
+    "lat": 46.06186,
+    "lon": 10.04778,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 333
+  },
+  {
+    "id": "way-204598778",
+    "osm": "way/204598778",
+    "nome": "Rifugio Antonio Devoto",
+    "url": null,
+    "gestore": "",
+    "lat": 44.41524,
+    "lon": 9.44315,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 197
+  },
+  {
+    "id": "way-304597254",
+    "osm": "way/304597254",
+    "nome": "Rifugio Antonio Omio",
+    "url": "https://www.rifugi.lombardia.it/de/sondrio/val-masino/hutten-omio.html",
+    "gestore": "Società Escursionisti Milanesi",
+    "lat": 46.24947,
+    "lon": 9.56753,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 399
+  },
+  {
+    "id": "way-96655614",
+    "osm": "way/96655614",
+    "nome": "Rifugio Antonio Stoppani",
+    "url": "https://www.rifugiostoppani.it",
+    "gestore": "Nicola Bontempi",
+    "lat": 45.85674,
+    "lon": 9.44533,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 358
+  },
+  {
+    "id": "node-353049833",
+    "osm": "node/353049833",
+    "nome": "Rifugio Aosta",
+    "url": "https://www.rifugioaosta.it/",
+    "gestore": "",
+    "lat": 45.96955,
+    "lon": 7.56144,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 90
   },
   {
     "id": "way-151532103",
@@ -270,7 +636,21 @@
     "url": "https://www.rifugi.lombardia.it/sondrio/valfurva/rifugio-berni.html",
     "gestore": "CAI Brescia",
     "lat": 46.35928,
-    "lon": 10.49989
+    "lon": 10.49989,
+    "manuale": true,
+    "libro": 402
+  },
+  {
+    "id": "way-99168613",
+    "osm": "way/99168613",
+    "nome": "Rifugio Attilio Castrogiovanni",
+    "url": null,
+    "gestore": "CAI Linguaglossa",
+    "lat": 37.78147,
+    "lon": 15.0447,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 460
   },
   {
     "id": "way-183196074",
@@ -278,7 +658,9 @@
     "nome": "Rifugio Attilio Tissi",
     "url": "http://www.rifugiotissi.com",
     "lat": 46.38808,
-    "lon": 12.03325
+    "lon": 12.03325,
+    "manuale": true,
+    "libro": 264
   },
   {
     "id": "way-186519265",
@@ -286,7 +668,9 @@
     "nome": "Rifugio Auronzo",
     "url": "https://www.rifugioauronzo.it/",
     "lat": 46.6122,
-    "lon": 12.2961
+    "lon": 12.2961,
+    "manuale": true,
+    "libro": 267
   },
   {
     "id": "way-288934427",
@@ -304,7 +688,9 @@
     "url": "http://www.rifugioiseo.it/",
     "gestore": "Club Alpino Italiano",
     "lat": 46.02349,
-    "lon": 10.30467
+    "lon": 10.30467,
+    "manuale": true,
+    "libro": 343
   },
   {
     "id": "way-82629883",
@@ -339,7 +725,45 @@
     "url": "https://www.rifugiobarbara.it/",
     "gestore": "Cai Uget Val Pellice",
     "lat": 44.74912,
-    "lon": 7.08148
+    "lon": 7.08148,
+    "manuale": true,
+    "libro": 140
+  },
+  {
+    "id": "way-55693706",
+    "osm": "way/55693706",
+    "nome": "Rifugio Bartolomeo Gastaldi",
+    "url": "https://www.rifugiogastaldi.com/",
+    "gestore": "",
+    "lat": 45.29784,
+    "lon": 7.1433,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 136
+  },
+  {
+    "id": "way-151775928",
+    "osm": "way/151775928",
+    "nome": "Rifugio Battaglione Alpini Monte Granero",
+    "url": "https://www.rifugiogranero.com",
+    "gestore": "",
+    "lat": 44.72809,
+    "lon": 7.04527,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 141
+  },
+  {
+    "id": "way-219907777",
+    "osm": "way/219907777",
+    "nome": "Rifugio Bepi Bertagnoli",
+    "url": "https://rifugiobertagnoli.it/",
+    "gestore": "",
+    "lat": 45.67333,
+    "lon": 11.16523,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 298
   },
   {
     "id": "way-43476290",
@@ -348,7 +772,33 @@
     "url": "http://www.rifugiobiettibuzzi.it",
     "gestore": "Marco Madama, CAI Grigne - Mandello Lario",
     "lat": 45.95466,
-    "lon": 9.37368
+    "lon": 9.37368,
+    "manuale": true,
+    "libro": 365
+  },
+  {
+    "id": "way-118394979",
+    "osm": "way/118394979",
+    "nome": "Rifugio Bindesi - Pino Prati",
+    "url": null,
+    "gestore": "Società degli Alpinisti Tridentini",
+    "lat": 46.03617,
+    "lon": 11.15394,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 258
+  },
+  {
+    "id": "way-60888512",
+    "osm": "way/60888512",
+    "nome": "Rifugio Bocca di Trat \"Nino Pernici\"",
+    "url": null,
+    "gestore": "Società degli Alpinisti Tridentini",
+    "lat": 45.92661,
+    "lon": 10.76868,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 247
   },
   {
     "id": "way-151537260",
@@ -382,7 +832,9 @@
     "nome": "Rifugio Boé",
     "url": "https://www.rifugioboe.it/",
     "lat": 46.51461,
-    "lon": 11.82329
+    "lon": 11.82329,
+    "manuale": true,
+    "libro": 228
   },
   {
     "id": "way-63505785",
@@ -391,7 +843,69 @@
     "url": "https://www.rifugiobrioschi.com/",
     "gestore": "Club Alpino Italiano",
     "lat": 45.95317,
-    "lon": 9.38738
+    "lon": 9.38738,
+    "manuale": true,
+    "libro": 366
+  },
+  {
+    "id": "way-180141573",
+    "osm": "way/180141573",
+    "nome": "Rifugio Bruno Boz",
+    "url": "https://www.rifugioboz.it/",
+    "gestore": "De Bortoli Erika",
+    "lat": 46.14658,
+    "lon": 11.91652,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 273
+  },
+  {
+    "id": "way-285981481",
+    "osm": "way/285981481",
+    "nome": "Rifugio Bruno De Dosso",
+    "url": null,
+    "gestore": "CAI di Sondrio",
+    "lat": 46.25293,
+    "lon": 9.94087,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 384
+  },
+  {
+    "id": "way-151947378",
+    "osm": "way/151947378",
+    "nome": "Rifugio Bruno Piazza",
+    "url": "https://www.caicvl.eu/index.php/i-rifugi/valchiusella/rifugio-bruno-piazza",
+    "gestore": "La Mansaure SnC",
+    "lat": 45.51358,
+    "lon": 7.73974,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 160
+  },
+  {
+    "id": "way-183203075",
+    "osm": "way/183203075",
+    "nome": "Rifugio Bruto Carestiato",
+    "url": "https://www.rifugiocarestiato.com/",
+    "gestore": "",
+    "lat": 46.32142,
+    "lon": 12.07048,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 263
+  },
+  {
+    "id": "way-462147477",
+    "osm": "way/462147477",
+    "nome": "Rifugio Buca d'Ansciano",
+    "url": null,
+    "gestore": "CAI Gubbio",
+    "lat": 43.35504,
+    "lon": 12.59829,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 428
   },
   {
     "id": "way-112864550",
@@ -400,7 +914,9 @@
     "url": "https://caivaltrompia.it/rifugio/",
     "gestore": "Club Alpino Italiano - Sezione di Gardone Val Trompia",
     "lat": 45.76009,
-    "lon": 10.20159
+    "lon": 10.20159,
+    "manuale": true,
+    "libro": 350
   },
   {
     "id": "way-153415710",
@@ -418,7 +934,21 @@
     "url": "https://www.caisaronno.it/pagine/info/",
     "gestore": "Club Alpino Italiano sezione di Saronno",
     "lat": 45.96644,
-    "lon": 7.92474
+    "lon": 7.92474,
+    "manuale": true,
+    "libro": 175
+  },
+  {
+    "id": "way-152000872",
+    "osm": "way/152000872",
+    "nome": "Rifugio CAI Enrico Castiglioni",
+    "url": "https://www.rifugiocastiglioni.it/",
+    "gestore": "",
+    "lat": 46.3205,
+    "lon": 8.261,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 165
   },
   {
     "id": "way-152004021",
@@ -430,13 +960,39 @@
     "lon": 8.46202
   },
   {
+    "id": "way-239937449",
+    "osm": "way/239937449",
+    "nome": "Rifugio CAI Monte Maggio",
+    "url": null,
+    "gestore": "CAI Gualdo Tadino",
+    "lat": 43.26245,
+    "lon": 12.81421,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 427
+  },
+  {
+    "id": "way-200161559",
+    "osm": "way/200161559",
+    "nome": "Rifugio Calzolari-Pona al Telegrafo",
+    "url": null,
+    "gestore": "",
+    "lat": 45.70488,
+    "lon": 10.83037,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 301
+  },
+  {
     "id": "way-149862628",
     "osm": "way/149862628",
     "nome": "Rifugio Capanna Giovanni Gnifetti",
     "url": "http://www.rifugimonterosa.it/de/web/gnifetti-h%C3%BCtte-95",
     "gestore": "CAI Varallo Sesia",
     "lat": 45.89974,
-    "lon": 7.84996
+    "lon": 7.84996,
+    "manuale": true,
+    "libro": 100
   },
   {
     "id": "way-149862629",
@@ -445,7 +1001,9 @@
     "url": "https://www.rifugimonterosa.it/",
     "gestore": "CAI Varallo Sesia",
     "lat": 45.92707,
-    "lon": 7.87702
+    "lon": 7.87702,
+    "manuale": true,
+    "libro": 192
   },
   {
     "id": "way-146493394",
@@ -454,7 +1012,9 @@
     "url": "https://www.caicaratebrianza.it",
     "gestore": "Club Alpino Italiano",
     "lat": 46.33016,
-    "lon": 9.90187
+    "lon": 9.90187,
+    "manuale": true,
+    "libro": 379
   },
   {
     "id": "node-1437227056",
@@ -466,13 +1026,51 @@
     "lon": 7.89591
   },
   {
+    "id": "way-209017858",
+    "osm": "way/209017858",
+    "nome": "Rifugio Carlo e Massimo Semenza",
+    "url": null,
+    "gestore": "",
+    "lat": 46.13408,
+    "lon": 12.48969,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 293
+  },
+  {
+    "id": "way-96207220",
+    "osm": "way/96207220",
+    "nome": "Rifugio Carlo Franchetti",
+    "url": "https://rifugiofranchetti.it/",
+    "gestore": "Luca Mazzoleni",
+    "lat": 42.47713,
+    "lon": 13.56523,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 449
+  },
+  {
     "id": "way-288188156",
     "osm": "way/288188156",
     "nome": "Rifugio Carlo Porta",
     "url": "https://www.caimilano.org/rifugio-carlo-porta/",
     "gestore": "Club Alpino Italiano sezione di Milano",
     "lat": 45.91031,
-    "lon": 9.39598
+    "lon": 9.39598,
+    "manuale": true,
+    "libro": 359
+  },
+  {
+    "id": "way-700633265",
+    "osm": "way/700633265",
+    "nome": "Rifugio Carrara",
+    "url": null,
+    "gestore": "Sezione CAI Carrara",
+    "lat": 44.11872,
+    "lon": 10.12369,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 418
   },
   {
     "id": "way-62030411",
@@ -481,7 +1079,21 @@
     "url": "http://www.carealto.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.10765,
-    "lon": 10.6261
+    "lon": 10.6261,
+    "manuale": true,
+    "libro": 238
+  },
+  {
+    "id": "way-355347068",
+    "osm": "way/355347068",
+    "nome": "Rifugio Casarota",
+    "url": null,
+    "gestore": "Società degli Alpinisti Tridentini",
+    "lat": 45.95442,
+    "lon": 11.1955,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 230
   },
   {
     "id": "way-84697874",
@@ -490,7 +1102,33 @@
     "url": "https://www.rifugiovarrone.com/",
     "gestore": "Sezione CAI di Premana",
     "lat": 46.03466,
-    "lon": 9.49948
+    "lon": 9.49948,
+    "manuale": true,
+    "libro": 367
+  },
+  {
+    "id": "way-404492549",
+    "osm": "way/404492549",
+    "nome": "Rifugio Casonetto",
+    "url": null,
+    "gestore": "Club Alpino Italiano",
+    "lat": 41.36289,
+    "lon": 15.19183,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 457
+  },
+  {
+    "id": "way-202045127",
+    "osm": "way/202045127",
+    "nome": "Rifugio Casèra Bosconero",
+    "url": null,
+    "gestore": "",
+    "lat": 46.33806,
+    "lon": 12.25174,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 281
   },
   {
     "id": "way-36051557",
@@ -499,7 +1137,9 @@
     "url": "https://explorerfvg.com/luoghi/de/rifugi/rifugio-gilberti/",
     "gestore": "Club Alpino Italiano",
     "lat": 46.37167,
-    "lon": 13.46124
+    "lon": 13.46124,
+    "manuale": true,
+    "libro": 309
   },
   {
     "id": "way-112961845",
@@ -508,7 +1148,69 @@
     "url": "https://www.rifugio-battisti.it/",
     "gestore": "CAI Reggio Emilia",
     "lat": 44.26179,
-    "lon": 10.41269
+    "lon": 10.41269,
+    "manuale": true,
+    "libro": 410
+  },
+  {
+    "id": "way-219907556",
+    "osm": "way/219907556",
+    "nome": "Rifugio Cesare Battisti",
+    "url": "https://www.rifugiocesarebattisti.com",
+    "gestore": "Cornale Marco",
+    "lat": 45.69706,
+    "lon": 11.15157,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 299
+  },
+  {
+    "id": "way-151530029",
+    "osm": "way/151530029",
+    "nome": "Rifugio Cesare Benigni",
+    "url": null,
+    "gestore": "CAI sezione di Piazza Brembana",
+    "lat": 46.02138,
+    "lon": 9.56192,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 330
+  },
+  {
+    "id": "way-151537649",
+    "osm": "way/151537649",
+    "nome": "Rifugio Cesare Branca",
+    "url": "https://www.rifugiobranca.it/",
+    "gestore": "Stefano Confortola",
+    "lat": 46.41484,
+    "lon": 10.58403,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 393
+  },
+  {
+    "id": "node-353084260",
+    "osm": "node/353084260",
+    "nome": "Rifugio Cesare Dalmazzi",
+    "url": "https://www.caitorino.it/rifugi/dalmazzi/",
+    "gestore": "La Barma des Fleurs de Glace",
+    "lat": 45.89387,
+    "lon": 7.04058,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 97
+  },
+  {
+    "id": "way-304597534",
+    "osm": "way/304597534",
+    "nome": "Rifugio Cesare Ponti",
+    "url": "https://www.rifugioponti.it/",
+    "gestore": "C.A.I. sezione di Milano",
+    "lat": 46.25127,
+    "lon": 9.72276,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 376
   },
   {
     "id": "way-73133270",
@@ -517,7 +1219,9 @@
     "url": "https://www.rifugi.lombardia.it/de/sondrio/campodolcino/hutten-chiavenna.html",
     "gestore": "CAI - Sezione di Chiavenna",
     "lat": 46.40306,
-    "lon": 9.4019
+    "lon": 9.4019,
+    "manuale": true,
+    "libro": 371
   },
   {
     "id": "way-1092213079",
@@ -525,7 +1229,21 @@
     "nome": "Rifugio Ciampedie",
     "url": "https://www.rifugiociampedie.it/",
     "lat": 46.43387,
-    "lon": 11.66427
+    "lon": 11.66427,
+    "manuale": true,
+    "libro": 260
+  },
+  {
+    "id": "way-383859034",
+    "osm": "way/383859034",
+    "nome": "Rifugio Ciaréido",
+    "url": null,
+    "gestore": "Club Alpino Italiano",
+    "lat": 46.51286,
+    "lon": 12.39696,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 285
   },
   {
     "id": "way-151944018",
@@ -543,7 +1261,9 @@
     "url": "https://www.rifugio-cimadasta.it",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.17031,
-    "lon": 11.60439
+    "lon": 11.60439,
+    "manuale": true,
+    "libro": 239
   },
   {
     "id": "way-80361837",
@@ -555,13 +1275,27 @@
     "lon": 15.05966
   },
   {
+    "id": "way-152001800",
+    "osm": "way/152001800",
+    "nome": "Rifugio Citta Di Arona",
+    "url": "https://www.caiarona.it/il-rifugio-citta-di-arona-alpe-veglia.html",
+    "gestore": "",
+    "lat": 46.27447,
+    "lon": 8.14845,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 183
+  },
+  {
     "id": "way-127317594",
     "osm": "way/127317594",
     "nome": "Rifugio Città di Busto",
     "url": "https://www.rifugiocittadibusto.it/pages/it/home.php",
     "gestore": "CAI Sezione di Busto Arsizio",
     "lat": 46.43404,
-    "lon": 8.36309
+    "lon": 8.36309,
+    "manuale": true,
+    "libro": 170
   },
   {
     "id": "way-200785544",
@@ -569,7 +1303,9 @@
     "nome": "Rifugio Città di Carpi",
     "url": "https://rifugiocittadicarpi.com",
     "lat": 46.56233,
-    "lon": 12.29082
+    "lon": 12.29082,
+    "manuale": true,
+    "libro": 268
   },
   {
     "id": "way-61579174",
@@ -581,13 +1317,51 @@
     "lon": 7.14284
   },
   {
+    "id": "way-70215945",
+    "osm": "way/70215945",
+    "nome": "Rifugio Città di Ciriè",
+    "url": "https://www.rifugiocirie.eu/",
+    "gestore": "",
+    "lat": 45.30716,
+    "lon": 7.16357,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 137
+  },
+  {
+    "id": "way-200217396",
+    "osm": "way/200217396",
+    "nome": "Rifugio Città di Fiume",
+    "url": "https://rifugiocittadifiume.it/",
+    "gestore": "Arcanda s.c.",
+    "lat": 46.4369,
+    "lon": 12.12258,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 270
+  },
+  {
+    "id": "way-186096068",
+    "osm": "way/186096068",
+    "nome": "Rifugio Città di Forlì",
+    "url": null,
+    "gestore": "",
+    "lat": 43.86676,
+    "lon": 11.73072,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 407
+  },
+  {
     "id": "way-151548985",
     "osm": "way/151548985",
     "nome": "Rifugio Città di Lissone",
     "url": "https://www.cai-lissone.it/rifugio-e-ferrata/",
     "gestore": "Club Alpino Italiano (sezione di Lissone)",
     "lat": 46.08334,
-    "lon": 10.49668
+    "lon": 10.49668,
+    "manuale": true,
+    "libro": 346
   },
   {
     "id": "node-2196135325",
@@ -596,7 +1370,9 @@
     "url": "http://www.grandehalte.it/",
     "gestore": "Club Alpino Italiano Sezione di Mortara",
     "lat": 45.86392,
-    "lon": 7.90944
+    "lon": 7.90944,
+    "manuale": true,
+    "libro": 189
   },
   {
     "id": "way-152017461",
@@ -605,7 +1381,33 @@
     "url": "http://www.rifugionovara.com/",
     "gestore": "Club Alpino Italiano Sezione di Villadossola",
     "lat": 46.08522,
-    "lon": 8.11681
+    "lon": 8.11681,
+    "manuale": true,
+    "libro": 164
+  },
+  {
+    "id": "way-168422144",
+    "osm": "way/168422144",
+    "nome": "Rifugio Città di Sarzana",
+    "url": "http://www.rifugiosarzana.it",
+    "gestore": "Parco Appennini Tosco-Emiliano",
+    "lat": 44.33875,
+    "lon": 10.1694,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 411
+  },
+  {
+    "id": "way-151521797",
+    "osm": "way/151521797",
+    "nome": "Rifugio Colombè",
+    "url": null,
+    "gestore": "CAI Cedegolo",
+    "lat": 46.04457,
+    "lon": 10.38434,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 344
   },
   {
     "id": "way-152019843",
@@ -623,7 +1425,9 @@
     "url": "https://www.rifugiocreteseche.eu/",
     "gestore": "CAI Val d'Aosta",
     "lat": 45.88233,
-    "lon": 7.39887
+    "lon": 7.39887,
+    "manuale": true,
+    "libro": 88
   },
   {
     "id": "way-152011740",
@@ -632,7 +1436,9 @@
     "url": "https://www.rifugiolaus.com/",
     "gestore": "Club Alpino Italiano sezione Savona",
     "lat": 44.25066,
-    "lon": 7.04647
+    "lon": 7.04647,
+    "manuale": true,
+    "libro": 133
   },
   {
     "id": "node-5098180156",
@@ -641,7 +1447,21 @@
     "url": "http://www.rifugiocoda.it",
     "gestore": "Club Alpino Italiano Sezione di Biella",
     "lat": 45.62243,
-    "lon": 7.90651
+    "lon": 7.90651,
+    "manuale": true,
+    "libro": 109
+  },
+  {
+    "id": "way-36051519",
+    "osm": "way/36051519",
+    "nome": "Rifugio Divisione Julia",
+    "url": null,
+    "gestore": "Club Alpino Italiano",
+    "lat": 46.38984,
+    "lon": 13.47339,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 307
   },
   {
     "id": "node-12389967734",
@@ -668,7 +1488,33 @@
     "url": "https://www.rifugiolagoscaffaiolo.it/",
     "gestore": "CAI Bologna",
     "lat": 44.11908,
-    "lon": 10.80928
+    "lon": 10.80928,
+    "manuale": true,
+    "libro": 408
+  },
+  {
+    "id": "way-60798744",
+    "osm": "way/60798744",
+    "nome": "Rifugio Elisabetta Soldini Montanaro",
+    "url": "https://www.rifugioelisabetta.com/",
+    "gestore": "C.A.I. Milano",
+    "lat": 45.767,
+    "lon": 6.83744,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 92
+  },
+  {
+    "id": "way-1501316504",
+    "osm": "way/1501316504",
+    "nome": "Rifugio Enrico Mattei",
+    "url": "https://www.cai-pontremoli.it/171957908",
+    "gestore": "Sezione CAI Pontremoli",
+    "lat": 44.39443,
+    "lon": 9.96102,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 419
   },
   {
     "id": "way-252694007",
@@ -680,13 +1526,27 @@
     "lon": 10.3325
   },
   {
+    "id": "way-115758220",
+    "osm": "way/115758220",
+    "nome": "Rifugio Ervedo Zanotti",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
+    "lat": 44.30006,
+    "lon": 6.99953,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 124
+  },
+  {
     "id": "way-113144370",
     "osm": "way/113144370",
     "nome": "Rifugio Eugenio Margaroli",
     "url": "https://www.rifugiomargarolicai.com/",
     "gestore": "Club Alpino Italiano",
     "lat": 46.38522,
-    "lon": 8.36516
+    "lon": 8.36516,
+    "manuale": true,
+    "libro": 169
   },
   {
     "id": "node-1013365540",
@@ -707,6 +1567,30 @@
     "lon": 10.19777
   },
   {
+    "id": "way-42375538",
+    "osm": "way/42375538",
+    "nome": "Rifugio Finonchio Fratelli Filzi",
+    "url": null,
+    "gestore": "Società degli Alpinisti Tridentini",
+    "lat": 45.90045,
+    "lon": 11.1148,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 248
+  },
+  {
+    "id": "way-200785535",
+    "osm": "way/200785535",
+    "nome": "Rifugio Fonda Savio",
+    "url": "https://www.fonda-savio.it/",
+    "gestore": "",
+    "lat": 46.58529,
+    "lon": 12.28741,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 266
+  },
+  {
     "id": "way-467819720",
     "osm": "way/467819720",
     "nome": "Rifugio Fontanelle",
@@ -714,6 +1598,18 @@
     "gestore": "Club Alpino Italiano",
     "lat": 43.89097,
     "lon": 11.70734
+  },
+  {
+    "id": "way-508292458",
+    "osm": "way/508292458",
+    "nome": "Rifugio Fonte Tari Lama dei Peligni",
+    "url": null,
+    "gestore": "",
+    "lat": 42.03787,
+    "lon": 14.16037,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 445
   },
   {
     "id": "way-528342047",
@@ -731,7 +1627,9 @@
     "url": "https://rifugiofortedeimarmi.blog/",
     "gestore": "Sezione CAI Forte dei Marmi",
     "lat": 43.99292,
-    "lon": 10.33623
+    "lon": 10.33623,
+    "manuale": true,
+    "libro": 416
   },
   {
     "id": "way-58507354",
@@ -740,7 +1638,9 @@
     "url": "https://www.satbrentonico.com/sezione-1/rifugio-fos-ce/",
     "gestore": "SAT - Sezione di Brentonico",
     "lat": 45.78595,
-    "lon": 10.88642
+    "lon": 10.88642,
+    "manuale": true,
+    "libro": 227
   },
   {
     "id": "way-77455428",
@@ -749,7 +1649,9 @@
     "url": "https://www.rifugiogonella.com/",
     "gestore": "CAI",
     "lat": 45.81926,
-    "lon": 6.83218
+    "lon": 6.83218,
+    "manuale": true,
+    "libro": 95
   },
   {
     "id": "way-38613134",
@@ -776,7 +1678,9 @@
     "url": "https://rifugioremondino.it/",
     "gestore": "CAI Cuneo",
     "lat": 44.1634,
-    "lon": 7.29565
+    "lon": 7.29565,
+    "manuale": true,
+    "libro": 132
   },
   {
     "id": "way-151767951",
@@ -785,7 +1689,45 @@
     "url": "https://www.cai.it/sezione/brescia/rifugi/",
     "gestore": "Club Alpino Italiano (sezione di Brescia)",
     "lat": 46.15043,
-    "lon": 10.4403
+    "lon": 10.4403,
+    "manuale": true,
+    "libro": 348
+  },
+  {
+    "id": "way-199514207",
+    "osm": "way/199514207",
+    "nome": "Rifugio Franz Kostner al Vallon",
+    "url": "https://rifugiokostner.it/",
+    "gestore": "",
+    "lat": 46.51861,
+    "lon": 11.84849,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 215
+  },
+  {
+    "id": "way-147242317",
+    "osm": "way/147242317",
+    "nome": "Rifugio Fratelli Calvi",
+    "url": null,
+    "gestore": "CAI sezione di Bergamo",
+    "lat": 46.02353,
+    "lon": 9.87701,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 324
+  },
+  {
+    "id": "way-435148477",
+    "osm": "way/435148477",
+    "nome": "Rifugio Fratelli Cioci",
+    "url": "https://www.caimacerata.it",
+    "gestore": "CAI Macerata",
+    "lat": 43.01565,
+    "lon": 13.21774,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 432
   },
   {
     "id": "way-35945271",
@@ -794,7 +1736,21 @@
     "url": "https://www.rifdegasperi.it/",
     "gestore": "Club Alpino Italiano Sezione di Tolmezzo",
     "lat": 46.52019,
-    "lon": 12.67581
+    "lon": 12.67581,
+    "manuale": true,
+    "libro": 317
+  },
+  {
+    "id": "way-36020837",
+    "osm": "way/36020837",
+    "nome": "Rifugio Fratelli Grego",
+    "url": null,
+    "gestore": "Club Alpino Italiano Società Alpina delle Giulie",
+    "lat": 46.45754,
+    "lon": 13.45516,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 314
   },
   {
     "id": "way-151660093",
@@ -803,7 +1759,21 @@
     "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DLONGO",
     "gestore": "CAI sezione di Bergamo",
     "lat": 46.03987,
-    "lon": 9.86192
+    "lon": 9.86192,
+    "manuale": true,
+    "libro": 325
+  },
+  {
+    "id": "way-183317591",
+    "osm": "way/183317591",
+    "nome": "Rifugio Furio Bianchet",
+    "url": null,
+    "gestore": "CAI Belluno",
+    "lat": 46.24346,
+    "lon": 12.16135,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 290
   },
   {
     "id": "node-12179754462",
@@ -812,7 +1782,21 @@
     "url": "https://organizzazione.cai.it/sez-boffalora-sopra-ticino/rifugio/",
     "gestore": "CAI Sezione di Boffalora sopra Ticino",
     "lat": 45.91933,
-    "lon": 8.06261
+    "lon": 8.06261,
+    "manuale": true,
+    "libro": 193
+  },
+  {
+    "id": "node-353084580",
+    "osm": "node/353084580",
+    "nome": "Rifugio Gabriele Boccalatte e Mario Piolti",
+    "url": null,
+    "gestore": "",
+    "lat": 45.85309,
+    "lon": 6.97736,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 93
   },
   {
     "id": "way-151776547",
@@ -821,7 +1805,9 @@
     "url": "https://www.rifugiogardetta.it/",
     "gestore": "Club Alpino Italiano",
     "lat": 44.40923,
-    "lon": 7.01217
+    "lon": 7.01217,
+    "manuale": true,
+    "libro": 112
   },
   {
     "id": "way-126705557",
@@ -857,7 +1843,21 @@
     "url": "https://www.rifugiogenova.it/",
     "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
     "lat": 44.1611,
-    "lon": 7.33426
+    "lon": 7.33426,
+    "manuale": true,
+    "libro": 117
+  },
+  {
+    "id": "way-128816019",
+    "osm": "way/128816019",
+    "nome": "Rifugio Gerli Porro",
+    "url": "https://www.rifugiogerliporro.it/",
+    "gestore": "C.A.I. sezione di Milano",
+    "lat": 46.29848,
+    "lon": 9.77689,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 373
   },
   {
     "id": "way-71884381",
@@ -867,6 +1867,30 @@
     "gestore": "CAI Bergamo",
     "lat": 45.92573,
     "lon": 9.56484
+  },
+  {
+    "id": "way-36021303",
+    "osm": "way/36021303",
+    "nome": "Rifugio Giacomo di Brazzà",
+    "url": "https://www.turismofvg.it/en/mountain365/rifugio-giacomo-di-brazza",
+    "gestore": "Società Alpina Friulana",
+    "lat": 46.41445,
+    "lon": 13.44657,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 308
+  },
+  {
+    "id": "way-35942653",
+    "osm": "way/35942653",
+    "nome": "Rifugio Giaf",
+    "url": "https://www.rifugiogiaf.it",
+    "gestore": "",
+    "lat": 46.42371,
+    "lon": 12.51971,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 311
   },
   {
     "id": "way-147172024",
@@ -884,7 +1908,9 @@
     "url": "https://www.rifugiodalpiaz.com/",
     "gestore": "CAI Sezione Feltre",
     "lat": 46.08926,
-    "lon": 11.84242
+    "lon": 11.84242,
+    "manuale": true,
+    "libro": 291
   },
   {
     "id": "node-6592652529",
@@ -896,12 +1922,50 @@
     "lon": 10.88941
   },
   {
+    "id": "way-109151157",
+    "osm": "way/109151157",
+    "nome": "Rifugio Giorgio Pirlo allo Spino",
+    "url": null,
+    "gestore": "Fabio Goffi;CAI Sezione di Salò",
+    "lat": 45.67799,
+    "lon": 10.55701,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 351
+  },
+  {
     "id": "way-165632946",
     "osm": "way/165632946",
     "nome": "Rifugio Giovanni Angelini",
     "url": "https://rifugiosoralsass.com/",
     "lat": 46.32639,
-    "lon": 12.17485
+    "lon": 12.17485,
+    "manuale": true,
+    "libro": 282
+  },
+  {
+    "id": "way-124047317",
+    "osm": "way/124047317",
+    "nome": "Rifugio Giovanni Bertacchi",
+    "url": "https://www.rifugi.lombardia.it/de/sondrio/madesimo/hutten-bertacchi.html",
+    "gestore": "C.A.I. sezione Vallespluga",
+    "lat": 46.46903,
+    "lon": 9.37876,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 382
+  },
+  {
+    "id": "way-114853894",
+    "osm": "way/114853894",
+    "nome": "Rifugio Giovanni Bobba",
+    "url": null,
+    "gestore": "",
+    "lat": 45.93383,
+    "lon": 7.59895,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 105
   },
   {
     "id": "way-35944076",
@@ -910,7 +1974,9 @@
     "url": "https://www.rifugiomarinelli.com/",
     "gestore": "Club Alpino Italiano Sezione di Udine",
     "lat": 46.5935,
-    "lon": 12.89695
+    "lon": 12.89695,
+    "manuale": true,
+    "libro": 316
   },
   {
     "id": "way-179868578",
@@ -919,7 +1985,9 @@
     "url": "https://www.rifugiomariotti.eu",
     "gestore": "Club Alpino Italiano Sezione di Parma",
     "lat": 44.40395,
-    "lon": 10.00538
+    "lon": 10.00538,
+    "manuale": true,
+    "libro": 409
   },
   {
     "id": "way-152522288",
@@ -928,7 +1996,9 @@
     "url": "https://www.rifugiomarini.it/",
     "gestore": "CAI PALERMO",
     "lat": 37.87622,
-    "lon": 14.02468
+    "lon": 14.02468,
+    "manuale": true,
+    "libro": 464
   },
   {
     "id": "way-61970640",
@@ -937,7 +2007,9 @@
     "url": "https://www.rifugiobuzzoni.it/",
     "gestore": "CAI Introbio, Claudio Prada",
     "lat": 45.98122,
-    "lon": 9.49304
+    "lon": 9.49304,
+    "manuale": true,
+    "libro": 362
   },
   {
     "id": "way-195710674",
@@ -946,7 +2018,9 @@
     "url": "https://rifugiogaribaldiadamello.jimdofree.com/",
     "gestore": "Club Alpino Italiano (sezione di Brescia)",
     "lat": 46.17945,
-    "lon": 10.49502
+    "lon": 10.49502,
+    "manuale": true,
+    "libro": 342
   },
   {
     "id": "way-199052486",
@@ -954,7 +2028,57 @@
     "nome": "Rifugio Giuseppe Volpi di Misurata al Mulaz",
     "url": "https://caivenezia.it/s/rifugi-e-bivacchi/rifugio-giuseppe-volpi-al-mulaz/",
     "lat": 46.31142,
-    "lon": 11.83821
+    "lon": 11.83821,
+    "manuale": true,
+    "libro": 279
+  },
+  {
+    "id": "way-152018541",
+    "osm": "way/152018541",
+    "nome": "Rifugio Gran Baita CAI Omegna",
+    "url": null,
+    "gestore": "Club Alpino Italiano Sezione di Omegna",
+    "lat": 45.88005,
+    "lon": 8.44725,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 181
+  },
+  {
+    "id": "way-36014914",
+    "osm": "way/36014914",
+    "nome": "Rifugio Grauzaria",
+    "url": "https://www.rifugiograuzaria.it/",
+    "gestore": "C.A.I. Moggio",
+    "lat": 46.47677,
+    "lon": 13.15996,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 315
+  },
+  {
+    "id": "way-191046346",
+    "osm": "way/191046346",
+    "nome": "Rifugio Gualtiero Laeng",
+    "url": "http://www.rifugi-omg.org",
+    "gestore": "Operazione Mato Grosso",
+    "lat": 45.981,
+    "lon": 10.19364,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 338
+  },
+  {
+    "id": "way-59467218",
+    "osm": "way/59467218",
+    "nome": "Rifugio Guglielmo Jervis",
+    "url": "http://www.rifugioguglielmojervis.it/",
+    "gestore": "Luca Pacino",
+    "lat": 45.43356,
+    "lon": 7.19038,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 146
   },
   {
     "id": "way-152014504",
@@ -963,7 +2087,21 @@
     "url": "https://www.caifossano.it/migliorero/",
     "gestore": "Club Alpino Italiano sezione Fossano",
     "lat": 44.28285,
-    "lon": 7.01909
+    "lon": 7.01909,
+    "manuale": true,
+    "libro": 134
+  },
+  {
+    "id": "way-36021484",
+    "osm": "way/36021484",
+    "nome": "Rifugio Guido Corsi",
+    "url": "https://www.cai-fvg.it/sentieri-e-rifugi/rifugi-e-opere-alpine/rifugi-in-fvg/615-rifugio-corsi/",
+    "gestore": "Club Alpino Italliano Società Alpina delle Giulie",
+    "lat": 46.42201,
+    "lon": 13.50025,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 319
   },
   {
     "id": "way-228873234",
@@ -972,7 +2110,33 @@
     "url": "http://www.rifugiocevedale.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.43692,
-    "lon": 10.66599
+    "lon": 10.66599,
+    "manuale": true,
+    "libro": 237
+  },
+  {
+    "id": "node-825250098",
+    "osm": "node/825250098",
+    "nome": "Rifugio Guido Muzio",
+    "url": null,
+    "gestore": "",
+    "lat": 45.45137,
+    "lon": 7.18603,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 145
+  },
+  {
+    "id": "way-151781152",
+    "osm": "way/151781152",
+    "nome": "Rifugio Guido Rey",
+    "url": "https://www.rifugioguidorey.it/",
+    "gestore": "",
+    "lat": 45.02732,
+    "lon": 6.75617,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 157
   },
   {
     "id": "way-236289501",
@@ -990,7 +2154,9 @@
     "url": "https://rifugiolaghigemelli.it/",
     "gestore": "Club Alpino Italiano Bergamo",
     "lat": 45.99299,
-    "lon": 9.80353
+    "lon": 9.80353,
+    "manuale": true,
+    "libro": 323
   },
   {
     "id": "way-71377687",
@@ -999,7 +2165,21 @@
     "url": "https://www.cai.lecco.it/?page_id=prodotti&idcontenuto=279&idparent=455&LID=0",
     "gestore": "proprietario: CAI Lecco",
     "lat": 45.95602,
-    "lon": 9.5024
+    "lon": 9.5024,
+    "manuale": true,
+    "libro": 360
+  },
+  {
+    "id": "way-595431950",
+    "osm": "way/595431950",
+    "nome": "Rifugio Leone Grandinetti",
+    "url": "https://rifugi.cai.it/shelters/924400401",
+    "gestore": "CAI Catanzaro",
+    "lat": 39.12429,
+    "lon": 16.63239,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 454
   },
   {
     "id": "way-61840394",
@@ -1008,7 +2188,9 @@
     "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DALBAN",
     "gestore": "Club Alpino Italiano - Sezione di Bergamo",
     "lat": 45.96612,
-    "lon": 10.056
+    "lon": 10.056,
+    "manuale": true,
+    "libro": 327
   },
   {
     "id": "way-112674224",
@@ -1017,7 +2199,9 @@
     "url": "https://www.rifugi.lombardia.it/sondrio/novate-mezzola/rifugio-brasca.html",
     "gestore": "CAI Milano",
     "lat": 46.26535,
-    "lon": 9.53212
+    "lon": 9.53212,
+    "manuale": true,
+    "libro": 385
   },
   {
     "id": "way-304597257",
@@ -1026,7 +2210,45 @@
     "url": "https://www.rifugi.lombardia.it/sondrio/val-masino/rifugio-gianetti.html",
     "gestore": "CAI Sezione di Milano",
     "lat": 46.28058,
-    "lon": 9.58419
+    "lon": 9.58419,
+    "manuale": true,
+    "libro": 392
+  },
+  {
+    "id": "way-151717778",
+    "osm": "way/151717778",
+    "nome": "Rifugio Luigi Mambretti",
+    "url": null,
+    "gestore": "CAI Sondrio",
+    "lat": 46.07999,
+    "lon": 9.95284,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 386
+  },
+  {
+    "id": "way-307480447",
+    "osm": "way/307480447",
+    "nome": "Rifugio Luigi Pacini",
+    "url": null,
+    "gestore": "Sezione CAI Prato",
+    "lat": 44.03429,
+    "lon": 11.05263,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 422
+  },
+  {
+    "id": "way-36021486",
+    "osm": "way/36021486",
+    "nome": "Rifugio Luigi Pellarini",
+    "url": "http://www.rifugiopellarini.com",
+    "gestore": "Club Alpino Italliano Società Alpina delle Giulie",
+    "lat": 46.44044,
+    "lon": 13.50867,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 312
   },
   {
     "id": "way-39670282",
@@ -1035,7 +2257,33 @@
     "url": "https://www.rifugiovaccarone.eu/",
     "gestore": "CAI",
     "lat": 45.15397,
-    "lon": 6.91701
+    "lon": 6.91701,
+    "manuale": true,
+    "libro": 153
+  },
+  {
+    "id": "way-152014090",
+    "osm": "way/152014090",
+    "nome": "Rifugio Malinvern",
+    "url": "https://www.rifugiomalinvern.it/",
+    "gestore": "",
+    "lat": 44.22026,
+    "lon": 7.18463,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 135
+  },
+  {
+    "id": "way-36021744",
+    "osm": "way/36021744",
+    "nome": "Rifugio Maniago",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione di Maniago",
+    "lat": 46.32146,
+    "lon": 12.39267,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 305
   },
   {
     "id": "way-76139910",
@@ -1047,13 +2295,27 @@
     "lon": 10.63578
   },
   {
+    "id": "way-362516946",
+    "osm": "way/362516946",
+    "nome": "Rifugio Marco Balicco all'Azzaredo",
+    "url": null,
+    "gestore": "Club Alpino Italiano",
+    "lat": 46.0549,
+    "lon": 9.66348,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 329
+  },
+  {
     "id": "way-151620600",
     "osm": "way/151620600",
     "nome": "Rifugio Marco e Rosa",
     "url": "https://www.sondrioevalmalenco.it/it/dove-dormire/rifugio-marco-e-rosa",
     "gestore": "CAI sezione Valtellinese - Sondrio",
     "lat": 46.37364,
-    "lon": 9.91039
+    "lon": 9.91039,
+    "manuale": true,
+    "libro": 380
   },
   {
     "id": "way-38612573",
@@ -1062,7 +2324,9 @@
     "url": "https://www.rifugiobrentei.it",
     "gestore": "Club Alpino Italiano",
     "lat": 46.17524,
-    "lon": 10.87603
+    "lon": 10.87603,
+    "manuale": true,
+    "libro": 244
   },
   {
     "id": "way-151713565",
@@ -1080,7 +2344,21 @@
     "url": "http://www.rifugiomarialuisa.it/",
     "gestore": "CAI Sezione di Busto Arsizio",
     "lat": 46.43471,
-    "lon": 8.42793
+    "lon": 8.42793,
+    "manuale": true,
+    "libro": 172
+  },
+  {
+    "id": "way-183196061",
+    "osm": "way/183196061",
+    "nome": "Rifugio Maria Vittoria Torrani",
+    "url": "https://www.caiconegliano.it/informazioni/rifugi-e-opere-alpine/rifugio-torrani/",
+    "gestore": "",
+    "lat": 46.37858,
+    "lon": 12.05666,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 297
   },
   {
     "id": "way-146493449",
@@ -1089,7 +2367,45 @@
     "url": "https://www.rifugiomarinellibombardieri.it",
     "gestore": "CAI sezione Valtellinese - Sondrio",
     "lat": 46.34456,
-    "lon": 9.90512
+    "lon": 9.90512,
+    "manuale": true,
+    "libro": 381
+  },
+  {
+    "id": "way-151620971",
+    "osm": "way/151620971",
+    "nome": "Rifugio Mario Del Grande-Remo Camerini",
+    "url": null,
+    "gestore": "Club Alpino Italiano di Sovico",
+    "lat": 46.30863,
+    "lon": 9.74197,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 372
+  },
+  {
+    "id": "way-87793181",
+    "osm": "way/87793181",
+    "nome": "Rifugio Mario Fraccaroli",
+    "url": null,
+    "gestore": "",
+    "lat": 45.72362,
+    "lon": 11.12892,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 223
+  },
+  {
+    "id": "way-73130756",
+    "osm": "way/73130756",
+    "nome": "Rifugio Mario Merelli al Coca",
+    "url": "https://www.rifugiococa.it/",
+    "gestore": "",
+    "lat": 46.05476,
+    "lon": 10.00988,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 335
   },
   {
     "id": "way-151770924",
@@ -1101,12 +2417,26 @@
     "lon": 13.5756
   },
   {
+    "id": "way-36416673",
+    "osm": "way/36416673",
+    "nome": "Rifugio Mario Premuda",
+    "url": null,
+    "gestore": "Società Alpina delle Giulie (sez. di Trieste del CAI)",
+    "lat": 45.61936,
+    "lon": 13.86584,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 306
+  },
+  {
     "id": "way-183195927",
     "osm": "way/183195927",
     "nome": "Rifugio Mario Vazzoler",
     "url": "https://www.rifugiovazzoler.com/",
     "lat": 46.35412,
-    "lon": 12.031
+    "lon": 12.031,
+    "manuale": true,
+    "libro": 292
   },
   {
     "id": "way-73196824",
@@ -1115,7 +2445,45 @@
     "url": "https://cairieti.it/",
     "gestore": "CAI Rieti",
     "lat": 42.46736,
-    "lon": 12.99001
+    "lon": 12.99001,
+    "manuale": true,
+    "libro": 436
+  },
+  {
+    "id": "way-112184075",
+    "osm": "way/112184075",
+    "nome": "Rifugio Melano Casa Canada",
+    "url": "http://www.casacanada.eu",
+    "gestore": "",
+    "lat": 44.96659,
+    "lon": 7.30111,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 152
+  },
+  {
+    "id": "way-82330247",
+    "osm": "way/82330247",
+    "nome": "Rifugio Menaggio",
+    "url": "http://rifugiomenaggio.eu",
+    "gestore": "Rifugio Menaggio di Dario Embi",
+    "lat": 46.06025,
+    "lon": 9.21867,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 356
+  },
+  {
+    "id": "way-808505798",
+    "osm": "way/808505798",
+    "nome": "Rifugio Mettolo Castellino",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione Mondovì",
+    "lat": 44.24605,
+    "lon": 7.74221,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 119
   },
   {
     "id": "way-152008386",
@@ -1124,7 +2492,57 @@
     "url": "https://www.rifugiomondovi.com",
     "gestore": "CAI Mondovì",
     "lat": 44.19153,
-    "lon": 7.73173
+    "lon": 7.73173,
+    "manuale": true,
+    "libro": 128
+  },
+  {
+    "id": "way-152008782",
+    "osm": "way/152008782",
+    "nome": "Rifugio Mongioie",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione di Albenga",
+    "lat": 44.15214,
+    "lon": 7.77552,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 123
+  },
+  {
+    "id": "way-531224184",
+    "osm": "way/531224184",
+    "nome": "Rifugio Monte Barone",
+    "url": null,
+    "gestore": "",
+    "lat": 45.72806,
+    "lon": 8.16171,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 108
+  },
+  {
+    "id": "node-353085969",
+    "osm": "node/353085969",
+    "nome": "Rifugio Monte Bianco",
+    "url": "http://www.rifugiomontebianco.com/",
+    "gestore": "",
+    "lat": 45.80058,
+    "lon": 6.93089,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 98
+  },
+  {
+    "id": "way-201841338",
+    "osm": "way/201841338",
+    "nome": "Rifugio Monte Grai - Silvio Lepanto",
+    "url": null,
+    "gestore": "CAI Ventimiglia",
+    "lat": 43.99684,
+    "lon": 7.6737,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 201
   },
   {
     "id": "way-152010650",
@@ -1136,13 +2554,39 @@
     "lon": 7.31333
   },
   {
+    "id": "node-353049828",
+    "osm": "node/353049828",
+    "nome": "Rifugio Nacamuli al col Collon",
+    "url": "https://www.caitorino.it/rifugi/nacamuli/",
+    "gestore": "Maurizio Piffari",
+    "lat": 45.94845,
+    "lon": 7.50052,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 89
+  },
+  {
     "id": "way-151754766",
     "osm": "way/151754766",
     "nome": "Rifugio Nani Tagliaferri",
     "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DTAGLI",
     "gestore": "Club Alpino Italiano sezione di Bergamo",
     "lat": 46.05544,
-    "lon": 10.11446
+    "lon": 10.11446,
+    "manuale": true,
+    "libro": 331
+  },
+  {
+    "id": "node-2783884241",
+    "osm": "node/2783884241",
+    "nome": "Rifugio Nello Conti",
+    "url": null,
+    "gestore": "Sezione CAI Massa",
+    "lat": 44.09767,
+    "lon": 10.23224,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 421
   },
   {
     "id": "way-639168094",
@@ -1154,13 +2598,99 @@
     "lon": 12.87701
   },
   {
+    "id": "way-490686818",
+    "osm": "way/490686818",
+    "nome": "Rifugio Nicola D'arcangelo",
+    "url": "https://www.isoladelgransasso.it/",
+    "gestore": "",
+    "lat": 42.45959,
+    "lon": 13.59243,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 448
+  },
+  {
+    "id": "way-36021607",
+    "osm": "way/36021607",
+    "nome": "Rifugio Nino Flaiban e Fabio Pacherini",
+    "url": null,
+    "gestore": "",
+    "lat": 46.38231,
+    "lon": 12.56096,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 310
+  },
+  {
+    "id": "way-196853516",
+    "osm": "way/196853516",
+    "nome": "Rifugio Noaschetta",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione Rivarolo Canavese",
+    "lat": 45.46494,
+    "lon": 7.3221,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 156
+  },
+  {
+    "id": "way-200226208",
+    "osm": "way/200226208",
+    "nome": "Rifugio Nuvolau",
+    "url": "https://rifugionuvolau.it/",
+    "gestore": "",
+    "lat": 46.49524,
+    "lon": 12.04573,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 277
+  },
+  {
+    "id": "way-199506055",
+    "osm": "way/199506055",
+    "nome": "Rifugio Onorio Falier",
+    "url": "http://rifugiofalier.altervista.org/",
+    "gestore": "",
+    "lat": 46.42485,
+    "lon": 11.86271,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 287
+  },
+  {
+    "id": "way-151622401",
+    "osm": "way/151622401",
+    "nome": "Rifugio Ottorino Donati",
+    "url": "https://www.diska.it/rifdonati.asp",
+    "gestore": "C.A.I. Sondrio",
+    "lat": 46.09579,
+    "lon": 9.9671,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 387
+  },
+  {
+    "id": "node-353049783",
+    "osm": "node/353049783",
+    "nome": "Rifugio Ottorino Mezzalama",
+    "url": null,
+    "gestore": "CAI sezione di Torino",
+    "lat": 45.9137,
+    "lon": 7.75943,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 87
+  },
+  {
     "id": "way-152013250",
     "osm": "way/152013250",
     "nome": "Rifugio Pagarì",
     "url": "http://www.rifugiopagari.com/",
     "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
     "lat": 44.12392,
-    "lon": 7.40644
+    "lon": 7.40644,
+    "manuale": true,
+    "libro": 116
   },
   {
     "id": "way-487174724",
@@ -1169,7 +2699,9 @@
     "url": "https://www.sat.tn.it/rifugio-paludei/QQ",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 45.97127,
-    "lon": 11.22441
+    "lon": 11.22441,
+    "manuale": true,
+    "libro": 229
   },
   {
     "id": "way-198366475",
@@ -1178,7 +2710,9 @@
     "url": "https://www.caivenaria.it/",
     "gestore": "CAI Sezione di Venaria Reale",
     "lat": 45.37555,
-    "lon": 7.18358
+    "lon": 7.18358,
+    "manuale": true,
+    "libro": 154
   },
   {
     "id": "way-151749682",
@@ -1187,7 +2721,9 @@
     "url": "https://www.rifugi.lombardia.it/brescia/saviore-delladamello/rifugio-prudenzini.html",
     "gestore": "Club Alpino Italiano (sezione di Brescia)",
     "lat": 46.12361,
-    "lon": 10.5018
+    "lon": 10.5018,
+    "manuale": true,
+    "libro": 347
   },
   {
     "id": "node-13984772785",
@@ -1214,7 +2750,69 @@
     "url": "https://www.satcles.it/rifpeller/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.3222,
-    "lon": 10.95269
+    "lon": 10.95269,
+    "manuale": true,
+    "libro": 231
+  },
+  {
+    "id": "way-152004978",
+    "osm": "way/152004978",
+    "nome": "Rifugio Pian Cavallone",
+    "url": null,
+    "gestore": "CAI Verbano",
+    "lat": 46.01334,
+    "lon": 8.53933,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 173
+  },
+  {
+    "id": "way-110978043",
+    "osm": "way/110978043",
+    "nome": "Rifugio Pian de Fontana",
+    "url": "http://www.piandefontana.it/",
+    "gestore": "",
+    "lat": 46.26195,
+    "lon": 12.17592,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 283
+  },
+  {
+    "id": "node-2949839549",
+    "osm": "node/2949839549",
+    "nome": "Rifugio Pian della Ballotta",
+    "url": null,
+    "gestore": "",
+    "lat": 45.46009,
+    "lon": 7.11593,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 147
+  },
+  {
+    "id": "way-202326965",
+    "osm": "way/202326965",
+    "nome": "Rifugio Pian delle Bosse",
+    "url": null,
+    "gestore": "Club Alpino Italiano Sezione Loano",
+    "lat": 44.17423,
+    "lon": 8.20715,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 203
+  },
+  {
+    "id": "way-157253905",
+    "osm": "way/157253905",
+    "nome": "Rifugio Pier Fortunato Calvi",
+    "url": null,
+    "gestore": "CAI Sappada",
+    "lat": 46.62395,
+    "lon": 12.72689,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 289
   },
   {
     "id": "way-380137580",
@@ -1223,7 +2821,9 @@
     "url": "https://www.rifugiogarelli.com/",
     "gestore": "Club Alpino Italiano sezione di Mondovì",
     "lat": 44.18881,
-    "lon": 7.68773
+    "lon": 7.68773,
+    "manuale": true,
+    "libro": 113
   },
   {
     "id": "way-152003351",
@@ -1232,7 +2832,33 @@
     "url": "https://rifugiocrosta.info",
     "gestore": "Club Alpino Italiano",
     "lat": 46.23642,
-    "lon": 8.25712
+    "lon": 8.25712,
+    "manuale": true,
+    "libro": 184
+  },
+  {
+    "id": "way-383877720",
+    "osm": "way/383877720",
+    "nome": "Rifugio Pietro Galassi",
+    "url": "https://www.rifugiogalassi.it/",
+    "gestore": "",
+    "lat": 46.47068,
+    "lon": 12.26193,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 271
+  },
+  {
+    "id": "way-151748682",
+    "osm": "way/151748682",
+    "nome": "Rifugio Pizzini-Frattola",
+    "url": "https://www.rifugiopizzini.it/",
+    "gestore": "Claudio Compagnoni",
+    "lat": 46.45277,
+    "lon": 10.57859,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 395
   },
   {
     "id": "way-87793189",
@@ -1249,7 +2875,9 @@
     "nome": "Rifugio Pordenone",
     "url": "https://www.rifugiopordenone.it/",
     "lat": 46.38145,
-    "lon": 12.48994
+    "lon": 12.48994,
+    "manuale": true,
+    "libro": 303
   },
   {
     "id": "way-519313720",
@@ -1267,7 +2895,45 @@
     "url": "https://www.prabello.it/",
     "gestore": "CAI Monteolimpino",
     "lat": 45.91324,
-    "lon": 9.07284
+    "lon": 9.07284,
+    "manuale": true,
+    "libro": 353
+  },
+  {
+    "id": "way-129947081",
+    "osm": "way/129947081",
+    "nome": "Rifugio Pradidali",
+    "url": "https://www.rifugiopradidali.com",
+    "gestore": "",
+    "lat": 46.24429,
+    "lon": 11.8543,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 242
+  },
+  {
+    "id": "node-3332919243",
+    "osm": "node/3332919243",
+    "nome": "Rifugio Primo Bonasson",
+    "url": null,
+    "gestore": "CAI Vigezzo",
+    "lat": 46.23368,
+    "lon": 8.4533,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 182
+  },
+  {
+    "id": "way-36021790",
+    "osm": "way/36021790",
+    "nome": "Rifugio Pussa",
+    "url": null,
+    "gestore": "Club Alpino Italiano - Sezione di Claut",
+    "lat": 46.34542,
+    "lon": 12.59519,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 304
   },
   {
     "id": "way-303518020",
@@ -1276,7 +2942,9 @@
     "url": "https://www.rifugioquintinosella.com/index_d.asp",
     "gestore": "CAI Biella",
     "lat": 45.90112,
-    "lon": 7.79278
+    "lon": 7.79278,
+    "manuale": true,
+    "libro": 99
   },
   {
     "id": "way-151750040",
@@ -1285,7 +2953,21 @@
     "url": "https://www.rifugioquintoalpini.it/",
     "gestore": "CAI sezione di Milano",
     "lat": 46.48168,
-    "lon": 10.53826
+    "lon": 10.53826,
+    "manuale": true,
+    "libro": 396
+  },
+  {
+    "id": "node-3332208420",
+    "osm": "node/3332208420",
+    "nome": "Rifugio Regi",
+    "url": "https://www.caivigezzo.org/rifugi/rifugio-regi/",
+    "gestore": "Cai Vigezzo",
+    "lat": 46.18023,
+    "lon": 8.4271,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 179
   },
   {
     "id": "way-152020401",
@@ -1294,7 +2976,9 @@
     "url": "https://www.rifugiocortevecchio.it/",
     "gestore": "CAI Gravellona Toce",
     "lat": 45.95057,
-    "lon": 8.3618
+    "lon": 8.3618,
+    "manuale": true,
+    "libro": 177
   },
   {
     "id": "way-119939325",
@@ -1312,7 +2996,9 @@
     "url": "http://it-it.facebook.com/pages/rifugio-riella/106902016025021",
     "gestore": "Club Alpino Italiano - sezione di Como",
     "lat": 45.86203,
-    "lon": 9.19785
+    "lon": 9.19785,
+    "manuale": true,
+    "libro": 354
   },
   {
     "id": "way-120656176",
@@ -1321,7 +3007,9 @@
     "url": "https://www.rifugioolmo.it/",
     "gestore": "CAI sezione di Clusone",
     "lat": 45.94826,
-    "lon": 10.03766
+    "lon": 10.03766,
+    "manuale": true,
+    "libro": 326
   },
   {
     "id": "way-146494920",
@@ -1330,7 +3018,21 @@
     "url": "https://rifugiobignami.it",
     "gestore": "CAI sezione di Milano",
     "lat": 46.32934,
-    "lon": 9.95021
+    "lon": 9.95021,
+    "manuale": true,
+    "libro": 378
+  },
+  {
+    "id": "way-114876933",
+    "osm": "way/114876933",
+    "nome": "Rifugio Roccoli Lorla",
+    "url": null,
+    "gestore": "CAI sezione di Dervio",
+    "lat": 46.09639,
+    "lon": 9.36702,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 363
   },
   {
     "id": "way-292970157",
@@ -1338,7 +3040,9 @@
     "nome": "Rifugio Roda di Vael",
     "url": "https://www.rodadivael.it/",
     "lat": 46.42017,
-    "lon": 11.63012
+    "lon": 11.63012,
+    "manuale": true,
+    "libro": 261
   },
   {
     "id": "node-9425858364",
@@ -1347,7 +3051,21 @@
     "url": "http://www.rifugiozamboni.com/zamboni-zappa-berghutte/",
     "gestore": "Club Alpino Italiano Milano",
     "lat": 45.95316,
-    "lon": 7.9179
+    "lon": 7.9179,
+    "manuale": true,
+    "libro": 174
+  },
+  {
+    "id": "way-61572334",
+    "osm": "way/61572334",
+    "nome": "Rifugio Rosalba",
+    "url": null,
+    "gestore": "Club Alpino Italiano - Sezione di Milano",
+    "lat": 45.92228,
+    "lon": 9.37616,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 364
   },
   {
     "id": "way-240938276",
@@ -1355,7 +3073,57 @@
     "nome": "Rifugio Rosetta \"Giovanni Pedrotti\"",
     "url": "https://www.rifugiorosetta.it/",
     "lat": 46.26744,
-    "lon": 11.83902
+    "lon": 11.83902,
+    "manuale": true,
+    "libro": 251
+  },
+  {
+    "id": "way-191045190",
+    "osm": "way/191045190",
+    "nome": "Rifugio San Fermo",
+    "url": null,
+    "gestore": "",
+    "lat": 45.95934,
+    "lon": 10.16955,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 337
+  },
+  {
+    "id": "way-62297304",
+    "osm": "way/62297304",
+    "nome": "Rifugio Sandro Occhi all'Aviolo",
+    "url": "https://www.rifugioaviolo.com/",
+    "gestore": "Simona Zani",
+    "lat": 46.19765,
+    "lon": 10.41483,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 341
+  },
+  {
+    "id": "way-196201686",
+    "osm": "way/196201686",
+    "nome": "Rifugio Sanremo",
+    "url": null,
+    "gestore": "",
+    "lat": 44.05742,
+    "lon": 7.73498,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 202
+  },
+  {
+    "id": "way-595461256",
+    "osm": "way/595461256",
+    "nome": "Rifugio Santa Pupa",
+    "url": null,
+    "gestore": "CAI L'Aquila",
+    "lat": 42.46491,
+    "lon": 13.30294,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 439
   },
   {
     "id": "node-2187349647",
@@ -1364,7 +3132,21 @@
     "url": "http://www.caiolgiate.it/rifugio.php",
     "gestore": "Club Alpino Italiano - Sezione di Olgiate Olona",
     "lat": 45.87748,
-    "lon": 7.95891
+    "lon": 7.95891,
+    "manuale": true,
+    "libro": 187
+  },
+  {
+    "id": "way-151784847",
+    "osm": "way/151784847",
+    "nome": "Rifugio Savigliano",
+    "url": null,
+    "gestore": "Club Alpino Italiano Sezione di Savigliano",
+    "lat": 44.62697,
+    "lon": 7.02436,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 127
   },
   {
     "id": "way-61579198",
@@ -1374,6 +3156,18 @@
     "gestore": "Club Alpino Italiano",
     "lat": 45.48591,
     "lon": 7.14345
+  },
+  {
+    "id": "way-151608622",
+    "osm": "way/151608622",
+    "nome": "Rifugio Savona",
+    "url": null,
+    "gestore": "CAI Savona",
+    "lat": 44.19873,
+    "lon": 7.93348,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 120
   },
   {
     "id": "way-199056277",
@@ -1408,7 +3202,21 @@
     "url": "http://rifugiognutti.it/",
     "gestore": "Club Alpino Italiano - Sezione di Brescia",
     "lat": 46.1313,
-    "lon": 10.45386
+    "lon": 10.45386,
+    "manuale": true,
+    "libro": 349
+  },
+  {
+    "id": "way-289394722",
+    "osm": "way/289394722",
+    "nome": "Rifugio Sette Selle",
+    "url": null,
+    "gestore": "Società degli Alpinisti Tridentini",
+    "lat": 46.13233,
+    "lon": 11.39236,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 235
   },
   {
     "id": "way-232381119",
@@ -1417,7 +3225,21 @@
     "url": "https://www.rifugiodorigoni.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.46063,
-    "lon": 10.75193
+    "lon": 10.75193,
+    "manuale": true,
+    "libro": 243
+  },
+  {
+    "id": "way-595073897",
+    "osm": "way/595073897",
+    "nome": "Rifugio Somma Lombardo",
+    "url": null,
+    "gestore": "CAI Somma Lombardo",
+    "lat": 46.42057,
+    "lon": 8.35307,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 171
   },
   {
     "id": "way-183315385",
@@ -1425,7 +3247,9 @@
     "nome": "Rifugio Sommariva al Pramperet",
     "url": "https://www.rifugiosommarivaalpramperet.it/",
     "lat": 46.28898,
-    "lon": 12.16365
+    "lon": 12.16365,
+    "manuale": true,
+    "libro": 284
   },
   {
     "id": "way-95877357",
@@ -1434,7 +3258,9 @@
     "url": "https://www.rifugiodenza.com/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.24342,
-    "lon": 10.65524
+    "lon": 10.65524,
+    "manuale": true,
+    "libro": 259
   },
   {
     "id": "way-61376550",
@@ -1443,7 +3269,21 @@
     "url": "https://www.rifugiostivo.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 45.92114,
-    "lon": 10.96192
+    "lon": 10.96192,
+    "manuale": true,
+    "libro": 224
+  },
+  {
+    "id": "way-257816409",
+    "osm": "way/257816409",
+    "nome": "Rifugio Stroppia",
+    "url": "https://www.caisaluzzo.it/index.php/rifugi/rifugio-stroppia",
+    "gestore": "",
+    "lat": 44.50937,
+    "lon": 6.89834,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 110
   },
   {
     "id": "way-122374780",
@@ -1452,6 +3292,18 @@
     "url": "https://www.rifugiotaramelli.it/",
     "lat": 46.39462,
     "lon": 11.74031
+  },
+  {
+    "id": "way-508292476",
+    "osm": "way/508292476",
+    "nome": "Rifugio Taranta Peligna",
+    "url": null,
+    "gestore": "CAI Lanciano",
+    "lat": 42.03375,
+    "lon": 14.14227,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 446
   },
   {
     "id": "way-430219752",
@@ -1463,13 +3315,27 @@
     "lon": 7.09683
   },
   {
+    "id": "way-474904366",
+    "osm": "way/474904366",
+    "nome": "Rifugio Telespazio",
+    "url": "http://caiavezzano.it/",
+    "gestore": "CAI Avezzano",
+    "lat": 42.1363,
+    "lon": 13.48,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 441
+  },
+  {
     "id": "way-295875967",
     "osm": "way/295875967",
     "nome": "Rifugio Teodulo",
     "url": "https://www.cervinia.it/",
     "gestore": "C.A.I. Torino",
     "lat": 45.94406,
-    "lon": 7.70851
+    "lon": 7.70851,
+    "manuale": true,
+    "libro": 104
   },
   {
     "id": "way-76706584",
@@ -1487,7 +3353,9 @@
     "url": "https://www.rifugiotosapedrotti.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.15416,
-    "lon": 10.89874
+    "lon": 10.89874,
+    "manuale": true,
+    "libro": 250
   },
   {
     "id": "way-74495667",
@@ -1495,7 +3363,21 @@
     "nome": "Rifugio Vajolet",
     "url": "https://www.rifugiovajolet.com/",
     "lat": 46.45855,
-    "lon": 11.63273
+    "lon": 11.63273,
+    "manuale": true,
+    "libro": 240
+  },
+  {
+    "id": "node-11138943607",
+    "osm": "node/11138943607",
+    "nome": "Rifugio Val Amola-Giovanni Segantini",
+    "url": null,
+    "gestore": "",
+    "lat": 46.20911,
+    "lon": 10.71079,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 233
   },
   {
     "id": "way-38564403",
@@ -1504,7 +3386,9 @@
     "url": "https://www.rifugioagostini.com/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.14243,
-    "lon": 10.86948
+    "lon": 10.86948,
+    "manuale": true,
+    "libro": 249
   },
   {
     "id": "way-82967465",
@@ -1513,7 +3397,21 @@
     "url": "https://www.sat.tn.it/rifugio-val-di-fumo/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.08447,
-    "lon": 10.56253
+    "lon": 10.56253,
+    "manuale": true,
+    "libro": 232
+  },
+  {
+    "id": "way-257818306",
+    "osm": "way/257818306",
+    "nome": "Rifugio Valcaira - Ezio Arduino",
+    "url": null,
+    "gestore": "CAI Ormea",
+    "lat": 44.16376,
+    "lon": 7.84538,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 122
   },
   {
     "id": "way-133327655",
@@ -1522,7 +3420,21 @@
     "url": "https://www.rifugiovallanta.it/",
     "gestore": "Club Alpino Italiano",
     "lat": 44.66567,
-    "lon": 7.06449
+    "lon": 7.06449,
+    "manuale": true,
+    "libro": 126
+  },
+  {
+    "id": "way-76605576",
+    "osm": "way/76605576",
+    "nome": "Rifugio Valtellina",
+    "url": null,
+    "gestore": "",
+    "lat": 46.13211,
+    "lon": 10.1618,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 369
   },
   {
     "id": "way-200789472",
@@ -1539,7 +3451,21 @@
     "url": "https://www.rifugiovincenzosebastiani.it/",
     "gestore": "CAI Roma",
     "lat": 42.17908,
-    "lon": 13.39242
+    "lon": 13.39242,
+    "manuale": true,
+    "libro": 444
+  },
+  {
+    "id": "way-132416702",
+    "osm": "way/132416702",
+    "nome": "Rifugio Vitale Giacoletti",
+    "url": "https://www.giacoletti.it",
+    "gestore": "C.A.I. Barge",
+    "lat": 44.69671,
+    "lon": 7.07594,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 114
   },
   {
     "id": "way-58526794",
@@ -1548,7 +3474,9 @@
     "url": "https://www.rifugiovittorioemanuele.com",
     "gestore": "CAI Sezione di Torino",
     "lat": 45.51267,
-    "lon": 7.22961
+    "lon": 7.22961,
+    "manuale": true,
+    "libro": 103
   },
   {
     "id": "node-1666029174",
@@ -1557,7 +3485,9 @@
     "url": "https://www.rifugiosella.com/",
     "gestore": "CAI Biella",
     "lat": 45.5802,
-    "lon": 7.30327
+    "lon": 7.30327,
+    "manuale": true,
+    "libro": 91
   },
   {
     "id": "way-145204125",
@@ -1575,7 +3505,33 @@
     "url": "http://www.dodiciapostoli.it/",
     "gestore": "Società degli Alpinisti Tridentini",
     "lat": 46.15065,
-    "lon": 10.84741
+    "lon": 10.84741,
+    "manuale": true,
+    "libro": 254
+  },
+  {
+    "id": "way-152222844",
+    "osm": "way/152222844",
+    "nome": "Rittner Horn Haus - Rifugio Corno del Renon",
+    "url": "https://schutzhaus-rittner-horn.com/",
+    "gestore": "",
+    "lat": 46.61469,
+    "lon": 11.4614,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 208
+  },
+  {
+    "id": "way-121834831",
+    "osm": "way/121834831",
+    "nome": "Schlernhaus - Rifugio Bolzano",
+    "url": "https://www.schlernhaus.it/",
+    "gestore": "",
+    "lat": 46.50732,
+    "lon": 11.57463,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 217
   },
   {
     "id": "way-152266832",
@@ -1583,7 +3539,9 @@
     "nome": "Utia de Puez",
     "url": "https://www.rifugiopuez.it/",
     "lat": 46.59011,
-    "lon": 11.82924
+    "lon": 11.82924,
+    "manuale": true,
+    "libro": 219
   },
   {
     "id": "way-42227260",
@@ -1591,7 +3549,9 @@
     "nome": "Utia Pisciadù - Pisciadù Hütte - Rifugio Franco Cavazza al Pisciadù",
     "url": "https://www.rifugiopisciadu.it/",
     "lat": 46.53642,
-    "lon": 11.8218
+    "lon": 11.8218,
+    "manuale": true,
+    "libro": 214
   },
   {
     "id": "way-355326941",
@@ -1599,7 +3559,9 @@
     "nome": "Velo della Madonna",
     "url": "https://www.rifugiovelodellamadonna.it/",
     "lat": 46.23134,
-    "lon": 11.84274
+    "lon": 11.84274,
+    "manuale": true,
+    "libro": 252
   },
   {
     "id": "way-152263569",
