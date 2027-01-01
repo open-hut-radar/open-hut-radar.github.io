@@ -116,9 +116,26 @@ def fetch_region(code: str) -> list[dict]:
                     variants.append(tokens(v))
         if not variants or lat is None:
             continue
+        kind = {"alpine_hut": "rifugio", "wilderness_hut": "bivacco"}.get(tags.get("tourism"), "altro")
         huts.append({"osm": f"{el['type']}/{el['id']}", "tags": tags, "variants": variants,
-                     "lat": round(lat, 5), "lon": round(lon, 5), "bivacco": tags.get("tourism") == "wilderness_hut"})
-    return huts
+                     "lat": round(lat, 5), "lon": round(lon, 5), "kind": kind, "bivacco": kind == "bivacco"})
+    return dedupe(huts)
+
+
+def dedupe(huts: list[dict]) -> list[dict]:
+    """Lo stesso rifugio è spesso su OSM più volte (edificio, ristorante, punto): tiene un solo elemento
+    per nome entro ~1 km, preferendo quello segnato come rifugio, poi quello con sito, poi l'area (way)."""
+    rank = lambda h: ({"rifugio": 0, "bivacco": 1}.get(h["kind"], 2),
+                      0 if (h["tags"].get("website") or h["tags"].get("contact:website")) else 1,
+                      0 if h["osm"].startswith("way/") else 1)
+    kept: list[dict] = []
+    for h in sorted(huts, key=rank):
+        key = tuple(sorted(h["variants"][0]))
+        if any(tuple(sorted(k["variants"][0])) == key and abs(k["lat"] - h["lat"]) < 0.01 and abs(k["lon"] - h["lon"]) < 0.014
+               for k in kept):
+            continue
+        kept.append(h)
+    return kept
 
 
 def same(book_tok: str, cand_tok: str) -> bool:
@@ -149,7 +166,7 @@ def score(book_name: str, hut: dict) -> tuple[float, float, float, bool]:
             cov, prec = hit / len(group), used / len(cand)
             if not any(c in group for c in exact) or (cov < 0.99 and prec < 0.5):
                 continue
-            s = cov + prec + 0.1 * len(group) / len(whole) - (0.2 if hut["bivacco"] else 0)
+            s = cov + prec + 0.1 * len(group) / len(whole) - {"rifugio": 0, "bivacco": 0.2}.get(hut.get("kind"), 0.3)
             main_only = prec >= 0.99 and all(c in mains for c in exact)
             best = max(best, (s, cov, prec, main_only))
     return best
@@ -167,7 +184,9 @@ def choose(row: dict, region_huts: list[dict], all_huts: dict[str, dict]) -> dic
         ranked = [r for r in ranked if r[0][1] >= SURE_COVERAGE and r[0][2] >= SURE_PRECISION]
         fuori = True
     if not ranked:
-        return {"esito": "non_trovato", "hut": None}
+        rare = {t for t in tokens(row["nome"]) if len(t) >= 4 and t not in COMMON}
+        similar = [h["tags"].get("name", "") for h in region_huts if rare & {t for v in h["variants"] for t in v}]
+        return {"esito": "non_trovato", "hut": None, "simili": similar[:3]}
     (s, cov, prec, main_only), hut = ranked[0]
     margin = s - ranked[1][0][0] if len(ranked) > 1 else 1.0
     sure = margin >= SURE_MARGIN and ((cov >= SURE_COVERAGE and prec >= SURE_PRECISION) or main_only)
@@ -228,6 +247,8 @@ def main() -> None:
                 entry["fuori_regione"] = True
             if r.get("alternative") and r["esito"] == "da_verificare":
                 entry["alternative"] = r["alternative"]
+        if r.get("simili"):
+            entry["simili"] = r["simili"]
         report.append(entry)
         if not hut or r["esito"] not in ("sicuro", "forzato"):
             continue
@@ -255,7 +276,8 @@ def main() -> None:
     for x in report:
         if x["esito"] not in ("sicuro", "forzato"):
             print(f"  {x['esito']}: p.{x['pagina']} {x['nome']} ({x['regione']})"
-                  + (f" -> {x['osm_nome']} {x['osm']}" if x.get("osm") else ""))
+                  + (f" -> {x['osm_nome']} {x['osm']}" if x.get("osm") else "")
+                  + (f" (simili su OSM: {'; '.join(x['simili'])})" if x.get("simili") else ""))
 
 
 if __name__ == "__main__":
