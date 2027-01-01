@@ -91,6 +91,17 @@
         .filter((e) => e.type !== 'area' && e.tags)
         .map(toHut)
         .filter(Boolean);
+      // rifugi dell'elenco che su OSM non sono segnati come rifugio (es. albergo): aggiunti dai nostri dati
+      const have = new Set(state.huts.map((h) => h.id));
+      for (const h of caiList) {
+        if (have.has(h.osm) || !b.contains([h.lat, h.lon])) continue;
+        const [type, id] = h.osm.split('/');
+        const tags = { tourism: 'alpine_hut', name: h.nome };
+        if (h.url) tags.website = h.url;
+        if (h.gestore) tags.operator = h.gestore;
+        const hut = toHut({ type, id, lat: h.lat, lon: h.lon, tags });
+        if (hut) state.huts.push(hut);
+      }
       evaluateAll();
       renderMarkers();
       renderList();
@@ -153,6 +164,7 @@
   /* ---------- Dates read from the huts' own websites (data/aperture.json) ---------- */
   const webData = new Map(); // "node/123" -> entry
   const caiIds = new Set(); // rifugi dell'elenco (OSM CAI e libro CAI): contano come CAI anche senza gestore su OSM
+  const caiList = []; // le stesse voci, con posizione, per mostrarle anche se OSM non le segna come rifugio
   const webDataReady = Promise.all([
     fetch('data/aperture.json', { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : { rifugi: {} }))
@@ -164,7 +176,16 @@
       .catch(() => {}),
     fetch('data/rifugi.json', { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : []))
-      .then((list) => { for (const h of Array.isArray(list) ? list : []) if (h && typeof h.osm === 'string') caiIds.add(h.osm); })
+      .then((list) => {
+        for (const h of Array.isArray(list) ? list : []) {
+          if (!h || typeof h.osm !== 'string' || !/^(node|way|relation)\/\d+$/.test(h.osm)) continue;
+          caiIds.add(h.osm);
+          if (Number.isFinite(h.lat) && Number.isFinite(h.lon) && typeof h.nome === 'string') {
+            caiList.push({ osm: h.osm, lat: h.lat, lon: h.lon, nome: h.nome,
+              url: typeof h.url === 'string' ? h.url : '', gestore: typeof h.gestore === 'string' ? h.gestore : '' });
+          }
+        }
+      })
       .catch(() => {}),
   ]);
 
