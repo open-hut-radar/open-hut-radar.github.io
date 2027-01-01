@@ -10,7 +10,8 @@
       "gestore": "",
       "sito": "https://www.rifugioaosta.it/",
       "lat": 45.96955,
-      "lon": 7.56144
+      "lon": 7.56144,
+      "nel_portale_cai": true
     },
     {
       "pagina": 105,
@@ -22,7 +23,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.93383,
-      "lon": 7.59895
+      "lon": 7.59895,
+      "nel_portale_cai": true
     },
     {
       "pagina": 93,
@@ -34,16 +36,21 @@
       "gestore": "",
       "sito": null,
       "lat": 45.85309,
-      "lon": 6.97736
+      "lon": 6.97736,
+      "nel_portale_cai": true
     },
     {
       "pagina": 102,
       "regione": "Valle d'Aosta",
       "nome": "Francesco Chiarella - Amiante",
-      "esito": "non_trovato",
-      "simili": [
-        "Rifugio Franco Chiarella all'Amianthe (node/353049840)"
-      ]
+      "esito": "forzato",
+      "osm": "node/353049840",
+      "osm_nome": "Rifugio Franco Chiarella all'Amianthe",
+      "gestore": "CAI Sezione di Torino",
+      "sito": "http://www.caitorino.it/",
+      "lat": 45.91029,
+      "lon": 7.30464,
+      "nel_portale_cai": true
     },
     {
       "pagina": 88,
@@ -55,7 +62,8 @@
       "gestore": "CAI Val d'Aosta",
       "sito": "https://www.rifugiocreteseche.eu/",
       "lat": 45.88233,
-      "lon": 7.39887
+      "lon": 7.39887,
+      "nel_portale_cai": true
     },
     {
       "pagina": 97,
@@ -67,7 +75,8 @@
       "gestore": "La Barma des Fleurs de Glace",
       "sito": "https://www.caitorino.it/rifugi/dalmazzi/",
       "lat": 45.89387,
-      "lon": 7.04058
+      "lon": 7.04058,
+      "nel_portale_cai": true
     },
     {
       "pagina": 101,
@@ -79,7 +88,8 @@
       "gestore": "C.A.I.",
       "sito": "http://www.rifugiodeffeyes.it/",
       "lat": 45.6754,
-      "lon": 6.98593
+      "lon": 6.98593,
+      "nel_portale_cai": true
     },
     {
       "pagina": 95,
@@ -91,7 +101,8 @@
       "gestore": "CAI",
       "sito": "https://www.rifugiogonella.com/",
       "lat": 45.81926,
-      "lon": 6.83218
+      "lon": 6.83218,
+      "nel_portale_cai": true
     },
     {
       "pagina": 100,
@@ -103,7 +114,8 @@
       "gestore": "CAI Varallo Sesia",
       "sito": "http://www.rifugimonterosa.it/de/web/gnifetti-h%C3%BCtte-95",
       "lat": 45.89974,
-      "lon": 7.84996
+      "lon": 7.84996,
+      "nel_portale_cai": true
     },
     {
       "pagina": 87,
@@ -115,7 +127,8 @@
       "gestore": "CAI sezione di Torino",
       "sito": null,
       "lat": 45.9137,
-      "lon": 7.75943
+      "lon": 7.75943,
+      "nel_portale_cai": true
     },
     {
       "pagina": 98,
@@ -127,7 +140,8 @@
       "gestore": "",
       "sito": "http://www.rifugiomontebianco.com/",
       "lat": 45.80058,
-      "lon": 6.93089
+      "lon": 6.93089,
+      "nel_portale_cai": true
     },
     {
       "pagina": 89,
@@ -139,7 +153,8 @@
       "gestore": "Maurizio Piffari",
       "sito": "https://www.caitorino.it/rifugi/nacamuli/",
       "lat": 45.94845,
-      "lon": 7.50052
+      "lon": 7.50052,
+      "nel_portale_cai": true
     },
     {
       "pagina": 99,
@@ -151,7 +166,8 @@
       "gestore": "CAI Biella",
       "sito": "https://www.rifugioquintinosella.com/index_d.asp",
       "lat": 45.90112,
-      "lon": 7.79278
+      "lon": 7.79278,
+      "nel_portale_cai": true
     },
     {
       "pagina": 94,
@@ -179,7 +195,8 @@
       "gestore": "CAI Biella",
       "sito": "https://www.rifugiosella.com/",
       "lat": 45.5802,
-      "lon": 7.30327
+      "lon": 7.30327,
+      "nel_portale_cai": true
     },
     {
       "pagina": 92,
@@ -191,7 +208,8 @@
       "gestore": "C.A.I. Milano",
       "sito": "https://www.rifugioelisabetta.com/",
       "lat": 45.767,
-      "lon": 6.83744
+      "lon": 6.83744,
+      "nel_portale_cai": true
     },
     {
       "pagina": 104,
@@ -203,7 +221,8 @@
       "gestore": "C.A.I. Torino",
       "sito": "https://www.cervinia.it/",
       "lat": 45.94406,
-      "lon": 7.70851
+      "lon": 7.70851,
+      "nel_portale_cai": true
     },
     {
       "pagina": 96,
@@ -215,7 +234,8 @@
       "gestore": "",
       "sito": "https://www.rifugiotorino.com/",
       "lat": 45.84512,
-      "lon": 6.93372
+      "lon": 6.93372,
+      "nel_portale_cai": true
     },
     {
       "pagina": 103,
@@ -227,7 +247,8 @@
       "gestore": "CAI Sezione di Torino",
       "sito": "https://www.rifugiovittorioemanuele.com",
       "lat": 45.51267,
-      "lon": 7.22961
+      "lon": 7.22961,
+      "nel_portale_cai": true
     },
     {
       "pagina": 178,
@@ -239,7 +260,8 @@
       "gestore": "CAI Vigezzo",
       "sito": "https://www.caivigezzo.org/rifugi/rifugio-d-castelnuovo-al-cedo/",
       "lat": 46.09655,
-      "lon": 8.43921
+      "lon": 8.43921,
+      "nel_portale_cai": true
     },
     {
       "pagina": 166,
@@ -251,7 +273,8 @@
       "gestore": "CAI Somma Lombarda, Sottosezione di Arsago Seprio",
       "sito": null,
       "lat": 46.12809,
-      "lon": 8.14702
+      "lon": 8.14702,
+      "nel_portale_cai": true
     },
     {
       "pagina": 167,
@@ -263,7 +286,8 @@
       "gestore": "",
       "sito": "https://www.estmonterosa.it/bivacco-rifugio-amedeo-pirozzini.html",
       "lat": 45.96783,
-      "lon": 8.23037
+      "lon": 8.23037,
+      "nel_portale_cai": true
     },
     {
       "pagina": 121,
@@ -275,7 +299,8 @@
       "gestore": "Club Alpino Italiano sezione Cavour",
       "sito": "https://www.rifugioalpetto.it/",
       "lat": 44.6589,
-      "lon": 7.12644
+      "lon": 7.12644,
+      "nel_portale_cai": true
     },
     {
       "pagina": 142,
@@ -287,7 +312,8 @@
       "gestore": "",
       "sito": "https://www.rifugioamprimo.com",
       "lat": 45.09916,
-      "lon": 7.14502
+      "lon": 7.14502,
+      "nel_portale_cai": true
     },
     {
       "pagina": 163,
@@ -299,7 +325,8 @@
       "gestore": "Club Alpino Italiano Sezione di Villadossola",
       "sito": "https://rifugidellossola.it/project/rifugio-andolla/",
       "lat": 46.09501,
-      "lon": 8.0706
+      "lon": 8.0706,
+      "nel_portale_cai": true
     },
     {
       "pagina": 148,
@@ -311,7 +338,8 @@
       "gestore": "",
       "sito": null,
       "lat": 44.92149,
-      "lon": 6.76575
+      "lon": 6.76575,
+      "nel_portale_cai": true
     },
     {
       "pagina": 181,
@@ -323,7 +351,8 @@
       "gestore": "Club Alpino Italiano Sezione di Omegna",
       "sito": null,
       "lat": 45.88005,
-      "lon": 8.44725
+      "lon": 8.44725,
+      "nel_portale_cai": true
     },
     {
       "pagina": 149,
@@ -350,7 +379,8 @@
       "gestore": "Club Alpino Italiano Sezione di Vercelli",
       "sito": "https://www.rifugimonterosa.it/it/web/rifugio-barba-ferrero-13",
       "lat": 45.90276,
-      "lon": 7.90997
+      "lon": 7.90997,
+      "nel_portale_cai": true
     },
     {
       "pagina": 141,
@@ -362,7 +392,8 @@
       "gestore": "",
       "sito": "https://www.rifugiogranero.com",
       "lat": 44.72809,
-      "lon": 7.04527
+      "lon": 7.04527,
+      "nel_portale_cai": true
     },
     {
       "pagina": 158,
@@ -374,7 +405,8 @@
       "gestore": "",
       "sito": "http://www.rifugiolagoverde.it/",
       "lat": 44.82816,
-      "lon": 7.02055
+      "lon": 7.02055,
+      "nel_portale_cai": true
     },
     {
       "pagina": 131,
@@ -386,7 +418,8 @@
       "gestore": "Club Alpino Italiano sezione Cuneo",
       "sito": null,
       "lat": 44.24615,
-      "lon": 7.24795
+      "lon": 7.24795,
+      "nel_portale_cai": true
     },
     {
       "pagina": 193,
@@ -398,7 +431,8 @@
       "gestore": "CAI Sezione di Boffalora sopra Ticino",
       "sito": "https://organizzazione.cai.it/sez-boffalora-sopra-ticino/rifugio/",
       "lat": 45.91933,
-      "lon": 8.06261
+      "lon": 8.06261,
+      "nel_portale_cai": true
     },
     {
       "pagina": 182,
@@ -410,7 +444,8 @@
       "gestore": "CAI Vigezzo",
       "sito": null,
       "lat": 46.23368,
-      "lon": 8.4533
+      "lon": 8.4533,
+      "nel_portale_cai": true
     },
     {
       "pagina": 129,
@@ -422,7 +457,8 @@
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
       "sito": "https://www.rifugiobozano.it/",
       "lat": 44.18536,
-      "lon": 7.29367
+      "lon": 7.29367,
+      "nel_portale_cai": true
     },
     {
       "pagina": 177,
@@ -434,7 +470,8 @@
       "gestore": "CAI Gravellona Toce",
       "sito": "https://www.rifugiocortevecchio.it/",
       "lat": 45.95057,
-      "lon": 8.3618
+      "lon": 8.3618,
+      "nel_portale_cai": true
     },
     {
       "pagina": 130,
@@ -446,7 +483,8 @@
       "gestore": "CAI Cuneo",
       "sito": "https://www.rifugiomorellibuzzi.com/",
       "lat": 44.19133,
-      "lon": 7.31333
+      "lon": 7.31333,
+      "nel_portale_cai": true
     },
     {
       "pagina": 175,
@@ -458,7 +496,8 @@
       "gestore": "Club Alpino Italiano sezione di Saronno",
       "sito": "https://www.caisaronno.it/pagine/info/",
       "lat": 45.96644,
-      "lon": 7.92474
+      "lon": 7.92474,
+      "nel_portale_cai": true
     },
     {
       "pagina": 192,
@@ -470,7 +509,8 @@
       "gestore": "CAI Varallo Sesia",
       "sito": "https://www.rifugimonterosa.it/",
       "lat": 45.92707,
-      "lon": 7.87702
+      "lon": 7.87702,
+      "nel_portale_cai": true
     },
     {
       "pagina": 194,
@@ -482,7 +522,8 @@
       "gestore": "Club Alpino Italiano Sezione di Varallo Sesia",
       "sito": "http://www.rifugimonterosa.it/",
       "lat": 45.80331,
-      "lon": 7.89591
+      "lon": 7.89591,
+      "nel_portale_cai": true
     },
     {
       "pagina": 119,
@@ -494,7 +535,8 @@
       "gestore": "Club Alpino Italiano sezione Mondovì",
       "sito": null,
       "lat": 44.24605,
-      "lon": 7.74221
+      "lon": 7.74221,
+      "nel_portale_cai": true
     },
     {
       "pagina": 165,
@@ -506,7 +548,8 @@
       "gestore": "",
       "sito": "https://www.rifugiocastiglioni.it/",
       "lat": 46.3205,
-      "lon": 8.261
+      "lon": 8.261,
+      "nel_portale_cai": true
     },
     {
       "pagina": 162,
@@ -518,7 +561,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Leinì",
       "sito": "https://www.caileini.it/it/rifugiocibrario",
       "lat": 45.24686,
-      "lon": 7.14708
+      "lon": 7.14708,
+      "nel_portale_cai": true
     },
     {
       "pagina": 183,
@@ -530,7 +574,8 @@
       "gestore": "",
       "sito": "https://www.caiarona.it/il-rifugio-citta-di-arona-alpe-veglia.html",
       "lat": 46.27447,
-      "lon": 8.14845
+      "lon": 8.14845,
+      "nel_portale_cai": true
     },
     {
       "pagina": 170,
@@ -542,7 +587,8 @@
       "gestore": "CAI Sezione di Busto Arsizio",
       "sito": "https://www.rifugiocittadibusto.it/pages/it/home.php",
       "lat": 46.43404,
-      "lon": 8.36309
+      "lon": 8.36309,
+      "nel_portale_cai": true
     },
     {
       "pagina": 137,
@@ -554,7 +600,8 @@
       "gestore": "",
       "sito": "https://www.rifugiocirie.eu/",
       "lat": 45.30716,
-      "lon": 7.16357
+      "lon": 7.16357,
+      "nel_portale_cai": true
     },
     {
       "pagina": 189,
@@ -566,7 +613,8 @@
       "gestore": "Club Alpino Italiano Sezione di Mortara",
       "sito": "http://www.grandehalte.it/",
       "lat": 45.86392,
-      "lon": 7.90944
+      "lon": 7.90944,
+      "nel_portale_cai": true
     },
     {
       "pagina": 164,
@@ -578,7 +626,8 @@
       "gestore": "Club Alpino Italiano Sezione di Villadossola",
       "sito": "http://www.rifugionovara.com/",
       "lat": 46.08522,
-      "lon": 8.11681
+      "lon": 8.11681,
+      "nel_portale_cai": true
     },
     {
       "pagina": 150,
@@ -596,7 +645,8 @@
       "gestore": "Club Alpino Italiano Sezione di Biella",
       "sito": "http://www.rifugiocoda.it",
       "lat": 45.62243,
-      "lon": 7.90651
+      "lon": 7.90651,
+      "nel_portale_cai": true
     },
     {
       "pagina": 186,
@@ -608,7 +658,8 @@
       "gestore": "CAI Varallo Sesia",
       "sito": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/bors-rifugio-crespi-calderini/",
       "lat": 45.88866,
-      "lon": 7.90989
+      "lon": 7.90989,
+      "nel_portale_cai": true
     },
     {
       "pagina": 184,
@@ -620,7 +671,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://rifugiocrosta.info",
       "lat": 46.23642,
-      "lon": 8.25712
+      "lon": 8.25712,
+      "nel_portale_cai": true
     },
     {
       "pagina": 154,
@@ -632,7 +684,8 @@
       "gestore": "CAI Sezione di Venaria Reale",
       "sito": "https://www.caivenaria.it/",
       "lat": 45.37555,
-      "lon": 7.18358
+      "lon": 7.18358,
+      "nel_portale_cai": true
     },
     {
       "pagina": 133,
@@ -644,7 +697,8 @@
       "gestore": "Club Alpino Italiano sezione Savona",
       "sito": "https://www.rifugiolaus.com/",
       "lat": 44.25066,
-      "lon": 7.04647
+      "lon": 7.04647,
+      "nel_portale_cai": true
     },
     {
       "pagina": 128,
@@ -656,7 +710,8 @@
       "gestore": "CAI Mondovì",
       "sito": "https://www.rifugiomondovi.com",
       "lat": 44.19153,
-      "lon": 7.73173
+      "lon": 7.73173,
+      "nel_portale_cai": true
     },
     {
       "pagina": 118,
@@ -668,7 +723,8 @@
       "gestore": "",
       "sito": "https://rifugiosoria.com/",
       "lat": 44.13998,
-      "lon": 7.36405
+      "lon": 7.36405,
+      "nel_portale_cai": true
     },
     {
       "pagina": 180,
@@ -680,7 +736,8 @@
       "gestore": "CAI Pallanza",
       "sito": "https://www.rifugiofantoli.it/",
       "lat": 45.98513,
-      "lon": 8.46202
+      "lon": 8.46202,
+      "nel_portale_cai": true
     },
     {
       "pagina": 116,
@@ -692,7 +749,8 @@
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
       "sito": "http://www.rifugiopagari.com/",
       "lat": 44.12392,
-      "lon": 7.40644
+      "lon": 7.40644,
+      "nel_portale_cai": true
     },
     {
       "pagina": 187,
@@ -704,7 +762,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Olgiate Olona",
       "sito": "http://www.caiolgiate.it/rifugio.php",
       "lat": 45.87748,
-      "lon": 7.95891
+      "lon": 7.95891,
+      "nel_portale_cai": true
     },
     {
       "pagina": 191,
@@ -716,7 +775,8 @@
       "gestore": "C.A.I. Varallo Sesia",
       "sito": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/capanna-gugliermina/",
       "lat": 45.91245,
-      "lon": 7.88302
+      "lon": 7.88302,
+      "nel_portale_cai": true
     },
     {
       "pagina": 112,
@@ -728,7 +788,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiogardetta.it/",
       "lat": 44.40923,
-      "lon": 7.01217
+      "lon": 7.01217,
+      "nel_portale_cai": true
     },
     {
       "pagina": 113,
@@ -740,7 +801,8 @@
       "gestore": "Club Alpino Italiano sezione di Mondovì",
       "sito": "https://www.rifugiogarelli.com/",
       "lat": 44.18881,
-      "lon": 7.68773
+      "lon": 7.68773,
+      "nel_portale_cai": true
     },
     {
       "pagina": 136,
@@ -752,7 +814,8 @@
       "gestore": "",
       "sito": "https://www.rifugiogastaldi.com/",
       "lat": 45.29784,
-      "lon": 7.1433
+      "lon": 7.1433,
+      "nel_portale_cai": true
     },
     {
       "pagina": 159,
@@ -764,7 +827,8 @@
       "gestore": "CAI Torino",
       "sito": "http://www.rifugiovalgravio.it",
       "lat": 45.08553,
-      "lon": 7.17188
+      "lon": 7.17188,
+      "nel_portale_cai": true
     },
     {
       "pagina": 117,
@@ -776,7 +840,8 @@
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
       "sito": "https://www.rifugiogenova.it/",
       "lat": 44.1611,
-      "lon": 7.33426
+      "lon": 7.33426,
+      "nel_portale_cai": true
     },
     {
       "pagina": 146,
@@ -788,7 +853,8 @@
       "gestore": "Luca Pacino",
       "sito": "http://www.rifugioguglielmojervis.it/",
       "lat": 45.43356,
-      "lon": 7.19038
+      "lon": 7.19038,
+      "nel_portale_cai": true
     },
     {
       "pagina": 139,
@@ -800,7 +866,8 @@
       "gestore": "Cai Uget Val Pellice",
       "sito": "http://www.rifugiojervis.it/",
       "lat": 44.77341,
-      "lon": 7.03941
+      "lon": 7.03941,
+      "nel_portale_cai": true
     },
     {
       "pagina": 144,
@@ -818,7 +885,8 @@
       "gestore": "",
       "sito": "https://www.rifugiolevimolinari.it/",
       "lat": 45.11492,
-      "lon": 6.89546
+      "lon": 6.89546,
+      "nel_portale_cai": true
     },
     {
       "pagina": 168,
@@ -830,7 +898,8 @@
       "gestore": "Club Alpino Italiano sezione di Macugnaga",
       "sito": null,
       "lat": 45.98843,
-      "lon": 8.06203
+      "lon": 8.06203,
+      "nel_portale_cai": true
     },
     {
       "pagina": 140,
@@ -842,7 +911,8 @@
       "gestore": "Cai Uget Val Pellice",
       "sito": "https://www.rifugiobarbara.it/",
       "lat": 44.74912,
-      "lon": 7.08148
+      "lon": 7.08148,
+      "nel_portale_cai": true
     },
     {
       "pagina": 135,
@@ -854,7 +924,8 @@
       "gestore": "",
       "sito": "https://www.rifugiomalinvern.it/",
       "lat": 44.22026,
-      "lon": 7.18463
+      "lon": 7.18463,
+      "nel_portale_cai": true
     },
     {
       "pagina": 169,
@@ -866,7 +937,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiomargarolicai.com/",
       "lat": 46.38522,
-      "lon": 8.36516
+      "lon": 8.36516,
+      "nel_portale_cai": true
     },
     {
       "pagina": 172,
@@ -878,7 +950,8 @@
       "gestore": "CAI Sezione di Busto Arsizio",
       "sito": "http://www.rifugiomarialuisa.it/",
       "lat": 46.43471,
-      "lon": 8.42793
+      "lon": 8.42793,
+      "nel_portale_cai": true
     },
     {
       "pagina": 152,
@@ -890,7 +963,8 @@
       "gestore": "",
       "sito": "http://www.casacanada.eu",
       "lat": 44.96659,
-      "lon": 7.30111
+      "lon": 7.30111,
+      "nel_portale_cai": true
     },
     {
       "pagina": 134,
@@ -902,7 +976,8 @@
       "gestore": "Club Alpino Italiano sezione Fossano",
       "sito": "https://www.caifossano.it/migliorero/",
       "lat": 44.28285,
-      "lon": 7.01909
+      "lon": 7.01909,
+      "nel_portale_cai": true
     },
     {
       "pagina": 123,
@@ -914,7 +989,8 @@
       "gestore": "Club Alpino Italiano sezione di Albenga",
       "sito": null,
       "lat": 44.15214,
-      "lon": 7.77552
+      "lon": 7.77552,
+      "nel_portale_cai": true
     },
     {
       "pagina": 108,
@@ -926,7 +1002,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.72806,
-      "lon": 8.16171
+      "lon": 8.16171,
+      "nel_portale_cai": true
     },
     {
       "pagina": 111,
@@ -938,7 +1015,8 @@
       "gestore": "",
       "sito": null,
       "lat": 44.1773,
-      "lon": 7.63543
+      "lon": 7.63543,
+      "nel_portale_cai": true
     },
     {
       "pagina": 145,
@@ -950,7 +1028,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.45137,
-      "lon": 7.18603
+      "lon": 7.18603,
+      "nel_portale_cai": true
     },
     {
       "pagina": 156,
@@ -962,7 +1041,8 @@
       "gestore": "Club Alpino Italiano sezione Rivarolo Canavese",
       "sito": null,
       "lat": 45.46494,
-      "lon": 7.3221
+      "lon": 7.3221,
+      "nel_portale_cai": true
     },
     {
       "pagina": 176,
@@ -974,7 +1054,8 @@
       "gestore": "Club Alpino Italiano sezione di Macugnaga",
       "sito": null,
       "lat": 45.99651,
-      "lon": 7.97883
+      "lon": 7.97883,
+      "nel_portale_cai": true
     },
     {
       "pagina": 188,
@@ -986,7 +1067,8 @@
       "gestore": "CAI Varallo Sesia",
       "sito": "http://www.rifugiopastore.it/",
       "lat": 45.8838,
-      "lon": 7.92819
+      "lon": 7.92819,
+      "nel_portale_cai": true
     },
     {
       "pagina": 173,
@@ -998,7 +1080,8 @@
       "gestore": "CAI Verbano",
       "sito": null,
       "lat": 46.01334,
-      "lon": 8.53933
+      "lon": 8.53933,
+      "nel_portale_cai": true
     },
     {
       "pagina": 147,
@@ -1010,7 +1093,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.46009,
-      "lon": 7.11593
+      "lon": 7.11593,
+      "nel_portale_cai": true
     },
     {
       "pagina": 160,
@@ -1022,7 +1106,8 @@
       "gestore": "La Mansaure SnC",
       "sito": "https://www.caicvl.eu/index.php/i-rifugi/valchiusella/rifugio-bruno-piazza",
       "lat": 45.51358,
-      "lon": 7.73974
+      "lon": 7.73974,
+      "nel_portale_cai": true
     },
     {
       "pagina": 155,
@@ -1040,7 +1125,8 @@
       "gestore": "Cai Vigezzo",
       "sito": "https://www.caivigezzo.org/rifugi/rifugio-regi/",
       "lat": 46.18023,
-      "lon": 8.4271
+      "lon": 8.4271,
+      "nel_portale_cai": true
     },
     {
       "pagina": 132,
@@ -1052,7 +1138,8 @@
       "gestore": "CAI Cuneo",
       "sito": "https://rifugioremondino.it/",
       "lat": 44.1634,
-      "lon": 7.29565
+      "lon": 7.29565,
+      "nel_portale_cai": true
     },
     {
       "pagina": 185,
@@ -1064,7 +1151,8 @@
       "gestore": "C.A.I. Varallo Sesia",
       "sito": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/capanna-resegotti/",
       "lat": 45.92637,
-      "lon": 7.9003
+      "lon": 7.9003,
+      "nel_portale_cai": true
     },
     {
       "pagina": 157,
@@ -1076,7 +1164,8 @@
       "gestore": "",
       "sito": "https://www.rifugioguidorey.it/",
       "lat": 45.02732,
-      "lon": 6.75617
+      "lon": 6.75617,
+      "nel_portale_cai": true
     },
     {
       "pagina": 107,
@@ -1088,7 +1177,8 @@
       "gestore": "CAI - Club Alpino Italiano sezione di Biella",
       "sito": "http://www.caibiella.it/wptemp/rifugi/",
       "lat": 45.71918,
-      "lon": 7.93585
+      "lon": 7.93585,
+      "nel_portale_cai": true
     },
     {
       "pagina": 127,
@@ -1100,7 +1190,8 @@
       "gestore": "Club Alpino Italiano Sezione di Savigliano",
       "sito": null,
       "lat": 44.62697,
-      "lon": 7.02436
+      "lon": 7.02436,
+      "nel_portale_cai": true
     },
     {
       "pagina": 120,
@@ -1112,7 +1203,8 @@
       "gestore": "CAI Savona",
       "sito": null,
       "lat": 44.19873,
-      "lon": 7.93348
+      "lon": 7.93348,
+      "nel_portale_cai": true
     },
     {
       "pagina": 138,
@@ -1124,7 +1216,8 @@
       "gestore": "",
       "sito": "http://www.rifugioscarfiotti.com",
       "lat": 45.13253,
-      "lon": 6.80186
+      "lon": 6.80186,
+      "nel_portale_cai": true
     },
     {
       "pagina": 115,
@@ -1136,7 +1229,8 @@
       "gestore": "",
       "sito": "https://www.rifugiosella.it/",
       "lat": 44.66565,
-      "lon": 7.10972
+      "lon": 7.10972,
+      "nel_portale_cai": true
     },
     {
       "pagina": 171,
@@ -1148,7 +1242,8 @@
       "gestore": "CAI Somma Lombardo",
       "sito": null,
       "lat": 46.42057,
-      "lon": 8.35307
+      "lon": 8.35307,
+      "nel_portale_cai": true
     },
     {
       "pagina": 110,
@@ -1160,7 +1255,8 @@
       "gestore": "",
       "sito": "https://www.caisaluzzo.it/index.php/rifugi/rifugio-stroppia",
       "lat": 44.50937,
-      "lon": 6.89834
+      "lon": 6.89834,
+      "nel_portale_cai": true
     },
     {
       "pagina": 125,
@@ -1178,7 +1274,8 @@
       "gestore": "CAI Chieri",
       "sito": "https://www.rifugiotazzetti.it/",
       "lat": 45.21008,
-      "lon": 7.09683
+      "lon": 7.09683,
+      "nel_portale_cai": true
     },
     {
       "pagina": 143,
@@ -1190,7 +1287,8 @@
       "gestore": "CAI Torino",
       "sito": "https://www.rifugiotoesca.com",
       "lat": 45.08207,
-      "lon": 7.14013
+      "lon": 7.14013,
+      "nel_portale_cai": true
     },
     {
       "pagina": 153,
@@ -1202,7 +1300,8 @@
       "gestore": "CAI",
       "sito": "https://www.rifugiovaccarone.eu/",
       "lat": 45.15397,
-      "lon": 6.91701
+      "lon": 6.91701,
+      "nel_portale_cai": true
     },
     {
       "pagina": 122,
@@ -1214,7 +1313,8 @@
       "gestore": "CAI Ormea",
       "sito": null,
       "lat": 44.16376,
-      "lon": 7.84538
+      "lon": 7.84538,
+      "nel_portale_cai": true
     },
     {
       "pagina": 126,
@@ -1226,7 +1326,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiovallanta.it/",
       "lat": 44.66567,
-      "lon": 7.06449
+      "lon": 7.06449,
+      "nel_portale_cai": true
     },
     {
       "pagina": 114,
@@ -1238,7 +1339,8 @@
       "gestore": "C.A.I. Barge",
       "sito": "https://www.giacoletti.it",
       "lat": 44.69671,
-      "lon": 7.07594
+      "lon": 7.07594,
+      "nel_portale_cai": true
     },
     {
       "pagina": 174,
@@ -1250,7 +1352,8 @@
       "gestore": "Club Alpino Italiano Milano",
       "sito": "http://www.rifugiozamboni.com/zamboni-zappa-berghutte/",
       "lat": 45.95316,
-      "lon": 7.9179
+      "lon": 7.9179,
+      "nel_portale_cai": true
     },
     {
       "pagina": 124,
@@ -1262,7 +1365,8 @@
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
       "sito": null,
       "lat": 44.30006,
-      "lon": 6.99953
+      "lon": 6.99953,
+      "nel_portale_cai": true
     },
     {
       "pagina": 200,
@@ -1274,7 +1378,8 @@
       "gestore": "Club Alpino Italiano sezione Bordighera",
       "sito": null,
       "lat": 43.98856,
-      "lon": 7.68377
+      "lon": 7.68377,
+      "nel_portale_cai": true
     },
     {
       "pagina": 197,
@@ -1286,7 +1391,8 @@
       "gestore": "",
       "sito": null,
       "lat": 44.41524,
-      "lon": 9.44315
+      "lon": 9.44315,
+      "nel_portale_cai": true
     },
     {
       "pagina": 199,
@@ -1298,7 +1404,8 @@
       "gestore": "CAI Ventimiglia",
       "sito": null,
       "lat": 43.84766,
-      "lon": 7.50232
+      "lon": 7.50232,
+      "nel_portale_cai": true
     },
     {
       "pagina": 201,
@@ -1310,7 +1417,8 @@
       "gestore": "CAI Ventimiglia",
       "sito": null,
       "lat": 43.99684,
-      "lon": 7.6737
+      "lon": 7.6737,
+      "nel_portale_cai": true
     },
     {
       "pagina": 198,
@@ -1322,7 +1430,8 @@
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
       "sito": null,
       "lat": 44.5676,
-      "lon": 9.15018
+      "lon": 9.15018,
+      "nel_portale_cai": true
     },
     {
       "pagina": 203,
@@ -1334,7 +1443,8 @@
       "gestore": "Club Alpino Italiano Sezione Loano",
       "sito": null,
       "lat": 44.17423,
-      "lon": 8.20715
+      "lon": 8.20715,
+      "nel_portale_cai": true
     },
     {
       "pagina": 202,
@@ -1346,7 +1456,8 @@
       "gestore": "",
       "sito": null,
       "lat": 44.05742,
-      "lon": 7.73498
+      "lon": 7.73498,
+      "nel_portale_cai": true
     },
     {
       "pagina": 257,
@@ -1358,7 +1469,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://rifugiolancia.it/",
       "lat": 45.82729,
-      "lon": 11.14472
+      "lon": 11.14472,
+      "nel_portale_cai": true
     },
     {
       "pagina": 226,
@@ -1370,7 +1482,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 45.81038,
-      "lon": 10.89038
+      "lon": 10.89038,
+      "nel_portale_cai": true
     },
     {
       "pagina": 234,
@@ -1382,7 +1495,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugioantermoia.com/",
       "lat": 46.47705,
-      "lon": 11.66394
+      "lon": 11.66394,
+      "nel_portale_cai": true
     },
     {
       "pagina": 227,
@@ -1394,7 +1508,8 @@
       "gestore": "SAT - Sezione di Brentonico",
       "sito": "https://www.satbrentonico.com/sezione-1/rifugio-fos-ce/",
       "lat": 45.78595,
-      "lon": 10.88642
+      "lon": 10.88642,
+      "nel_portale_cai": true
     },
     {
       "pagina": 258,
@@ -1406,7 +1521,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 46.03617,
-      "lon": 11.15394
+      "lon": 11.15394,
+      "nel_portale_cai": true
     },
     {
       "pagina": 247,
@@ -1418,7 +1534,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 45.92661,
-      "lon": 10.76868
+      "lon": 10.76868,
+      "nel_portale_cai": true
     },
     {
       "pagina": 228,
@@ -1430,7 +1547,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugioboe.it/",
       "lat": 46.51461,
-      "lon": 11.82329
+      "lon": 11.82329,
+      "nel_portale_cai": true
     },
     {
       "pagina": 217,
@@ -1442,7 +1560,8 @@
       "gestore": "",
       "sito": "https://www.schlernhaus.it/",
       "lat": 46.50732,
-      "lon": 11.57463
+      "lon": 11.57463,
+      "nel_portale_cai": true
     },
     {
       "pagina": 209,
@@ -1454,16 +1573,21 @@
       "gestore": "",
       "sito": "https://tribulaunhuette.com/",
       "lat": 46.98567,
-      "lon": 11.32556
+      "lon": 11.32556,
+      "nel_portale_cai": true
     },
     {
       "pagina": 221,
       "regione": "Trentino-Alto Adige",
       "nome": "Umberto Canziani",
-      "esito": "non_trovato",
-      "simili": [
-        "Höchsterhütte am Grünsee - Rifugio Canziani al Lago Verde (way/95032339)"
-      ]
+      "esito": "forzato",
+      "osm": "way/95032339",
+      "osm_nome": "Höchsterhütte am Grünsee - Rifugio Canziani al Lago Verde",
+      "gestore": "",
+      "sito": "https://www.rifugiocanziani.it/",
+      "lat": 46.48251,
+      "lon": 10.79903,
+      "nel_portale_cai": true
     },
     {
       "pagina": 238,
@@ -1475,7 +1599,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "http://www.carealto.it/",
       "lat": 46.10765,
-      "lon": 10.6261
+      "lon": 10.6261,
+      "nel_portale_cai": true
     },
     {
       "pagina": 230,
@@ -1487,7 +1612,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 45.95442,
-      "lon": 11.1955
+      "lon": 11.1955,
+      "nel_portale_cai": true
     },
     {
       "pagina": 214,
@@ -1499,7 +1625,8 @@
       "gestore": "CAI Bologna",
       "sito": "https://www.rifugiopisciadu.it/",
       "lat": 46.53642,
-      "lon": 11.8218
+      "lon": 11.8218,
+      "nel_portale_cai": true
     },
     {
       "pagina": 237,
@@ -1511,7 +1638,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "http://www.rifugiocevedale.it/",
       "lat": 46.43692,
-      "lon": 10.66599
+      "lon": 10.66599,
+      "nel_portale_cai": true
     },
     {
       "pagina": 213,
@@ -1523,7 +1651,8 @@
       "gestore": "CAI Sezione di Bolzano; Familie Obrist",
       "sito": "https://www.klausnerhuette.it",
       "lat": 46.6999,
-      "lon": 11.52127
+      "lon": 11.52127,
+      "nel_portale_cai": true
     },
     {
       "pagina": 260,
@@ -1535,7 +1664,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiociampedie.it/",
       "lat": 46.43387,
-      "lon": 11.66427
+      "lon": 11.66427,
+      "nel_portale_cai": true
     },
     {
       "pagina": 239,
@@ -1547,7 +1677,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugio-cimadasta.it",
       "lat": 46.17031,
-      "lon": 11.60439
+      "lon": 11.60439,
+      "nel_portale_cai": true
     },
     {
       "pagina": 211,
@@ -1559,7 +1690,8 @@
       "gestore": "",
       "sito": "https://www.plosehuette.com/",
       "lat": 46.69499,
-      "lon": 11.73217
+      "lon": 11.73217,
+      "nel_portale_cai": true
     },
     {
       "pagina": 208,
@@ -1571,7 +1703,8 @@
       "gestore": "",
       "sito": "https://schutzhaus-rittner-horn.com/",
       "lat": 46.61469,
-      "lon": 11.4614
+      "lon": 11.4614,
+      "nel_portale_cai": true
     },
     {
       "pagina": 210,
@@ -1583,7 +1716,8 @@
       "gestore": "Frida Lanthaler",
       "sito": "https://www.magdeburger.13h.de/",
       "lat": 46.97357,
-      "lon": 11.28417
+      "lon": 11.28417,
+      "nel_portale_cai": true
     },
     {
       "pagina": 248,
@@ -1595,7 +1729,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 45.90045,
-      "lon": 11.1148
+      "lon": 11.1148,
+      "nel_portale_cai": true
     },
     {
       "pagina": 223,
@@ -1607,7 +1742,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.72362,
-      "lon": 11.12892
+      "lon": 11.12892,
+      "nel_portale_cai": true
     },
     {
       "pagina": 245,
@@ -1619,7 +1755,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "http://www.graffer.com/",
       "lat": 46.21965,
-      "lon": 10.88941
+      "lon": 10.88941,
+      "nel_portale_cai": true
     },
     {
       "pagina": 215,
@@ -1631,7 +1768,8 @@
       "gestore": "",
       "sito": "https://rifugiokostner.it/",
       "lat": 46.51861,
-      "lon": 11.84849
+      "lon": 11.84849,
+      "nel_portale_cai": true
     },
     {
       "pagina": 216,
@@ -1643,7 +1781,8 @@
       "gestore": "Pintossi Angelo",
       "sito": "https://www.dreizinnenhuette.com/",
       "lat": 46.63694,
-      "lon": 12.31049
+      "lon": 12.31049,
+      "nel_portale_cai": true
     },
     {
       "pagina": 253,
@@ -1661,7 +1800,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiobrentei.it",
       "lat": 46.17524,
-      "lon": 10.87603
+      "lon": 10.87603,
+      "nel_portale_cai": true
     },
     {
       "pagina": 255,
@@ -1679,7 +1819,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiotaramelli.it/",
       "lat": 46.39462,
-      "lon": 11.74031
+      "lon": 11.74031,
+      "nel_portale_cai": true
     },
     {
       "pagina": 220,
@@ -1697,7 +1838,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.sat.tn.it/rifugio-paludei/QQ",
       "lat": 45.97127,
-      "lon": 11.22441
+      "lon": 11.22441,
+      "nel_portale_cai": true
     },
     {
       "pagina": 207,
@@ -1715,7 +1857,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.satcles.it/rifpeller/",
       "lat": 46.3222,
-      "lon": 10.95269
+      "lon": 10.95269,
+      "nel_portale_cai": true
     },
     {
       "pagina": 218,
@@ -1727,7 +1870,8 @@
       "gestore": "",
       "sito": "https://www.visitmeran.it/ifingerhuette",
       "lat": 46.69451,
-      "lon": 11.23933
+      "lon": 11.23933,
+      "nel_portale_cai": true
     },
     {
       "pagina": 212,
@@ -1751,7 +1895,8 @@
       "gestore": "",
       "sito": "https://www.rifugiopradidali.com",
       "lat": 46.24429,
-      "lon": 11.8543
+      "lon": 11.8543,
+      "nel_portale_cai": true
     },
     {
       "pagina": 219,
@@ -1763,7 +1908,8 @@
       "gestore": "Club Alpino Italiano (CAI) Sezione di Bolzano",
       "sito": "https://www.rifugiopuez.it/",
       "lat": 46.59011,
-      "lon": 11.82924
+      "lon": 11.82924,
+      "nel_portale_cai": true
     },
     {
       "pagina": 261,
@@ -1775,7 +1921,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rodadivael.it/",
       "lat": 46.42017,
-      "lon": 11.63012
+      "lon": 11.63012,
+      "nel_portale_cai": true
     },
     {
       "pagina": 251,
@@ -1787,7 +1934,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiorosetta.it/",
       "lat": 46.26744,
-      "lon": 11.83902
+      "lon": 11.83902,
+      "nel_portale_cai": true
     },
     {
       "pagina": 243,
@@ -1799,7 +1947,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiodorigoni.it/",
       "lat": 46.46063,
-      "lon": 10.75193
+      "lon": 10.75193,
+      "nel_portale_cai": true
     },
     {
       "pagina": 235,
@@ -1811,7 +1960,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": null,
       "lat": 46.13233,
-      "lon": 11.39236
+      "lon": 11.39236,
+      "nel_portale_cai": true
     },
     {
       "pagina": 225,
@@ -1829,7 +1979,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiodenza.com/",
       "lat": 46.24342,
-      "lon": 10.65524
+      "lon": 10.65524,
+      "nel_portale_cai": true
     },
     {
       "pagina": 224,
@@ -1841,7 +1992,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiostivo.it/",
       "lat": 45.92114,
-      "lon": 10.96192
+      "lon": 10.96192,
+      "nel_portale_cai": true
     },
     {
       "pagina": 250,
@@ -1853,7 +2005,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiotosapedrotti.it/",
       "lat": 46.15416,
-      "lon": 10.89874
+      "lon": 10.89874,
+      "nel_portale_cai": true
     },
     {
       "pagina": 256,
@@ -1865,16 +2018,21 @@
       "gestore": "",
       "sito": "http://www.rifugiotreviso.it/",
       "lat": 46.23682,
-      "lon": 11.90291
+      "lon": 11.90291,
+      "nel_portale_cai": true
     },
     {
       "pagina": 246,
       "regione": "Trentino-Alto Adige",
       "nome": "Tuckett e Sella",
-      "esito": "non_trovato",
-      "simili": [
-        "Rifugio Francis Fox Tuckett (way/38613134)"
-      ]
+      "esito": "forzato",
+      "osm": "way/38613134",
+      "osm_nome": "Rifugio Francis Fox Tuckett",
+      "gestore": "Società degli Alpinisti Tridentini",
+      "sito": "https://www.rifugio-tuckett.it/",
+      "lat": 46.19201,
+      "lon": 10.88215,
+      "nel_portale_cai": true
     },
     {
       "pagina": 240,
@@ -1886,7 +2044,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiovajolet.com/",
       "lat": 46.45855,
-      "lon": 11.63273
+      "lon": 11.63273,
+      "nel_portale_cai": true
     },
     {
       "pagina": 249,
@@ -1898,7 +2057,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugioagostini.com/",
       "lat": 46.14243,
-      "lon": 10.86948
+      "lon": 10.86948,
+      "nel_portale_cai": true
     },
     {
       "pagina": 233,
@@ -1910,7 +2070,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.20911,
-      "lon": 10.71079
+      "lon": 10.71079,
+      "nel_portale_cai": true
     },
     {
       "pagina": 232,
@@ -1922,7 +2083,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.sat.tn.it/rifugio-val-di-fumo/",
       "lat": 46.08447,
-      "lon": 10.56253
+      "lon": 10.56253,
+      "nel_portale_cai": true
     },
     {
       "pagina": 252,
@@ -1934,7 +2096,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiovelodellamadonna.it/",
       "lat": 46.23134,
-      "lon": 11.84274
+      "lon": 11.84274,
+      "nel_portale_cai": true
     },
     {
       "pagina": 222,
@@ -1946,7 +2109,8 @@
       "gestore": "CAI / Familie Holzer",
       "sito": "https://www.europahuette.it/",
       "lat": 46.99714,
-      "lon": 11.58062
+      "lon": 11.58062,
+      "nel_portale_cai": true
     },
     {
       "pagina": 236,
@@ -1958,7 +2122,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiovioz.it/",
       "lat": 46.3992,
-      "lon": 10.63578
+      "lon": 10.63578,
+      "nel_portale_cai": true
     },
     {
       "pagina": 254,
@@ -1970,7 +2135,8 @@
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "http://www.dodiciapostoli.it/",
       "lat": 46.15065,
-      "lon": 10.84741
+      "lon": 10.84741,
+      "nel_portale_cai": true
     },
     {
       "pagina": 282,
@@ -1982,7 +2148,8 @@
       "gestore": "CAI Val di Zoldo",
       "sito": "https://rifugiosoralsass.com/",
       "lat": 46.32639,
-      "lon": 12.17485
+      "lon": 12.17485,
+      "nel_portale_cai": true
     },
     {
       "pagina": 286,
@@ -1994,7 +2161,8 @@
       "gestore": "",
       "sito": "https://www.caitreviso.it/rifugi/rifugio-antelao/",
       "lat": 46.44804,
-      "lon": 12.32474
+      "lon": 12.32474,
+      "nel_portale_cai": true
     },
     {
       "pagina": 267,
@@ -2006,7 +2174,8 @@
       "gestore": "CAI Auronzo",
       "sito": "https://www.rifugioauronzo.it/",
       "lat": 46.6122,
-      "lon": 12.2961
+      "lon": 12.2961,
+      "nel_portale_cai": true
     },
     {
       "pagina": 301,
@@ -2018,7 +2187,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.70488,
-      "lon": 10.83037
+      "lon": 10.83037,
+      "nel_portale_cai": true
     },
     {
       "pagina": 299,
@@ -2030,7 +2200,8 @@
       "gestore": "Cornale Marco",
       "sito": "https://www.rifugiocesarebattisti.com",
       "lat": 45.69706,
-      "lon": 11.15157
+      "lon": 11.15157,
+      "nel_portale_cai": true
     },
     {
       "pagina": 298,
@@ -2042,7 +2213,8 @@
       "gestore": "",
       "sito": "https://rifugiobertagnoli.it/",
       "lat": 45.67333,
-      "lon": 11.16523
+      "lon": 11.16523,
+      "nel_portale_cai": true
     },
     {
       "pagina": 274,
@@ -2054,7 +2226,8 @@
       "gestore": "",
       "sito": "https://www.rifugioberti.it/",
       "lat": 46.63097,
-      "lon": 12.40581
+      "lon": 12.40581,
+      "nel_portale_cai": true
     },
     {
       "pagina": 290,
@@ -2066,7 +2239,8 @@
       "gestore": "CAI Belluno",
       "sito": null,
       "lat": 46.24346,
-      "lon": 12.16135
+      "lon": 12.16135,
+      "nel_portale_cai": true
     },
     {
       "pagina": 281,
@@ -2078,7 +2252,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.33806,
-      "lon": 12.25174
+      "lon": 12.25174,
+      "nel_portale_cai": true
     },
     {
       "pagina": 280,
@@ -2090,7 +2265,8 @@
       "gestore": "CAI Oderzo",
       "sito": "https://www.rifugiobottari.it/",
       "lat": 46.34007,
-      "lon": 11.85158
+      "lon": 11.85158,
+      "nel_portale_cai": true
     },
     {
       "pagina": 273,
@@ -2102,7 +2278,8 @@
       "gestore": "De Bortoli Erika",
       "sito": "https://www.rifugioboz.it/",
       "lat": 46.14658,
-      "lon": 11.91652
+      "lon": 11.91652,
+      "nel_portale_cai": true
     },
     {
       "pagina": 265,
@@ -2114,7 +2291,8 @@
       "gestore": "",
       "sito": "http://www.rifugiocarducci.eu/",
       "lat": 46.61514,
-      "lon": 12.37358
+      "lon": 12.37358,
+      "nel_portale_cai": true
     },
     {
       "pagina": 263,
@@ -2126,7 +2304,8 @@
       "gestore": "",
       "sito": "https://www.rifugiocarestiato.com/",
       "lat": 46.32142,
-      "lon": 12.07048
+      "lon": 12.07048,
+      "nel_portale_cai": true
     },
     {
       "pagina": 272,
@@ -2138,7 +2317,8 @@
       "gestore": "",
       "sito": "https://www.rifugiochiggiato.it/",
       "lat": 46.48284,
-      "lon": 12.34743
+      "lon": 12.34743,
+      "nel_portale_cai": true
     },
     {
       "pagina": 285,
@@ -2150,7 +2330,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": null,
       "lat": 46.51286,
-      "lon": 12.39696
+      "lon": 12.39696,
+      "nel_portale_cai": true
     },
     {
       "pagina": 268,
@@ -2162,7 +2343,8 @@
       "gestore": "CAI Carpi",
       "sito": "https://rifugiocittadicarpi.com",
       "lat": 46.56233,
-      "lon": 12.29082
+      "lon": 12.29082,
+      "nel_portale_cai": true
     },
     {
       "pagina": 270,
@@ -2174,7 +2356,8 @@
       "gestore": "Arcanda s.c.",
       "sito": "https://rifugiocittadifiume.it/",
       "lat": 46.4369,
-      "lon": 12.12258
+      "lon": 12.12258,
+      "nel_portale_cai": true
     },
     {
       "pagina": 291,
@@ -2186,7 +2369,8 @@
       "gestore": "CAI Sezione Feltre",
       "sito": "https://www.rifugiodalpiaz.com/",
       "lat": 46.08926,
-      "lon": 11.84242
+      "lon": 11.84242,
+      "nel_portale_cai": true
     },
     {
       "pagina": 287,
@@ -2198,7 +2382,8 @@
       "gestore": "",
       "sito": "http://rifugiofalier.altervista.org/",
       "lat": 46.42485,
-      "lon": 11.86271
+      "lon": 11.86271,
+      "nel_portale_cai": true
     },
     {
       "pagina": 266,
@@ -2210,7 +2395,8 @@
       "gestore": "",
       "sito": "https://www.fonda-savio.it/",
       "lat": 46.58529,
-      "lon": 12.28741
+      "lon": 12.28741,
+      "nel_portale_cai": true
     },
     {
       "pagina": 278,
@@ -2222,7 +2408,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiogiussani.com/",
       "lat": 46.54466,
-      "lon": 12.06081
+      "lon": 12.06081,
+      "nel_portale_cai": true
     },
     {
       "pagina": 277,
@@ -2234,7 +2421,8 @@
       "gestore": "",
       "sito": "https://rifugionuvolau.it/",
       "lat": 46.49524,
-      "lon": 12.04573
+      "lon": 12.04573,
+      "nel_portale_cai": true
     },
     {
       "pagina": 275,
@@ -2246,7 +2434,8 @@
       "gestore": "Modesto Alverà",
       "sito": "https://www.crodadalago.it/",
       "lat": 46.48652,
-      "lon": 12.10574
+      "lon": 12.10574,
+      "nel_portale_cai": true
     },
     {
       "pagina": 300,
@@ -2258,7 +2447,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": null,
       "lat": 45.78396,
-      "lon": 11.18592
+      "lon": 11.18592,
+      "nel_portale_cai": true
     },
     {
       "pagina": 283,
@@ -2270,7 +2460,8 @@
       "gestore": "",
       "sito": "http://www.piandefontana.it/",
       "lat": 46.26195,
-      "lon": 12.17592
+      "lon": 12.17592,
+      "nel_portale_cai": true
     },
     {
       "pagina": 289,
@@ -2283,7 +2474,8 @@
       "sito": null,
       "lat": 46.62395,
       "lon": 12.72689,
-      "fuori_regione": true
+      "fuori_regione": true,
+      "nel_portale_cai": true
     },
     {
       "pagina": 271,
@@ -2295,7 +2487,8 @@
       "gestore": "",
       "sito": "https://www.rifugiogalassi.it/",
       "lat": 46.47068,
-      "lon": 12.26193
+      "lon": 12.26193,
+      "nel_portale_cai": true
     },
     {
       "pagina": 288,
@@ -2313,7 +2506,8 @@
       "gestore": "CAI Agordo",
       "sito": "https://www.rifugioscarpa.com/",
       "lat": 46.25979,
-      "lon": 11.96125
+      "lon": 11.96125,
+      "nel_portale_cai": true
     },
     {
       "pagina": 293,
@@ -2325,7 +2519,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.13408,
-      "lon": 12.48969
+      "lon": 12.48969,
+      "nel_portale_cai": true
     },
     {
       "pagina": 269,
@@ -2343,7 +2538,8 @@
       "gestore": "CAI Oderzo",
       "sito": "https://www.rifugiosommarivaalpramperet.it/",
       "lat": 46.28898,
-      "lon": 12.16365
+      "lon": 12.16365,
+      "nel_portale_cai": true
     },
     {
       "pagina": 296,
@@ -2355,7 +2551,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiocoldai.com/",
       "lat": 46.39938,
-      "lon": 12.06887
+      "lon": 12.06887,
+      "nel_portale_cai": true
     },
     {
       "pagina": 264,
@@ -2367,7 +2564,8 @@
       "gestore": "Club Alpino Italiano sezione di Belluno",
       "sito": "http://www.rifugiotissi.com",
       "lat": 46.38808,
-      "lon": 12.03325
+      "lon": 12.03325,
+      "nel_portale_cai": true
     },
     {
       "pagina": 297,
@@ -2379,7 +2577,8 @@
       "gestore": "",
       "sito": "https://www.caiconegliano.it/informazioni/rifugi-e-opere-alpine/rifugio-torrani/",
       "lat": 46.37858,
-      "lon": 12.05666
+      "lon": 12.05666,
+      "nel_portale_cai": true
     },
     {
       "pagina": 276,
@@ -2391,7 +2590,8 @@
       "gestore": "CAI Venezia",
       "sito": "https://rifugiovandelli.it/",
       "lat": 46.52167,
-      "lon": 12.22662
+      "lon": 12.22662,
+      "nel_portale_cai": true
     },
     {
       "pagina": 292,
@@ -2403,7 +2603,8 @@
       "gestore": "CAI di Conegliano",
       "sito": "https://www.rifugiovazzoler.com/",
       "lat": 46.35412,
-      "lon": 12.031
+      "lon": 12.031,
+      "nel_portale_cai": true
     },
     {
       "pagina": 294,
@@ -2415,7 +2616,8 @@
       "gestore": "",
       "sito": "https://www.rifugiovenezia.it/",
       "lat": 46.41558,
-      "lon": 12.15653
+      "lon": 12.15653,
+      "nel_portale_cai": true
     },
     {
       "pagina": 279,
@@ -2427,7 +2629,8 @@
       "gestore": "Club Alpino Italiano Sezione di Venezia",
       "sito": "https://caivenezia.it/s/rifugi-e-bivacchi/rifugio-giuseppe-volpi-al-mulaz/",
       "lat": 46.31142,
-      "lon": 11.83821
+      "lon": 11.83821,
+      "nel_portale_cai": true
     },
     {
       "pagina": 313,
@@ -2439,7 +2642,8 @@
       "gestore": "",
       "sito": "https://www.rifugiokugy.com/",
       "lat": 46.49278,
-      "lon": 13.49227
+      "lon": 13.49227,
+      "nel_portale_cai": true
     },
     {
       "pagina": 319,
@@ -2451,7 +2655,8 @@
       "gestore": "Club Alpino Italliano Società Alpina delle Giulie",
       "sito": "https://www.cai-fvg.it/sentieri-e-rifugi/rifugi-e-opere-alpine/rifugi-in-fvg/615-rifugio-corsi/",
       "lat": 46.42201,
-      "lon": 13.50025
+      "lon": 13.50025,
+      "nel_portale_cai": true
     },
     {
       "pagina": 307,
@@ -2463,7 +2668,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": null,
       "lat": 46.38984,
-      "lon": 13.47339
+      "lon": 13.47339,
+      "nel_portale_cai": true
     },
     {
       "pagina": 310,
@@ -2475,7 +2681,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.38231,
-      "lon": 12.56096
+      "lon": 12.56096,
+      "nel_portale_cai": true
     },
     {
       "pagina": 317,
@@ -2487,7 +2694,8 @@
       "gestore": "Club Alpino Italiano Sezione di Tolmezzo",
       "sito": "https://www.rifdegasperi.it/",
       "lat": 46.52019,
-      "lon": 12.67581
+      "lon": 12.67581,
+      "nel_portale_cai": true
     },
     {
       "pagina": 314,
@@ -2499,7 +2707,8 @@
       "gestore": "Club Alpino Italiano Società Alpina delle Giulie",
       "sito": null,
       "lat": 46.45754,
-      "lon": 13.45516
+      "lon": 13.45516,
+      "nel_portale_cai": true
     },
     {
       "pagina": 308,
@@ -2511,7 +2720,8 @@
       "gestore": "Società Alpina Friulana",
       "sito": "https://www.turismofvg.it/en/mountain365/rifugio-giacomo-di-brazza",
       "lat": 46.41445,
-      "lon": 13.44657
+      "lon": 13.44657,
+      "nel_portale_cai": true
     },
     {
       "pagina": 311,
@@ -2523,7 +2733,8 @@
       "gestore": "",
       "sito": "https://www.rifugiogiaf.it",
       "lat": 46.42371,
-      "lon": 12.51971
+      "lon": 12.51971,
+      "nel_portale_cai": true
     },
     {
       "pagina": 309,
@@ -2535,7 +2746,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://explorerfvg.com/luoghi/de/rifugi/rifugio-gilberti/",
       "lat": 46.37167,
-      "lon": 13.46124
+      "lon": 13.46124,
+      "nel_portale_cai": true
     },
     {
       "pagina": 315,
@@ -2547,7 +2759,8 @@
       "gestore": "C.A.I. Moggio",
       "sito": "https://www.rifugiograuzaria.it/",
       "lat": 46.47677,
-      "lon": 13.15996
+      "lon": 13.15996,
+      "nel_portale_cai": true
     },
     {
       "pagina": 305,
@@ -2559,7 +2772,8 @@
       "gestore": "Club Alpino Italiano sezione di Maniago",
       "sito": null,
       "lat": 46.32146,
-      "lon": 12.39267
+      "lon": 12.39267,
+      "nel_portale_cai": true
     },
     {
       "pagina": 316,
@@ -2571,7 +2785,8 @@
       "gestore": "Club Alpino Italiano Sezione di Udine",
       "sito": "https://www.rifugiomarinelli.com/",
       "lat": 46.5935,
-      "lon": 12.89695
+      "lon": 12.89695,
+      "nel_portale_cai": true
     },
     {
       "pagina": 318,
@@ -2583,7 +2798,8 @@
       "gestore": "Club Alpino Italiano sezione di Cividale",
       "sito": "https://www.cividale.com/it/il_rifugio_pelizzo",
       "lat": 46.20296,
-      "lon": 13.53851
+      "lon": 13.53851,
+      "nel_portale_cai": true
     },
     {
       "pagina": 312,
@@ -2595,7 +2811,8 @@
       "gestore": "Club Alpino Italliano Società Alpina delle Giulie",
       "sito": "http://www.rifugiopellarini.com",
       "lat": 46.44044,
-      "lon": 13.50867
+      "lon": 13.50867,
+      "nel_portale_cai": true
     },
     {
       "pagina": 303,
@@ -2607,7 +2824,8 @@
       "gestore": "Club Alpino Italiano sezione di Pordenone",
       "sito": "https://www.rifugiopordenone.it/",
       "lat": 46.38145,
-      "lon": 12.48994
+      "lon": 12.48994,
+      "nel_portale_cai": true
     },
     {
       "pagina": 306,
@@ -2619,7 +2837,8 @@
       "gestore": "Società Alpina delle Giulie (sez. di Trieste del CAI)",
       "sito": null,
       "lat": 45.61936,
-      "lon": 13.86584
+      "lon": 13.86584,
+      "nel_portale_cai": true
     },
     {
       "pagina": 304,
@@ -2631,7 +2850,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Claut",
       "sito": null,
       "lat": 46.34542,
-      "lon": 12.59519
+      "lon": 12.59519,
+      "nel_portale_cai": true
     },
     {
       "pagina": 327,
@@ -2643,7 +2863,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Bergamo",
       "sito": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DALBAN",
       "lat": 45.96612,
-      "lon": 10.056
+      "lon": 10.056,
+      "nel_portale_cai": true
     },
     {
       "pagina": 400,
@@ -2655,7 +2876,8 @@
       "gestore": "C.A.I. sezione di Milano",
       "sito": "https://rifugioallievibonacossa.it/",
       "lat": 46.28764,
-      "lon": 9.66377
+      "lon": 9.66377,
+      "nel_portale_cai": true
     },
     {
       "pagina": 336,
@@ -2667,7 +2889,8 @@
       "gestore": "CAI Bergamo - Sez. A. Locatelli",
       "sito": "http://www.caibergamo.it/uo.php?uo=ALPEC",
       "lat": 45.9578,
-      "lon": 9.82399
+      "lon": 9.82399,
+      "nel_portale_cai": true
     },
     {
       "pagina": 396,
@@ -2679,7 +2902,8 @@
       "gestore": "CAI sezione di Milano",
       "sito": "https://www.rifugioquintoalpini.it/",
       "lat": 46.48168,
-      "lon": 10.53826
+      "lon": 10.53826,
+      "nel_portale_cai": true
     },
     {
       "pagina": 343,
@@ -2691,7 +2915,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "http://www.rifugioiseo.it/",
       "lat": 46.02349,
-      "lon": 10.30467
+      "lon": 10.30467,
+      "nel_portale_cai": true
     },
     {
       "pagina": 329,
@@ -2703,7 +2928,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": null,
       "lat": 46.0549,
-      "lon": 9.66348
+      "lon": 9.66348,
+      "nel_portale_cai": true
     },
     {
       "pagina": 334,
@@ -2715,7 +2941,8 @@
       "gestore": "CAI sezione di Bergamo",
       "sito": "http://www.rifugio-brunone.appspot.com/",
       "lat": 46.06229,
-      "lon": 9.96052
+      "lon": 9.96052,
+      "nel_portale_cai": true
     },
     {
       "pagina": 330,
@@ -2727,7 +2954,8 @@
       "gestore": "CAI sezione di Piazza Brembana",
       "sito": null,
       "lat": 46.02138,
-      "lon": 9.56192
+      "lon": 9.56192,
+      "nel_portale_cai": true
     },
     {
       "pagina": 402,
@@ -2739,7 +2967,8 @@
       "gestore": "CAI Brescia",
       "sito": "https://www.rifugi.lombardia.it/sondrio/valfurva/rifugio-berni.html",
       "lat": 46.35928,
-      "lon": 10.49989
+      "lon": 10.49989,
+      "nel_portale_cai": true
     },
     {
       "pagina": 382,
@@ -2751,7 +2980,8 @@
       "gestore": "C.A.I. sezione Vallespluga",
       "sito": "https://www.rifugi.lombardia.it/de/sondrio/madesimo/hutten-bertacchi.html",
       "lat": 46.46903,
-      "lon": 9.37876
+      "lon": 9.37876,
+      "nel_portale_cai": true
     },
     {
       "pagina": 365,
@@ -2763,7 +2993,8 @@
       "gestore": "Marco Madama, CAI Grigne - Mandello Lario",
       "sito": "http://www.rifugiobiettibuzzi.it",
       "lat": 45.95466,
-      "lon": 9.37368
+      "lon": 9.37368,
+      "nel_portale_cai": true
     },
     {
       "pagina": 378,
@@ -2775,7 +3006,8 @@
       "gestore": "CAI sezione di Milano",
       "sito": "https://rifugiobignami.it",
       "lat": 46.32934,
-      "lon": 9.95021
+      "lon": 9.95021,
+      "nel_portale_cai": true
     },
     {
       "pagina": 361,
@@ -2787,7 +3019,8 @@
       "gestore": "Mariangela Buzzoni",
       "sito": "http://www.rifugiobogani.com/",
       "lat": 45.96742,
-      "lon": 9.37884
+      "lon": 9.37884,
+      "nel_portale_cai": true
     },
     {
       "pagina": 398,
@@ -2799,7 +3032,8 @@
       "gestore": "CAI sezione di Desio",
       "sito": "https://www.rifugi.lombardia.it/sondrio/torre-di-santa-maria/rifugio-bosio-galli.html",
       "lat": 46.23719,
-      "lon": 9.77699
+      "lon": 9.77699,
+      "nel_portale_cai": true
     },
     {
       "pagina": 345,
@@ -2811,7 +3045,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Brescia",
       "sito": "http://www.cai.bs.it/vedit/pagina.asp?pagina=1274",
       "lat": 46.30306,
-      "lon": 10.56954
+      "lon": 10.56954,
+      "nel_portale_cai": true
     },
     {
       "pagina": 393,
@@ -2835,7 +3070,8 @@
       "gestore": "CAI Milano",
       "sito": "https://www.rifugi.lombardia.it/sondrio/novate-mezzola/rifugio-brasca.html",
       "lat": 46.26535,
-      "lon": 9.53212
+      "lon": 9.53212,
+      "nel_portale_cai": true
     },
     {
       "pagina": 366,
@@ -2847,7 +3083,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.rifugiobrioschi.com/",
       "lat": 45.95317,
-      "lon": 9.38738
+      "lon": 9.38738,
+      "nel_portale_cai": true
     },
     {
       "pagina": 362,
@@ -2859,7 +3096,8 @@
       "gestore": "CAI Introbio, Claudio Prada",
       "sito": "https://www.rifugiobuzzoni.it/",
       "lat": 45.98122,
-      "lon": 9.49304
+      "lon": 9.49304,
+      "nel_portale_cai": true
     },
     {
       "pagina": 389,
@@ -2871,7 +3109,8 @@
       "gestore": "CAI Ponte in Valtellina",
       "sito": "https://www.diska.it/rifvettadirhon.asp",
       "lat": 46.21904,
-      "lon": 9.97006
+      "lon": 9.97006,
+      "nel_portale_cai": true
     },
     {
       "pagina": 370,
@@ -2883,7 +3122,8 @@
       "gestore": "CAI Sondrio",
       "sito": null,
       "lat": 46.05852,
-      "lon": 9.8349
+      "lon": 9.8349,
+      "nel_portale_cai": true
     },
     {
       "pagina": 379,
@@ -2895,7 +3135,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": "https://www.caicaratebrianza.it",
       "lat": 46.33016,
-      "lon": 9.90187
+      "lon": 9.90187,
+      "nel_portale_cai": true
     },
     {
       "pagina": 394,
@@ -2916,7 +3157,8 @@
       "gestore": "Sezione CAI di Premana",
       "sito": "https://www.rifugiovarrone.com/",
       "lat": 46.03466,
-      "lon": 9.49948
+      "lon": 9.49948,
+      "nel_portale_cai": true
     },
     {
       "pagina": 375,
@@ -2928,7 +3170,8 @@
       "gestore": "CAI Ponte in Valtellina",
       "sito": null,
       "lat": 46.26695,
-      "lon": 9.98821
+      "lon": 9.98821,
+      "nel_portale_cai": true
     },
     {
       "pagina": 371,
@@ -2940,7 +3183,8 @@
       "gestore": "CAI - Sezione di Chiavenna",
       "sito": "https://www.rifugi.lombardia.it/de/sondrio/campodolcino/hutten-chiavenna.html",
       "lat": 46.40306,
-      "lon": 9.4019
+      "lon": 9.4019,
+      "nel_portale_cai": true
     },
     {
       "pagina": 346,
@@ -2952,7 +3196,8 @@
       "gestore": "Club Alpino Italiano (sezione di Lissone)",
       "sito": "https://www.cai-lissone.it/rifugio-e-ferrata/",
       "lat": 46.08334,
-      "lon": 10.49668
+      "lon": 10.49668,
+      "nel_portale_cai": true
     },
     {
       "pagina": 344,
@@ -2976,7 +3221,8 @@
       "gestore": "CAI Como",
       "sito": null,
       "lat": 46.22389,
-      "lon": 9.25852
+      "lon": 9.25852,
+      "nel_portale_cai": true
     },
     {
       "pagina": 357,
@@ -2994,7 +3240,8 @@
       "gestore": "Fabio Arizzi, Marzia Albricci, Angelo Ghilardini",
       "sito": "https://www.antoniocuro.it/",
       "lat": 46.06186,
-      "lon": 10.04778
+      "lon": 10.04778,
+      "nel_portale_cai": true
     },
     {
       "pagina": 384,
@@ -3006,7 +3253,8 @@
       "gestore": "CAI di Sondrio",
       "sito": null,
       "lat": 46.25293,
-      "lon": 9.94087
+      "lon": 9.94087,
+      "nel_portale_cai": true
     },
     {
       "pagina": 404,
@@ -3018,7 +3266,8 @@
       "gestore": "Enrico Finotto",
       "sito": "https://organizzazione.cai.it/sez-besozzo-superiore/strutture/rifugio-adamoli/",
       "lat": 45.93071,
-      "lon": 8.67237
+      "lon": 8.67237,
+      "nel_portale_cai": true
     },
     {
       "pagina": 372,
@@ -3030,7 +3279,8 @@
       "gestore": "Club Alpino Italiano di Sovico",
       "sito": null,
       "lat": 46.30863,
-      "lon": 9.74197
+      "lon": 9.74197,
+      "nel_portale_cai": true
     },
     {
       "pagina": 387,
@@ -3042,7 +3292,8 @@
       "gestore": "C.A.I. Sondrio",
       "sito": "https://www.diska.it/rifdonati.asp",
       "lat": 46.09579,
-      "lon": 9.9671
+      "lon": 9.9671,
+      "nel_portale_cai": true
     },
     {
       "pagina": 377,
@@ -3054,7 +3305,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.38849,
-      "lon": 10.25551
+      "lon": 10.25551,
+      "nel_portale_cai": true
     },
     {
       "pagina": 401,
@@ -3066,7 +3318,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.38321,
-      "lon": 10.1811
+      "lon": 10.1811,
+      "nel_portale_cai": true
     },
     {
       "pagina": 324,
@@ -3078,7 +3331,8 @@
       "gestore": "CAI sezione di Bergamo",
       "sito": null,
       "lat": 46.02353,
-      "lon": 9.87701
+      "lon": 9.87701,
+      "nel_portale_cai": true
     },
     {
       "pagina": 325,
@@ -3090,7 +3344,8 @@
       "gestore": "CAI sezione di Bergamo",
       "sito": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DLONGO",
       "lat": 46.03987,
-      "lon": 9.86192
+      "lon": 9.86192,
+      "nel_portale_cai": true
     },
     {
       "pagina": 342,
@@ -3102,7 +3357,8 @@
       "gestore": "Club Alpino Italiano (sezione di Brescia)",
       "sito": "https://rifugiogaribaldiadamello.jimdofree.com/",
       "lat": 46.17945,
-      "lon": 10.49502
+      "lon": 10.49502,
+      "nel_portale_cai": true
     },
     {
       "pagina": 373,
@@ -3114,7 +3370,8 @@
       "gestore": "C.A.I. sezione di Milano",
       "sito": "https://www.rifugiogerliporro.it/",
       "lat": 46.29848,
-      "lon": 9.77689
+      "lon": 9.77689,
+      "nel_portale_cai": true
     },
     {
       "pagina": 332,
@@ -3126,7 +3383,8 @@
       "gestore": "CAI Bergamo",
       "sito": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DGHERA",
       "lat": 45.92573,
-      "lon": 9.56484
+      "lon": 9.56484,
+      "nel_portale_cai": true
     },
     {
       "pagina": 339,
@@ -3138,7 +3396,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.96285,
-      "lon": 10.41624
+      "lon": 10.41624,
+      "nel_portale_cai": true
     },
     {
       "pagina": 392,
@@ -3150,7 +3409,8 @@
       "gestore": "CAI Sezione di Milano",
       "sito": "https://www.rifugi.lombardia.it/sondrio/val-masino/rifugio-gianetti.html",
       "lat": 46.28058,
-      "lon": 9.58419
+      "lon": 9.58419,
+      "nel_portale_cai": true
     },
     {
       "pagina": 352,
@@ -3168,7 +3428,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Brescia",
       "sito": "http://rifugiognutti.it/",
       "lat": 46.1313,
-      "lon": 10.45386
+      "lon": 10.45386,
+      "nel_portale_cai": true
     },
     {
       "pagina": 383,
@@ -3180,7 +3441,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.21339,
-      "lon": 9.92078
+      "lon": 9.92078,
+      "nel_portale_cai": true
     },
     {
       "pagina": 390,
@@ -3192,7 +3454,8 @@
       "gestore": "Consorzio Forestale di Prata Camportaccio - CAI sezione di Barzanò",
       "sito": "http://www.caibarzano.it/rifugio/",
       "lat": 46.29158,
-      "lon": 9.44131
+      "lon": 9.44131,
+      "nel_portale_cai": true
     },
     {
       "pagina": 338,
@@ -3204,7 +3467,8 @@
       "gestore": "Operazione Mato Grosso",
       "sito": "http://www.rifugi-omg.org",
       "lat": 45.981,
-      "lon": 10.19364
+      "lon": 10.19364,
+      "nel_portale_cai": true
     },
     {
       "pagina": 323,
@@ -3216,7 +3480,8 @@
       "gestore": "Club Alpino Italiano Bergamo",
       "sito": "https://rifugiolaghigemelli.it/",
       "lat": 45.99299,
-      "lon": 9.80353
+      "lon": 9.80353,
+      "nel_portale_cai": true
     },
     {
       "pagina": 360,
@@ -3228,7 +3493,8 @@
       "gestore": "proprietario: CAI Lecco",
       "sito": "https://www.cai.lecco.it/?page_id=prodotti&idcontenuto=279&idparent=455&LID=0",
       "lat": 45.95602,
-      "lon": 9.5024
+      "lon": 9.5024,
+      "nel_portale_cai": true
     },
     {
       "pagina": 374,
@@ -3240,7 +3506,8 @@
       "gestore": "Davide Luzzani Valery Gurini Gestori",
       "sito": "http://www.caiseregno.it/rifugi/longoni",
       "lat": 46.33026,
-      "lon": 9.81957
+      "lon": 9.81957,
+      "nel_portale_cai": true
     },
     {
       "pagina": 328,
@@ -3252,7 +3519,8 @@
       "gestore": "",
       "sito": "https://rifugiomagnolini.it/",
       "lat": 45.87135,
-      "lon": 10.08204
+      "lon": 10.08204,
+      "nel_portale_cai": true
     },
     {
       "pagina": 386,
@@ -3264,7 +3532,8 @@
       "gestore": "CAI Sondrio",
       "sito": null,
       "lat": 46.07999,
-      "lon": 9.95284
+      "lon": 9.95284,
+      "nel_portale_cai": true
     },
     {
       "pagina": 380,
@@ -3276,7 +3545,8 @@
       "gestore": "CAI sezione Valtellinese - Sondrio",
       "sito": "https://www.sondrioevalmalenco.it/it/dove-dormire/rifugio-marco-e-rosa",
       "lat": 46.37364,
-      "lon": 9.91039
+      "lon": 9.91039,
+      "nel_portale_cai": true
     },
     {
       "pagina": 340,
@@ -3294,7 +3564,8 @@
       "gestore": "CAI sezione Valtellinese - Sondrio",
       "sito": "https://www.rifugiomarinellibombardieri.it",
       "lat": 46.34456,
-      "lon": 9.90512
+      "lon": 9.90512,
+      "nel_portale_cai": true
     },
     {
       "pagina": 356,
@@ -3306,7 +3577,8 @@
       "gestore": "Rifugio Menaggio di Dario Embi",
       "sito": "http://rifugiomenaggio.eu",
       "lat": 46.06025,
-      "lon": 9.21867
+      "lon": 9.21867,
+      "nel_portale_cai": true
     },
     {
       "pagina": 335,
@@ -3318,7 +3590,8 @@
       "gestore": "",
       "sito": "https://www.rifugiococa.it/",
       "lat": 46.05476,
-      "lon": 10.00988
+      "lon": 10.00988,
+      "nel_portale_cai": true
     },
     {
       "pagina": 368,
@@ -3336,7 +3609,8 @@
       "gestore": "Simona Zani",
       "sito": "https://www.rifugioaviolo.com/",
       "lat": 46.19765,
-      "lon": 10.41483
+      "lon": 10.41483,
+      "nel_portale_cai": true
     },
     {
       "pagina": 326,
@@ -3348,7 +3622,8 @@
       "gestore": "CAI sezione di Clusone",
       "sito": "https://www.rifugioolmo.it/",
       "lat": 45.94826,
-      "lon": 10.03766
+      "lon": 10.03766,
+      "nel_portale_cai": true
     },
     {
       "pagina": 399,
@@ -3360,7 +3635,8 @@
       "gestore": "Società Escursionisti Milanesi",
       "sito": "https://www.rifugi.lombardia.it/de/sondrio/val-masino/hutten-omio.html",
       "lat": 46.24947,
-      "lon": 9.56753
+      "lon": 9.56753,
+      "nel_portale_cai": true
     },
     {
       "pagina": 354,
@@ -3372,7 +3648,8 @@
       "gestore": "Club Alpino Italiano - sezione di Como",
       "sito": "http://it-it.facebook.com/pages/rifugio-riella/106902016025021",
       "lat": 45.86203,
-      "lon": 9.19785
+      "lon": 9.19785,
+      "nel_portale_cai": true
     },
     {
       "pagina": 388,
@@ -3411,7 +3688,8 @@
       "gestore": "Fabio Goffi;CAI Sezione di Salò",
       "sito": null,
       "lat": 45.67799,
-      "lon": 10.55701
+      "lon": 10.55701,
+      "nel_portale_cai": true
     },
     {
       "pagina": 395,
@@ -3423,7 +3701,8 @@
       "gestore": "Claudio Compagnoni",
       "sito": "https://www.rifugiopizzini.it/",
       "lat": 46.45277,
-      "lon": 10.57859
+      "lon": 10.57859,
+      "nel_portale_cai": true
     },
     {
       "pagina": 376,
@@ -3435,7 +3714,8 @@
       "gestore": "C.A.I. sezione di Milano",
       "sito": "https://www.rifugioponti.it/",
       "lat": 46.25127,
-      "lon": 9.72276
+      "lon": 9.72276,
+      "nel_portale_cai": true
     },
     {
       "pagina": 359,
@@ -3447,7 +3727,8 @@
       "gestore": "Club Alpino Italiano sezione di Milano",
       "sito": "https://www.caimilano.org/rifugio-carlo-porta/",
       "lat": 45.91031,
-      "lon": 9.39598
+      "lon": 9.39598,
+      "nel_portale_cai": true
     },
     {
       "pagina": 353,
@@ -3459,7 +3740,8 @@
       "gestore": "CAI Monteolimpino",
       "sito": "https://www.prabello.it/",
       "lat": 45.91324,
-      "lon": 9.07284
+      "lon": 9.07284,
+      "nel_portale_cai": true
     },
     {
       "pagina": 347,
@@ -3471,7 +3753,8 @@
       "gestore": "Club Alpino Italiano (sezione di Brescia)",
       "sito": "https://www.rifugi.lombardia.it/brescia/saviore-delladamello/rifugio-prudenzini.html",
       "lat": 46.12361,
-      "lon": 10.5018
+      "lon": 10.5018,
+      "nel_portale_cai": true
     },
     {
       "pagina": 397,
@@ -3489,7 +3772,8 @@
       "gestore": "CAI sezione di Dervio",
       "sito": null,
       "lat": 46.09639,
-      "lon": 9.36702
+      "lon": 9.36702,
+      "nel_portale_cai": true
     },
     {
       "pagina": 364,
@@ -3501,7 +3785,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Milano",
       "sito": null,
       "lat": 45.92228,
-      "lon": 9.37616
+      "lon": 9.37616,
+      "nel_portale_cai": true
     },
     {
       "pagina": 337,
@@ -3513,7 +3798,8 @@
       "gestore": "",
       "sito": null,
       "lat": 45.95934,
-      "lon": 10.16955
+      "lon": 10.16955,
+      "nel_portale_cai": true
     },
     {
       "pagina": 358,
@@ -3525,7 +3811,8 @@
       "gestore": "Nicola Bontempi",
       "sito": "https://www.rifugiostoppani.it",
       "lat": 45.85674,
-      "lon": 9.44533
+      "lon": 9.44533,
+      "nel_portale_cai": true
     },
     {
       "pagina": 331,
@@ -3537,7 +3824,8 @@
       "gestore": "Club Alpino Italiano sezione di Bergamo",
       "sito": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DTAGLI",
       "lat": 46.05544,
-      "lon": 10.11446
+      "lon": 10.11446,
+      "nel_portale_cai": true
     },
     {
       "pagina": 348,
@@ -3549,7 +3837,8 @@
       "gestore": "Club Alpino Italiano (sezione di Brescia)",
       "sito": "https://www.cai.it/sezione/brescia/rifugi/",
       "lat": 46.15043,
-      "lon": 10.4403
+      "lon": 10.4403,
+      "nel_portale_cai": true
     },
     {
       "pagina": 369,
@@ -3561,7 +3850,8 @@
       "gestore": "",
       "sito": null,
       "lat": 46.13211,
-      "lon": 10.1618
+      "lon": 10.1618,
+      "nel_portale_cai": true
     },
     {
       "pagina": 350,
@@ -3573,7 +3863,8 @@
       "gestore": "Club Alpino Italiano - Sezione di Gardone Val Trompia",
       "sito": "https://caivaltrompia.it/rifugio/",
       "lat": 45.76009,
-      "lon": 10.20159
+      "lon": 10.20159,
+      "nel_portale_cai": true
     },
     {
       "pagina": 403,
@@ -3585,7 +3876,8 @@
       "gestore": "CAI Novate Mezzola-Verceia",
       "sito": null,
       "lat": 46.22425,
-      "lon": 9.54091
+      "lon": 9.54091,
+      "nel_portale_cai": true
     },
     {
       "pagina": 410,
@@ -3597,7 +3889,8 @@
       "gestore": "CAI Reggio Emilia",
       "sito": "https://www.rifugio-battisti.it/",
       "lat": 44.26179,
-      "lon": 10.41269
+      "lon": 10.41269,
+      "nel_portale_cai": true
     },
     {
       "pagina": 407,
@@ -3609,7 +3902,8 @@
       "gestore": "",
       "sito": null,
       "lat": 43.86676,
-      "lon": 11.73072
+      "lon": 11.73072,
+      "nel_portale_cai": true
     },
     {
       "pagina": 411,
@@ -3621,7 +3915,8 @@
       "gestore": "Parco Appennini Tosco-Emiliano",
       "sito": "http://www.rifugiosarzana.it",
       "lat": 44.33875,
-      "lon": 10.1694
+      "lon": 10.1694,
+      "nel_portale_cai": true
     },
     {
       "pagina": 408,
@@ -3633,7 +3928,8 @@
       "gestore": "CAI Bologna",
       "sito": "https://www.rifugiolagoscaffaiolo.it/",
       "lat": 44.11908,
-      "lon": 10.80928
+      "lon": 10.80928,
+      "nel_portale_cai": true
     },
     {
       "pagina": 409,
@@ -3645,7 +3941,8 @@
       "gestore": "Club Alpino Italiano Sezione di Parma",
       "sito": "https://www.rifugiomariotti.eu",
       "lat": 44.40395,
-      "lon": 10.00538
+      "lon": 10.00538,
+      "nel_portale_cai": true
     },
     {
       "pagina": 418,
@@ -3657,7 +3954,8 @@
       "gestore": "Sezione CAI Carrara",
       "sito": null,
       "lat": 44.11872,
-      "lon": 10.12369
+      "lon": 10.12369,
+      "nel_portale_cai": true
     },
     {
       "pagina": 413,
@@ -3669,7 +3967,8 @@
       "gestore": "Sezione CAI Lucca",
       "sito": "https://www.rifugiogigicasentini.it/",
       "lat": 44.11332,
-      "lon": 10.61284
+      "lon": 10.61284,
+      "nel_portale_cai": true
     },
     {
       "pagina": 421,
@@ -3681,7 +3980,8 @@
       "gestore": "Sezione CAI Massa",
       "sito": null,
       "lat": 44.09767,
-      "lon": 10.23224
+      "lon": 10.23224,
+      "nel_portale_cai": true
     },
     {
       "pagina": 416,
@@ -3693,7 +3993,8 @@
       "gestore": "Sezione CAI Forte dei Marmi",
       "sito": "https://rifugiofortedeimarmi.blog/",
       "lat": 43.99292,
-      "lon": 10.33623
+      "lon": 10.33623,
+      "nel_portale_cai": true
     },
     {
       "pagina": 420,
@@ -3705,7 +4006,8 @@
       "gestore": "Sezione CAI Carrara",
       "sito": null,
       "lat": 44.12097,
-      "lon": 10.18129
+      "lon": 10.18129,
+      "nel_portale_cai": true
     },
     {
       "pagina": 417,
@@ -3717,7 +4019,8 @@
       "gestore": "Sezione CAI Viareggio",
       "sito": null,
       "lat": 44.0326,
-      "lon": 10.30541
+      "lon": 10.30541,
+      "nel_portale_cai": true
     },
     {
       "pagina": 419,
@@ -3729,7 +4032,8 @@
       "gestore": "Sezione CAI Pontremoli",
       "sito": "https://www.cai-pontremoli.it/171957908",
       "lat": 44.39443,
-      "lon": 9.96102
+      "lon": 9.96102,
+      "nel_portale_cai": true
     },
     {
       "pagina": 422,
@@ -3741,7 +4045,8 @@
       "gestore": "Sezione CAI Prato",
       "sito": null,
       "lat": 44.03429,
-      "lon": 11.05263
+      "lon": 11.05263,
+      "nel_portale_cai": true
     },
     {
       "pagina": 423,
@@ -3759,7 +4064,8 @@
       "gestore": "Sezione CAI Pietrasanta",
       "sito": null,
       "lat": 44.06474,
-      "lon": 10.24663
+      "lon": 10.24663,
+      "nel_portale_cai": true
     },
     {
       "pagina": 414,
@@ -3771,7 +4077,8 @@
       "gestore": "Sezione CAI Lucca",
       "sito": "https://www.rifugioenricorossi.it/",
       "lat": 44.03952,
-      "lon": 10.3325
+      "lon": 10.3325,
+      "nel_portale_cai": true
     },
     {
       "pagina": 428,
@@ -3783,7 +4090,8 @@
       "gestore": "CAI Gubbio",
       "sito": null,
       "lat": 43.35504,
-      "lon": 12.59829
+      "lon": 12.59829,
+      "nel_portale_cai": true
     },
     {
       "pagina": 427,
@@ -3795,7 +4103,8 @@
       "gestore": "CAI Gualdo Tadino",
       "sito": null,
       "lat": 43.26245,
-      "lon": 12.81421
+      "lon": 12.81421,
+      "nel_portale_cai": true
     },
     {
       "pagina": 432,
@@ -3807,7 +4116,8 @@
       "gestore": "CAI Macerata",
       "sito": "https://www.caimacerata.it",
       "lat": 43.01565,
-      "lon": 13.21774
+      "lon": 13.21774,
+      "nel_portale_cai": true
     },
     {
       "pagina": 431,
@@ -3819,7 +4129,8 @@
       "gestore": "CAI - Sezione di Ascoli Piceno",
       "sito": "http://www.rifugiopaci.it",
       "lat": 42.81629,
-      "lon": 13.5756
+      "lon": 13.5756,
+      "nel_portale_cai": true
     },
     {
       "pagina": 436,
@@ -3831,7 +4142,8 @@
       "gestore": "CAI Rieti",
       "sito": "https://cairieti.it/",
       "lat": 42.46736,
-      "lon": 12.99001
+      "lon": 12.99001,
+      "nel_portale_cai": true
     },
     {
       "pagina": 435,
@@ -3843,7 +4155,8 @@
       "gestore": "CAI Rieti",
       "sito": "https://cairieti.it/",
       "lat": 42.46971,
-      "lon": 13.01018
+      "lon": 13.01018,
+      "nel_portale_cai": true
     },
     {
       "pagina": 442,
@@ -3855,7 +4168,8 @@
       "gestore": "CAI - Sezione L'Aquila",
       "sito": null,
       "lat": 42.47536,
-      "lon": 13.40713
+      "lon": 13.40713,
+      "nel_portale_cai": true
     },
     {
       "pagina": 448,
@@ -3867,7 +4181,8 @@
       "gestore": "",
       "sito": "https://www.isoladelgransasso.it/",
       "lat": 42.45959,
-      "lon": 13.59243
+      "lon": 13.59243,
+      "nel_portale_cai": true
     },
     {
       "pagina": 440,
@@ -3879,7 +4194,8 @@
       "gestore": "CAI Roma",
       "sito": "https://www.rifugioducadegliabruzzi.it/",
       "lat": 42.44812,
-      "lon": 13.5521
+      "lon": 13.5521,
+      "nel_portale_cai": true
     },
     {
       "pagina": 445,
@@ -3903,7 +4219,8 @@
       "gestore": "Luca Mazzoleni",
       "sito": "https://rifugiofranchetti.it/",
       "lat": 42.47713,
-      "lon": 13.56523
+      "lon": 13.56523,
+      "nel_portale_cai": true
     },
     {
       "pagina": 450,
@@ -3915,7 +4232,8 @@
       "gestore": "CAI L’Aquila",
       "sito": "https://www.cailaquila.it/rifugi-e-opere-alpine/attivita-del-rifugio-garibaldi/",
       "lat": 42.46074,
-      "lon": 13.55036
+      "lon": 13.55036,
+      "nel_portale_cai": true
     },
     {
       "pagina": 447,
@@ -3933,7 +4251,8 @@
       "gestore": "CAI Lanciano",
       "sito": null,
       "lat": 42.03375,
-      "lon": 14.14227
+      "lon": 14.14227,
+      "nel_portale_cai": true
     },
     {
       "pagina": 443,
@@ -3963,7 +4282,8 @@
       "gestore": "CAI Roma",
       "sito": "https://www.rifugiovincenzosebastiani.it/",
       "lat": 42.17908,
-      "lon": 13.39242
+      "lon": 13.39242,
+      "nel_portale_cai": true
     },
     {
       "pagina": 441,
@@ -3975,7 +4295,8 @@
       "gestore": "CAI Avezzano",
       "sito": "http://caiavezzano.it/",
       "lat": 42.1363,
-      "lon": 13.48
+      "lon": 13.48,
+      "nel_portale_cai": true
     },
     {
       "pagina": 454,
@@ -3987,7 +4308,8 @@
       "gestore": "CAI Catanzaro",
       "sito": "https://rifugi.cai.it/shelters/924400401",
       "lat": 39.12429,
-      "lon": 16.63239
+      "lon": 16.63239,
+      "nel_portale_cai": true
     },
     {
       "pagina": 453,
@@ -4011,7 +4333,8 @@
       "gestore": "Club Alpino Italiano",
       "sito": null,
       "lat": 41.36289,
-      "lon": 15.19183
+      "lon": 15.19183,
+      "nel_portale_cai": true
     },
     {
       "pagina": 459,
@@ -4041,7 +4364,8 @@
       "gestore": "CAI CATANIA",
       "sito": "https://www.rifugiocitelli.it/",
       "lat": 37.76514,
-      "lon": 15.05966
+      "lon": 15.05966,
+      "nel_portale_cai": true
     },
     {
       "pagina": 464,
@@ -4053,7 +4377,8 @@
       "gestore": "CAI PALERMO",
       "sito": "https://www.rifugiomarini.it/",
       "lat": 37.87622,
-      "lon": 14.02468
+      "lon": 14.02468,
+      "nel_portale_cai": true
     },
     {
       "pagina": 461,
