@@ -23,42 +23,23 @@ Se trovi un orario sbagliato, correggilo su OSM con il link "Modifica su OSM": i
 ## Date lette dai siti dei rifugi
 
 Molti rifugi non hanno orari su OpenStreetMap ma li scrivono sul proprio sito. Una GitHub Action
-(`.github/workflows/aggiorna-aperture.yml`) ogni lunedì:
+(`.github/workflows/aggiorna-aperture.yml`) ogni lunedì, gratis:
 
 1. legge i siti elencati in `data/rifugi.json` (rispettando `robots.txt`, con pause tra le richieste);
-2. prova a ricavare le date con regole fisse ("dal 20 giugno al 20 settembre", "15.06. - 30.09.");
-3. solo se le regole non bastano e la pagina è cambiata, chiede a **Claude Code** di leggerle;
-4. controlla i risultati e aggiorna `data/aperture.json`, che il sito mostra con la fonte e la data di lettura.
+2. ricava le date con regole fisse ("dal 20 giugno al 20 settembre", "15.06. - 30.09.", anche in tedesco e inglese);
+3. le valida (date reali, stagione di al massimo 250 giorni, anno plausibile) e aggiorna `data/aperture.json`,
+   che il sito mostra con la frase originale, la data di lettura e il link per verificare.
 
-### Attivazione (una volta sola)
+Le pagine in cui ci sono date ma le regole non le capiscono con certezza finiscono nel log dell'Action
+come "da controllare a mano". Se in un giro cambiano più del 30% dei rifugi già noti, l'Action si ferma
+senza pubblicare (e GitHub ti avvisa).
 
-1. Sul tuo computer, con Claude Code installato: `claude setup-token`. Usa il tuo abbonamento Claude
-   (Pro o superiore), non l'API a pagamento. Copia il token che stampa.
-2. Nel repository: **Settings → Secrets and variables → Actions → New repository secret**,
-   nome `CLAUDE_CODE_OAUTH_TOKEN`, valore il token.
-3. Riempi l'elenco dei rifugi: **Actions → "Aggiungi rifugi da OpenStreetMap" → Run workflow**,
+### Attivazione
+
+1. Riempi l'elenco dei rifugi: **Actions → "Aggiungi rifugi da OpenStreetMap" → Run workflow**,
    indicando la zona (`sud,ovest,nord,est`). Puoi anche modificare `data/rifugi.json` a mano
    (per un rifugio puoi aggiungere `"pagine": ["https://.../orari"]` se le date sono in un'altra pagina).
-4. Per un primo giro senza aspettare lunedì: **Actions → "Aggiorna aperture…" → Run workflow**.
-
-Senza il segreto l'Action funziona lo stesso, ma usa solo le regole.
-Facoltativo, in **Settings → Secrets and variables → Actions → Variables**: `MAX_LLM_CALLS` (limite di
-pagine lette da Claude per giro, predefinito 40) e `CLAUDE_MODEL` (per esempio `haiku` per consumare
-meno quota dell'abbonamento).
-
-### Sicurezza
-
-Il testo delle pagine web è trattato come ostile (possibili istruzioni nascoste, "prompt injection"):
-
-- Claude gira **senza strumenti** (`--tools ""`), senza server MCP, in una cartella vuota, e può solo
-  rispondere in un formato JSON fisso.
-- Lo script gli passa un ambiente minimo: **il token GitHub non c'è**. Il checkout non conserva credenziali;
-  il commit finale lo fa un passaggio separato.
-- Ogni risposta viene validata: date reali e plausibili, stagione di al massimo 250 giorni, e una
-  "frase di prova" che deve comparire davvero nella pagina. Altrimenti viene scartata.
-- Se in un giro cambiano più del 30% dei rifugi già noti, l'Action si ferma senza pubblicare
-  (e GitHub ti avvisa del fallimento).
-- Il sito mostra i dati solo come testo, con il link alla pagina originale per verificarli.
+2. Per un primo giro senza aspettare lunedì: **Actions → "Aggiorna aperture dai siti dei rifugi" → Run workflow**.
 
 Nei repository pubblici GitHub disattiva le Action programmate dopo 60 giorni senza attività:
 se ricevi l'email di avviso, basta riattivarle dalla scheda Actions.

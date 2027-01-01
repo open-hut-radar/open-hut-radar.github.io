@@ -24,16 +24,7 @@ jobs:
         with:
           persist-credentials: false   # il token GitHub non resta nel repository durante lo script
 
-      - name: Installa Claude Code
-        run: npm install -g @anthropic-ai/claude-code@2.1.358
-
       - name: Leggi i siti ed estrai le date
-        env:
-          # Solo questo segreto arriva allo script; lo script lo passa a Claude
-          # in un ambiente minimo, senza token GitHub.
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
-          MAX_LLM_CALLS: ${{ vars.MAX_LLM_CALLS || '40' }}
         run: python3 scripts/update_hours.py
 
       - name: Pubblica i dati
