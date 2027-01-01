@@ -6,6 +6,7 @@ on:
     paths:
       - data/libro-cai.txt
       - scripts/import_libro.py
+      - scripts/seed_from_osm.py
   workflow_dispatch:
 
 permissions:

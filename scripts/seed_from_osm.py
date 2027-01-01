@@ -19,6 +19,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -39,14 +40,17 @@ MAX_BBOX_DEG2 = 4.0  # evita richieste enormi a Overpass
 
 def overpass(query: str) -> dict:
     last = None
-    for url in ENDPOINTS:
-        try:
-            body = urllib.parse.urlencode({"data": query}).encode()
-            req = urllib.request.Request(url, data=body, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=360) as r:
-                return json.load(r)
-        except Exception as err:  # noqa: BLE001
-            last = err
+    for attempt in range(3):  # errori di rete momentanei: riprova con pause crescenti
+        if attempt:
+            time.sleep(30 * attempt)
+        for url in ENDPOINTS:
+            try:
+                body = urllib.parse.urlencode({"data": query}).encode()
+                req = urllib.request.Request(url, data=body, headers={"User-Agent": USER_AGENT})
+                with urllib.request.urlopen(req, timeout=360) as r:
+                    return json.load(r)
+            except Exception as err:  # noqa: BLE001
+                last = err
     raise SystemExit(f"Overpass non raggiungibile: {last}")
 
 
