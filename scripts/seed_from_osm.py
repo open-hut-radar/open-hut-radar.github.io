@@ -97,6 +97,8 @@ def main(bboxes: list[str]) -> None:  # bboxes: riquadri o codici di paese
             if osm in by_osm:
                 if lat is not None:
                     by_osm[osm].update(lat=round(lat, 5), lon=round(lon, 5))
+                if not by_osm[osm].get("url"):  # es. rifugio del libro che ora ha un sito su OSM
+                    by_osm[osm]["url"] = url
                 continue
             huts.append({
                 "id": osm.replace("/", "-"),

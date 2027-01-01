@@ -44,6 +44,21 @@ senza pubblicare (e GitHub ti avvisa).
    (per un rifugio puoi aggiungere `"pagine": ["https://.../orari"]` se le date sono in un'altra pagina).
 2. Per un primo giro senza aspettare lunedì: **Actions → "Aggiorna aperture dai siti dei rifugi" → Run workflow**.
 
+### Rifugi dal libro CAI
+
+`data/libro-cai.txt` contiene l'indice della *Guida ai Rifugi del CAI* (numero di pagina e nome, per regione).
+A ogni modifica del file parte da sola l'Action "Importa rifugi dal libro CAI", che:
+
+1. cerca ogni nome tra i rifugi OSM della stessa regione (tollera iniziali puntate, nomi di persona omessi,
+   accenti e nomi tedeschi);
+2. aggiunge a `data/rifugi.json` gli abbinamenti sicuri, anche senza sito, come `"manuale": true` con la pagina
+   del libro: così in mappa contano come CAI anche se su OSM manca il gestore;
+3. scrive tutti gli esiti in `data/libro-cai.json`: `sicuro`, `da_verificare` (con le alternative) o `non_trovato`;
+4. legge subito le date dai siti trovati.
+
+Per correggere un abbinamento o indicare il sito, aggiungi alla riga del libro `| node/123` (l'elemento OSM giusto)
+e/o `| https://sito-del-rifugio.it`, poi salva: l'Action riparte.
+
 Nei repository pubblici GitHub disattiva le Action programmate dopo 60 giorni senza attività:
 se ricevi l'email di avviso, basta riattivarle dalla scheda Actions.
 

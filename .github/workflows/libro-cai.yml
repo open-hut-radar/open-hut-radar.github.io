@@ -1,0 +1,50 @@
+name: Importa rifugi dal libro CAI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/libro-cai.txt
+      - scripts/import_libro.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dati-rifugi
+  cancel-in-progress: false
+
+jobs:
+  libro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Abbina i rifugi del libro a OpenStreetMap
+        run: python3 scripts/import_libro.py
+
+      - name: Leggi le date dai siti trovati
+        continue-on-error: true   # se fallisce, l'elenco del libro viene pubblicato comunque
+        run: python3 scripts/update_hours.py
+
+      - name: Pubblica
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- data/ && [ -z "$(git ls-files --others --exclude-standard data/)" ]; then echo "Nessuna modifica."; exit 0; fi
+          git config user.name "open-hut-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "Dati: rifugi dal libro CAI"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4; do
+            git pull --rebase "$remote" main && git push "$remote" HEAD:main && exit 0
+            echo "Push non riuscito, riprovo tra $((i * 10)) secondi…"; sleep $((i * 10))
+          done
+          exit 1

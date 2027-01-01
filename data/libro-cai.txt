@@ -1,0 +1,387 @@
+# Rifugi della "Guida ai Rifugi del CAI" (indice, pagine 471-477).
+# Una riga per rifugio: numero di pagina, spazio, nome come nel libro.
+# "## Regione" apre una regione. Le altre righe che iniziano con # sono commenti.
+# Per forzare l'abbinamento a un elemento OSM: aggiungi " | node/123" (o way/, relation/).
+# Per indicare il sito a mano: aggiungi " | https://..." (anche dopo l'OSM).
+
+## Valle d'Aosta
+90 Aosta
+105 Giovanni Bobba
+93 Gabriele Boccalatte - Mario Piolti
+102 Francesco Chiarella - Amiante
+88 Crête Sèche
+97 Cesare Dalmazzi
+101 Alberto Deffeyes
+95 Francesco Gonella
+100 Giovanni Gnifetti
+87 Ottorino Mezzalama
+98 Monte Bianco - CAI UGET
+89 Alessandro Nacamuli - Col Collon
+99 Quintino Sella al Felik
+94 Quintino Sella al Monte Bianco
+91 Vittorio Sella
+92 Elisabetta Soldini Montanaro
+104 Teodulo
+96 Torino
+103 Vittorio Emanuele II
+
+## Piemonte
+178 Al Cedo
+166 Alpe il Laghetto
+167 Alpe Lago - Amedeo Pirozzini
+121 Alpetto
+142 Onelio Amprimo
+163 Andolla
+148 Baita Gimont
+181 Baita Omegna
+149 Balma
+190 Giovanni Barba - Luciano Ferrero
+141 Battaglione Alpini Monte Granero
+158 Severino Bessone al Lago Verde
+131 Dante Livio Bianco
+193 Boffalora - Paolo Majerna
+182 Primo Bonasson
+129 Lorenzo Bozano
+177 Renato Brusa Perona
+130 Alvaro Buzzi - Costanzo Morelli
+175 CAI Saronno
+192 Capanna Regina Margherita
+194 Abate Antonio Carestia
+119 Mettolo Castellino - Oreste Gastone
+165 Enrico Castiglioni
+162 Luigi Cibrario
+183 Città di Arona
+170 Città di Busto
+137 Città di Ciriè
+189 Città di Mortara
+164 Città di Novara
+150 Coazze al Ciargiur
+109 Agostino e Delfo Coda
+186 Anna Crespi Calderini
+184 Pietro Crosta
+154 Paolo Daviso
+133 De Alexandris - Foches
+128 Havis De Giorgio - Mondovì
+118 Gianni Ellena - Edoardo Soria
+180 Antonio Fantoli
+116 Federici - Marchesini al Pagarì
+187 Santino Ferioli
+191 Fratelli Gugliermina
+112 Gardetta
+113 Piero Garelli
+136 Bartolomeo Gastaldi
+159 GEAT
+117 Genova - Bartolomeo Figari
+146 Guglielmo Jervis
+139 Willy Jervis al Prà
+144 Raffaele Vittorio Leonesi
+151 Mariannina Levi - Magda Molinari
+168 Bartolomeo Longa
+140 Barbara Lowrie
+135 Malinvern - Città di Ceva
+169 Eugenio Margaroli
+172 Maria Luisa
+152 Giuseppe Melano - Casa Canada
+134 Guglielmo Migliorero
+123 Mongioie
+108 Monte Barone
+111 Alberto Morgantini
+145 Guido Muzio
+156 Noaschetta
+176 Gaspare Oberto - Paolo Maroli
+188 Francesco Pastore
+173 Pian Cavallone
+147 Pian della Ballotta
+160 Bruno Piazza
+155 Pocchiola - Meneghello
+179 Regi
+132 Franco Remondino
+185 Luigina Resegotti
+157 Guido Rey
+107 Alfredo Rivetti
+127 Savigliano
+120 Savona
+138 Camillo Scarfiotti
+115 Quintino Sella al Monviso
+171 Somma Lombardo
+110 Stroppia
+125 Alfredo Talarico
+161 Ernesto Tazzetti
+143 Gioacchino Toesca
+153 Luigi Vaccarone
+122 Valcaira
+126 Vallanta - Giuseppe Gagliardone
+114 Giacoletti Vitale
+174 Rodolfo Zamboni - Mario Zappa
+124 Ervedo Zanotti
+
+## Liguria
+200 Franco Allavena
+197 Antonio Devoto - Passo del Bocco
+199 Patrick Gambino
+201 Grai - Silvio Lepanto
+198 Parco dell'Antola
+203 Pian delle Bosse
+202 Sanremo
+
+## Trentino-Alto Adige
+257 Alpe Pozza - Vincenzo Lancia
+226 Altissimo - Damiano Chiesa
+234 Antermoia
+227 Baita Fos-Ce
+258 Bindesi - Pino Prati
+247 Bocca di Trat - Nino Pernici
+228 Boè
+217 Bolzano
+209 Cesare Calciati al Tribulaun
+221 Umberto Canziani
+238 Carè Alto - Dante Ongari
+230 Casarota - Livio Ciola
+214 Franco Cavazza al Pisciadù
+237 Cevedale - Guido Larcher
+213 Chiusa al Campaccio
+260 Ciampedie
+239 Cima d'Asta - Ottone Brentari
+211 Città di Bressanone alla Plose
+208 Corno del Renon
+210 Cremona
+248 Finonchio - Fratelli Filzi
+223 Mario Fraccaroli
+245 Grostè - Giorgio Graffer
+215 Franz Kostner al Vallon
+216 Antonio Locatelli - Sepp Innerkofler
+253 Mandron - Città di Trento
+244 Maria e Alberto ai Brentei
+255 Monte Calino - San Pietro
+241 Monzoni - Torquato Taramelli
+220 Oltre Adige al Roen
+229 Paludei
+207 Parete Rossa
+231 Peller
+218 Picco Ivigna - Ifingerhütte
+212 Plan de Corones
+242 Pradidali
+219 Puez
+261 Roda di Vael
+251 Rosetta - Giovanni Pedrotti
+243 Saent - Silvio Dorigoni
+235 Sette Selle
+225 Spruggio - Giovanni Tonini
+259 Stavel - Francesco Denza
+224 Stivo - Prospero Marchetti
+250 Tosa - Tommaso Pedrotti
+256 Treviso in Val Canali
+246 Tuckett e Sella
+240 Vajolet
+249 Val d'Ambiez - Silvio Agostini
+233 Val d'Amola - Giovanni Segantini
+232 Val di Fumo
+252 Velo della Madonna
+222 Venna alla Gerla - Europa
+236 Vioz - Mantova
+254 XII Apostoli - Fratelli Garbari
+
+## Veneto
+282 Giovanni Angelini - Sora 'l Sass
+286 Antelao
+267 Auronzo
+301 Gaetano Barana
+299 Cesare Battisti
+298 Bepi Bertagnoli
+274 Antonio Berti
+290 Furio Bianchet
+281 Casera Bosconero
+280 Lorenzo Bottari
+273 Bruno Boz
+265 Giosuè Carducci
+263 Bruto Carestiato
+272 Dino e Giovanni Chiggiato
+285 Ciareido
+268 Città di Carpi
+270 Città di Fiume
+291 Giorgio Dal Piaz
+287 Onorio Falier
+266 Fonda-Savio
+278 Camillo Giussani
+277 Nuvolau
+275 Gianni Palmieri alla Croda da Lago
+300 Achille Papa
+283 Pian de Fontana
+289 Pier Fortunato Calvi
+271 Pietro Galassi
+288 San Marco
+295 Enrico Scarpa - Ohannés Gurekian
+293 Carlo e Massimo Semenza
+269 Settimo Alpini
+284 Sommariva al Pramperet
+296 Adolfo Sonino
+264 Attilio Tissi
+297 Maria Vittoria Torrani
+276 Alfonso Vandelli
+292 Mario Vazzoler
+294 Venezia - Albamaria De Luca
+279 Giuseppe Volpi - Mulaz
+
+## Friuli-Venezia Giulia
+313 Casa Alpina Julius Kugy - Valbruna
+319 Guido Corsi
+307 Divisione Julia
+310 Nino Flaiban - Fabio Pacherini
+317 Fratelli De Gasperi
+314 Fratelli Grego
+308 Giacomo di Brazzà
+311 Giaf
+309 Celso Gilberti - Soravito
+315 Grauzaria
+305 Maniago
+316 Giovanni e Olinto Marinelli
+318 Guglielmo Pelizzo
+312 Luigi Pellarini
+303 Pordenone
+306 Mario Premuda
+304 Pussa
+
+## Lombardia
+327 Luigi Albani
+400 Allievi-Bonacossa
+336 Alpe Corte
+396 Quinto Alpini - Guido Bertarelli
+343 Baita Iseo
+329 Marco Balicco all'Azzaredo
+334 Antonio Baroni al Brunone
+330 Cesare Benigni
+402 Arnaldo Berni
+382 Giovanni Bertacchi
+365 Bietti-Buzzi
+378 Roberto Bignami
+361 Arnaldo Bogani - Monza
+398 Carlo Bosio e Anna Bosio Galli
+345 Bozzi Angelino
+393 Cesare Branca
+385 Luigi Brasca
+366 Luigi Brioschi
+362 Giuseppe Buzzoni
+389 Capanna Vetta di Rhon
+370 Amerino Caprari
+379 Carate Brianza
+394 Gianni Casati - Alessandro Guasti
+367 Casera Vecchia di Varrone
+375 Antonio Cederna - Fratelli Maffina
+371 Chiavenna
+346 Città di Lissone
+344 Colombè
+355 Como
+357 Cristè
+333 Antonio Curò
+384 Bruno De Dosso
+404 Giulio De Grandi Adamoli
+372 Mario Del Grande - Remo Camerini
+387 Ottorino Donati
+377 Enrico Falck
+401 Federico in Dosdè
+324 Fratelli Calvi
+325 Fratelli Longo
+342 Giuseppe Garibaldi
+373 Gerli - Porro
+332 Angelo Gherardi
+339 Maffeo Gheza
+392 Luigi Gianetti - Attilio Piacco
+352 Giuseppe e Bruno
+349 Serafino Gnutti
+383 Ermanno Gugiatti - Oscar Sertorelli
+390 Il Biondo
+338 Gualtiero Laeng
+323 Laghi Gemelli
+360 Lecco
+374 Antonio e Elia Longoni
+328 Leonida Magnolini
+386 Luigi Mambretti
+380 Marco e Rosa - Agostino Rocca
+340 Maria e Franco
+381 Marinelli - Bombardieri
+356 Menaggio
+335 Mario Merelli al Coca
+368 Aristide e Vittorio Nassano
+341 Sandro Occhi all'Aviolo
+326 Rino Olmo
+399 Antonio Omio
+354 Palanzone
+388 Pesciöla
+391 Carlo Piatti - Emilio Castelli
+351 Giorgio Pirlo
+395 Pizzini-Frattola
+376 Cesare Ponti
+359 Carlo Porta
+353 Prabello
+347 Paolo Prudenzini
+397 Redasco
+363 Roccoli Lorla
+364 Rosalba
+337 San Fermo
+358 Antonio Stoppani
+331 Nani Tagliaferri
+348 Franco Tonolini
+369 Valtellina
+350 Valtrompia
+403 Alessandro Volta
+
+## Emilia-Romagna
+410 Cesare Battisti - Lama Lite
+407 Città di Forlì
+411 Città di Sarzana
+408 Duca degli Abruzzi
+409 Giovanni Mariotti
+
+## Toscana
+418 Carrara
+413 Gigi Casentini
+421 Nello Conti
+416 Forte dei Marmi
+420 Garnerone
+417 Giuseppe del Freo
+419 Enrico Mattei
+422 Luigi Pacini
+423 Portafranca
+415 Adelmo Puliti
+414 Enrico Rossi alla Pania
+
+## Umbria
+428 Buca d'Ansciano
+427 Monte Maggio
+
+## Marche
+432 Fratelli Cioci
+431 Mario Paci
+
+## Lazio
+436 Massimo Rinaldi
+435 Angelo Sebastiani
+
+## Abruzzo
+442 Antonella Alessandri Panepucci
+448 Nicola D'Arcangelo
+440 Duca degli Abruzzi al Gran Sasso
+445 Fonte Tarì
+449 Carlo Franchetti
+450 Giuseppe Garibaldi al Gran Sasso
+447 Iaccio Grande
+446 Macchia di Taranta
+443 Bruno Pomilio
+439 Santa Pupa
+444 Vincenzo Sebastiani
+441 Telespazio
+
+## Calabria
+454 Leone Grandinetti
+453 Biagio Longo
+
+## Puglia
+457 Casonetto
+
+## Sicilia
+459 Renato Casarotto - Linguaglossa
+460 Attilio Castrogiovanni
+462 Salvatore Citelli
+464 Giuliano Marini
+461 Giovannino Sapienza
+463 Domenico Trombetta

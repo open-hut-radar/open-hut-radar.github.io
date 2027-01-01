@@ -133,7 +133,7 @@
       lat, lon,
       tags: e.tags,
       kind: e.tags.tourism === 'wilderness_hut' ? 'bivouac' : 'hut',
-      cai: CAI_RE.test(e.tags.operator || '') || CAI_RE.test(e.tags.owner || ''),
+      cai: CAI_RE.test(e.tags.operator || '') || CAI_RE.test(e.tags.owner || '') || caiIds.has(e.type + '/' + e.id),
     };
   }
 
@@ -152,14 +152,21 @@
 
   /* ---------- Dates read from the huts' own websites (data/aperture.json) ---------- */
   const webData = new Map(); // "node/123" -> entry
-  const webDataReady = fetch('data/aperture.json', { cache: 'no-cache' })
-    .then((r) => (r.ok ? r.json() : { rifugi: {} }))
-    .then((d) => {
-      for (const e of Object.values(d.rifugi || {})) {
-        if (e && e.osm && e.stato === 'ok' && Array.isArray(e.periodi) && e.periodi.length) webData.set(e.osm, e);
-      }
-    })
-    .catch(() => {});
+  const caiIds = new Set(); // rifugi dell'elenco (OSM CAI e libro CAI): contano come CAI anche senza gestore su OSM
+  const webDataReady = Promise.all([
+    fetch('data/aperture.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : { rifugi: {} }))
+      .then((d) => {
+        for (const e of Object.values(d.rifugi || {})) {
+          if (e && e.osm && e.stato === 'ok' && Array.isArray(e.periodi) && e.periodi.length) webData.set(e.osm, e);
+        }
+      })
+      .catch(() => {}),
+    fetch('data/rifugi.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((list) => { for (const h of Array.isArray(list) ? list : []) if (h && typeof h.osm === 'string') caiIds.add(h.osm); })
+      .catch(() => {}),
+  ]);
 
   function parseDay(iso, endOfDay) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso));
