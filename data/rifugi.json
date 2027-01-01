@@ -320,6 +320,18 @@
     "lon": 10.04586
   },
   {
+    "id": "node-9917807793",
+    "osm": "node/9917807793",
+    "nome": "Magdeburger Hütte - Rif. Cremona alla Stua",
+    "url": "https://www.magdeburger.13h.de/",
+    "gestore": "Frida Lanthaler",
+    "lat": 46.97357,
+    "lon": 11.28417,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 210
+  },
+  {
     "id": "way-152260076",
     "osm": "way/152260076",
     "nome": "Payerhütte - Rifugio Payer",
@@ -327,6 +339,18 @@
     "gestore": "CAI Milano",
     "lat": 46.52771,
     "lon": 10.5434
+  },
+  {
+    "id": "node-439594940",
+    "osm": "node/439594940",
+    "nome": "Plosehütte - Rifugio Plose",
+    "url": "https://www.plosehuette.com/",
+    "gestore": "",
+    "lat": 46.69499,
+    "lon": 11.73217,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 211
   },
   {
     "id": "way-151713751",
@@ -339,18 +363,6 @@
     "fonte": "libro",
     "manuale": true,
     "libro": 374
-  },
-  {
-    "id": "node-4251743226",
-    "osm": "node/4251743226",
-    "nome": "Rif. Sprugio Giovanni Tonini",
-    "url": null,
-    "gestore": "",
-    "lat": 46.16633,
-    "lon": 11.3537,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 225
   },
   {
     "id": "way-383696227",
@@ -1012,18 +1024,6 @@
     "libro": 160
   },
   {
-    "id": "node-13233055489",
-    "osm": "node/13233055489",
-    "nome": "Rifugio Bruno Pomilio",
-    "url": null,
-    "gestore": "CAI Chieti",
-    "lat": 42.16084,
-    "lon": 14.13258,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 443
-  },
-  {
     "id": "way-183203075",
     "osm": "way/183203075",
     "nome": "Rifugio Bruto Carestiato",
@@ -1054,7 +1054,9 @@
     "url": "https://caivaltrompia.it/rifugio/",
     "gestore": "Club Alpino Italiano - Sezione di Gardone Val Trompia",
     "lat": 45.76009,
-    "lon": 10.20159
+    "lon": 10.20159,
+    "manuale": true,
+    "libro": 350
   },
   {
     "id": "way-153415710",
@@ -1112,30 +1114,6 @@
     "libro": 427
   },
   {
-    "id": "way-123838729",
-    "osm": "way/123838729",
-    "nome": "Rifugio CAI Plan de Corones - Kronplatzhütte CAI",
-    "url": "https://www.caibrunico.it/index.php/rifugio-plan-de-corones/",
-    "gestore": "",
-    "lat": 46.74065,
-    "lon": 11.95727,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 212
-  },
-  {
-    "id": "node-2431546266",
-    "osm": "node/2431546266",
-    "nome": "Rifugio CAI Valtrompia",
-    "url": null,
-    "gestore": "",
-    "lat": 45.75988,
-    "lon": 10.20144,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 350
-  },
-  {
     "id": "way-200161559",
     "osm": "way/200161559",
     "nome": "Rifugio Calzolari-Pona al Telegrafo",
@@ -1157,18 +1135,6 @@
     "lon": 7.84996,
     "manuale": true,
     "libro": 100
-  },
-  {
-    "id": "way-61120800",
-    "osm": "way/61120800",
-    "nome": "Rifugio Capanna Linguaglossa",
-    "url": null,
-    "gestore": "Cai Linguaglossa",
-    "lat": 37.78691,
-    "lon": 15.0234,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 459
   },
   {
     "id": "way-149862629",
@@ -1697,18 +1663,6 @@
     "libro": 404
   },
   {
-    "id": "way-699707167",
-    "osm": "way/699707167",
-    "nome": "Rifugio del Gran Sasso",
-    "url": null,
-    "gestore": "",
-    "lat": 42.41893,
-    "lon": 13.54598,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 450
-  },
-  {
     "id": "node-5098180156",
     "osm": "node/5098180156",
     "nome": "Rifugio Delfo e Agostino Coda",
@@ -1758,7 +1712,9 @@
     "url": "https://www.rifugiolagoscaffaiolo.it/",
     "gestore": "CAI Bologna",
     "lat": 44.11908,
-    "lon": 10.80928
+    "lon": 10.80928,
+    "manuale": true,
+    "libro": 408
   },
   {
     "id": "way-60798744",
@@ -2058,18 +2014,6 @@
     "libro": 290
   },
   {
-    "id": "node-5471408422",
-    "osm": "node/5471408422",
-    "nome": "Rifugio G. Pirlo",
-    "url": null,
-    "gestore": "Club Alpino Italiano",
-    "lat": 45.6782,
-    "lon": 10.55717,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 351
-  },
-  {
     "id": "node-12179754462",
     "osm": "node/12179754462",
     "nome": "Rifugio G.P. Majerna",
@@ -2110,7 +2054,9 @@
     "url": "https://www.cailaquila.it/rifugi-e-opere-alpine/attivita-del-rifugio-garibaldi/",
     "gestore": "CAI L’Aquila",
     "lat": 42.46074,
-    "lon": 13.55036
+    "lon": 13.55036,
+    "manuale": true,
+    "libro": 450
   },
   {
     "id": "way-274305272",
@@ -2120,6 +2066,18 @@
     "gestore": "Club Alpino Italiano Sezione di Macugnaga",
     "lat": 45.99657,
     "lon": 7.97879
+  },
+  {
+    "id": "node-9427942453",
+    "osm": "node/9427942453",
+    "nome": "Rifugio Gaspare Oberto e Paolo Maroli",
+    "url": null,
+    "gestore": "Club Alpino Italiano sezione di Macugnaga",
+    "lat": 45.99651,
+    "lon": 7.97883,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 176
   },
   {
     "id": "way-108801928",
@@ -2212,18 +2170,6 @@
     "lon": 7.08436
   },
   {
-    "id": "way-151544118",
-    "osm": "way/151544118",
-    "nome": "Rifugio Gianni Casati",
-    "url": "https://www.rifugiocasati.it/",
-    "gestore": "C.A.I. sezione di Milano",
-    "lat": 46.46316,
-    "lon": 10.60248,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 394
-  },
-  {
     "id": "way-495498456",
     "osm": "way/495498456",
     "nome": "Rifugio Giorgio Dal Piaz",
@@ -2244,6 +2190,18 @@
     "lon": 10.88941,
     "manuale": true,
     "libro": 245
+  },
+  {
+    "id": "way-109151157",
+    "osm": "way/109151157",
+    "nome": "Rifugio Giorgio Pirlo allo Spino",
+    "url": null,
+    "gestore": "Fabio Goffi;CAI Sezione di Salò",
+    "lat": 45.67799,
+    "lon": 10.55701,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 351
   },
   {
     "id": "way-165632946",
@@ -2300,18 +2258,6 @@
     "lon": 10.00538,
     "manuale": true,
     "libro": 409
-  },
-  {
-    "id": "way-44177573",
-    "osm": "way/44177573",
-    "nome": "Rifugio Giovannino Sapienza",
-    "url": "https://www.rifugiosapienza.com/",
-    "gestore": "CAI Catania",
-    "lat": 37.70058,
-    "lon": 14.99836,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 461
   },
   {
     "id": "way-152522288",
@@ -2528,18 +2474,6 @@
     "fonte": "libro",
     "manuale": true,
     "libro": 454
-  },
-  {
-    "id": "way-196336098",
-    "osm": "way/196336098",
-    "nome": "Rifugio Leonesi",
-    "url": "https://www.caitorino.it/rifugi/leonesi",
-    "gestore": "Club Alpino Italiano Sezione di Torino",
-    "lat": 45.40949,
-    "lon": 7.19195,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 144
   },
   {
     "id": "way-39670289",
@@ -3205,6 +3139,18 @@
     "fonte": "libro",
     "manuale": true,
     "libro": 173
+  },
+  {
+    "id": "way-110978043",
+    "osm": "way/110978043",
+    "nome": "Rifugio Pian de Fontana",
+    "url": "http://www.piandefontana.it/",
+    "gestore": "",
+    "lat": 46.26195,
+    "lon": 12.17592,
+    "fonte": "libro",
+    "manuale": true,
+    "libro": 283
   },
   {
     "id": "node-2949839549",
@@ -3966,18 +3912,6 @@
     "libro": 114
   },
   {
-    "id": "node-3401696457",
-    "osm": "node/3401696457",
-    "nome": "Rifugio Vittorio e Aristide Nassano",
-    "url": null,
-    "gestore": "",
-    "lat": 44.72808,
-    "lon": 9.25716,
-    "fonte": "libro",
-    "manuale": true,
-    "libro": 368
-  },
-  {
     "id": "way-58526794",
     "osm": "way/58526794",
     "nome": "Rifugio Vittorio Emanuele II Nuovo",
@@ -3995,7 +3929,9 @@
     "url": "https://www.rifugiosella.com/",
     "gestore": "CAI Biella",
     "lat": 45.5802,
-    "lon": 7.30327
+    "lon": 7.30327,
+    "manuale": true,
+    "libro": 91
   },
   {
     "id": "way-145204125",

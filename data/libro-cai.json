@@ -42,7 +42,7 @@
       "nome": "Francesco Chiarella - Amiante",
       "esito": "non_trovato",
       "simili": [
-        "Rifugio Franco Chiarella all'Amianthe"
+        "Rifugio Franco Chiarella all'Amianthe (node/353049840)"
       ]
     },
     {
@@ -166,14 +166,20 @@
       "lon": 6.93089,
       "alternative": [
         "Rifugio Quintino Sella al Felik",
-        "Capanna Quintino Sella ai Rochers"
+        "Rifugio Vittorio Sella"
       ]
     },
     {
       "pagina": 91,
       "regione": "Valle d'Aosta",
       "nome": "Vittorio Sella",
-      "esito": "non_trovato"
+      "esito": "sicuro",
+      "osm": "node/1666029174",
+      "osm_nome": "Rifugio Vittorio Sella",
+      "gestore": "CAI Biella",
+      "sito": "https://www.rifugiosella.com/",
+      "lat": 45.5802,
+      "lon": 7.30327
     },
     {
       "pagina": 92,
@@ -800,13 +806,7 @@
       "pagina": 144,
       "regione": "Piemonte",
       "nome": "Raffaele Vittorio Leonesi",
-      "esito": "sicuro",
-      "osm": "way/196336098",
-      "osm_nome": "Rifugio Leonesi",
-      "gestore": "Club Alpino Italiano Sezione di Torino",
-      "sito": "https://www.caitorino.it/rifugi/leonesi",
-      "lat": 45.40949,
-      "lon": 7.19195
+      "esito": "non_trovato"
     },
     {
       "pagina": 151,
@@ -968,7 +968,13 @@
       "pagina": 176,
       "regione": "Piemonte",
       "nome": "Gaspare Oberto - Paolo Maroli",
-      "esito": "forzato_non_trovato"
+      "esito": "forzato",
+      "osm": "node/9427942453",
+      "osm_nome": "Rifugio Gaspare Oberto e Paolo Maroli",
+      "gestore": "Club Alpino Italiano sezione di Macugnaga",
+      "sito": null,
+      "lat": 45.99651,
+      "lon": 7.97883
     },
     {
       "pagina": 188,
@@ -1456,7 +1462,7 @@
       "nome": "Umberto Canziani",
       "esito": "non_trovato",
       "simili": [
-        "Höchsterhütte am Grünsee - Rifugio Canziani al Lago Verde"
+        "Höchsterhütte am Grünsee - Rifugio Canziani al Lago Verde (way/95032339)"
       ]
     },
     {
@@ -1547,7 +1553,13 @@
       "pagina": 211,
       "regione": "Trentino-Alto Adige",
       "nome": "Città di Bressanone alla Plose",
-      "esito": "forzato_non_trovato"
+      "esito": "forzato",
+      "osm": "node/439594940",
+      "osm_nome": "Plosehütte - Rifugio Plose",
+      "gestore": "",
+      "sito": "https://www.plosehuette.com/",
+      "lat": 46.69499,
+      "lon": 11.73217
     },
     {
       "pagina": 208,
@@ -1565,7 +1577,13 @@
       "pagina": 210,
       "regione": "Trentino-Alto Adige",
       "nome": "Cremona",
-      "esito": "forzato_non_trovato"
+      "esito": "forzato",
+      "osm": "node/9917807793",
+      "osm_nome": "Magdeburger Hütte - Rif. Cremona alla Stua",
+      "gestore": "Frida Lanthaler",
+      "sito": "https://www.magdeburger.13h.de/",
+      "lat": 46.97357,
+      "lon": 11.28417
     },
     {
       "pagina": 248,
@@ -1715,13 +1733,13 @@
       "pagina": 212,
       "regione": "Trentino-Alto Adige",
       "nome": "Plan de Corones",
-      "esito": "sicuro",
-      "osm": "way/123838729",
-      "osm_nome": "Rifugio CAI Plan de Corones - Kronplatzhütte CAI",
-      "gestore": "",
-      "sito": "https://www.caibrunico.it/index.php/rifugio-plan-de-corones/",
-      "lat": 46.74065,
-      "lon": 11.95727
+      "esito": "da_verificare",
+      "osm": "node/4778542622",
+      "osm_nome": "Zwickauer Hütte - Rifugio Plan",
+      "gestore": "Heinz Leitner",
+      "sito": "https://13h.de/zwickauer/",
+      "lat": 46.80181,
+      "lon": 11.05504
     },
     {
       "pagina": 242,
@@ -1799,13 +1817,7 @@
       "pagina": 225,
       "regione": "Trentino-Alto Adige",
       "nome": "Spruggio - Giovanni Tonini",
-      "esito": "sicuro",
-      "osm": "node/4251743226",
-      "osm_nome": "Rif. Sprugio Giovanni Tonini",
-      "gestore": "",
-      "sito": null,
-      "lat": 46.16633,
-      "lon": 11.3537
+      "esito": "non_trovato"
     },
     {
       "pagina": 259,
@@ -1861,7 +1873,7 @@
       "nome": "Tuckett e Sella",
       "esito": "non_trovato",
       "simili": [
-        "Rifugio Francis Fox Tuckett"
+        "Rifugio Francis Fox Tuckett (way/38613134)"
       ]
     },
     {
@@ -2252,7 +2264,13 @@
       "pagina": 283,
       "regione": "Veneto",
       "nome": "Pian de Fontana",
-      "esito": "non_trovato"
+      "esito": "sicuro",
+      "osm": "way/110978043",
+      "osm_nome": "Rifugio Pian de Fontana",
+      "gestore": "",
+      "sito": "http://www.piandefontana.it/",
+      "lat": 46.26195,
+      "lon": 12.17592
     },
     {
       "pagina": 289,
@@ -2883,13 +2901,10 @@
       "pagina": 394,
       "regione": "Lombardia",
       "nome": "Gianni Casati - Alessandro Guasti",
-      "esito": "sicuro",
-      "osm": "way/151544118",
-      "osm_nome": "Rifugio Gianni Casati",
-      "gestore": "C.A.I. sezione di Milano",
-      "sito": "https://www.rifugiocasati.it/",
-      "lat": 46.46316,
-      "lon": 10.60248
+      "esito": "non_trovato",
+      "simili": [
+        "Capanna Gianni e Mario Remedio (way/163561276)"
+      ]
     },
     {
       "pagina": 367,
@@ -3309,13 +3324,7 @@
       "pagina": 368,
       "regione": "Lombardia",
       "nome": "Aristide e Vittorio Nassano",
-      "esito": "sicuro",
-      "osm": "node/3401696457",
-      "osm_nome": "Rifugio Vittorio e Aristide Nassano",
-      "gestore": "",
-      "sito": null,
-      "lat": 44.72808,
-      "lon": 9.25716
+      "esito": "non_trovato"
     },
     {
       "pagina": 341,
@@ -3397,12 +3406,12 @@
       "regione": "Lombardia",
       "nome": "Giorgio Pirlo",
       "esito": "sicuro",
-      "osm": "node/5471408422",
-      "osm_nome": "Rifugio G. Pirlo",
-      "gestore": "Club Alpino Italiano",
+      "osm": "way/109151157",
+      "osm_nome": "Rifugio Giorgio Pirlo allo Spino",
+      "gestore": "Fabio Goffi;CAI Sezione di Salò",
       "sito": null,
-      "lat": 45.6782,
-      "lon": 10.55717
+      "lat": 45.67799,
+      "lon": 10.55701
     },
     {
       "pagina": 395,
@@ -3559,12 +3568,12 @@
       "regione": "Lombardia",
       "nome": "Valtrompia",
       "esito": "sicuro",
-      "osm": "node/2431546266",
-      "osm_nome": "Rifugio CAI Valtrompia",
-      "gestore": "",
-      "sito": null,
-      "lat": 45.75988,
-      "lon": 10.20144
+      "osm": "way/112864550",
+      "osm_nome": "Rifugio C.A.I. Valtrompia",
+      "gestore": "Club Alpino Italiano - Sezione di Gardone Val Trompia",
+      "sito": "https://caivaltrompia.it/rifugio/",
+      "lat": 45.76009,
+      "lon": 10.20159
     },
     {
       "pagina": 403,
@@ -3618,16 +3627,13 @@
       "pagina": 408,
       "regione": "Emilia-Romagna",
       "nome": "Duca degli Abruzzi",
-      "esito": "da_verificare",
-      "osm": "node/4887192560",
-      "osm_nome": "rif. Duca degli Abruzzi",
-      "gestore": "",
-      "sito": null,
-      "lat": 44.11907,
-      "lon": 10.80925,
-      "alternative": [
-        "Rifugio Duca Degli Abruzzi - Lago Scaffaiolo"
-      ]
+      "esito": "sicuro",
+      "osm": "way/162061684",
+      "osm_nome": "Rifugio Duca Degli Abruzzi - Lago Scaffaiolo",
+      "gestore": "CAI Bologna",
+      "sito": "https://www.rifugiolagoscaffaiolo.it/",
+      "lat": 44.11908,
+      "lon": 10.80928
     },
     {
       "pagina": 409,
@@ -3904,12 +3910,12 @@
       "regione": "Abruzzo",
       "nome": "Giuseppe Garibaldi al Gran Sasso",
       "esito": "sicuro",
-      "osm": "way/699707167",
-      "osm_nome": "Rifugio del Gran Sasso",
-      "gestore": "",
-      "sito": null,
-      "lat": 42.41893,
-      "lon": 13.54598
+      "osm": "way/126705557",
+      "osm_nome": "Rifugio Garibaldi",
+      "gestore": "CAI L’Aquila",
+      "sito": "https://www.cailaquila.it/rifugi-e-opere-alpine/attivita-del-rifugio-garibaldi/",
+      "lat": 42.46074,
+      "lon": 13.55036
     },
     {
       "pagina": 447,
@@ -3933,13 +3939,7 @@
       "pagina": 443,
       "regione": "Abruzzo",
       "nome": "Bruno Pomilio",
-      "esito": "sicuro",
-      "osm": "node/13233055489",
-      "osm_nome": "Rifugio Bruno Pomilio",
-      "gestore": "CAI Chieti",
-      "sito": null,
-      "lat": 42.16084,
-      "lon": 14.13258
+      "esito": "non_trovato"
     },
     {
       "pagina": 439,
@@ -4017,13 +4017,7 @@
       "pagina": 459,
       "regione": "Sicilia",
       "nome": "Renato Casarotto - Linguaglossa",
-      "esito": "sicuro",
-      "osm": "way/61120800",
-      "osm_nome": "Rifugio Capanna Linguaglossa",
-      "gestore": "Cai Linguaglossa",
-      "sito": null,
-      "lat": 37.78691,
-      "lon": 15.0234
+      "esito": "non_trovato"
     },
     {
       "pagina": 460,
@@ -4065,13 +4059,7 @@
       "pagina": 461,
       "regione": "Sicilia",
       "nome": "Giovannino Sapienza",
-      "esito": "sicuro",
-      "osm": "way/44177573",
-      "osm_nome": "Rifugio Giovannino Sapienza",
-      "gestore": "CAI Catania",
-      "sito": "https://www.rifugiosapienza.com/",
-      "lat": 37.70058,
-      "lon": 14.99836
+      "esito": "non_trovato"
     },
     {
       "pagina": 463,
