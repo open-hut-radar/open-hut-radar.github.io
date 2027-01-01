@@ -165,7 +165,10 @@
     }),
     getJson('data/aperture.json', { rifugi: {} }).then((d) => {
       for (const e of Object.values(d.rifugi || {})) {
-        if (e && e.osm && e.stato === 'ok' && Array.isArray(e.periodi) && e.periodi.length) webData.set(e.osm, e);
+        if (!e || !e.osm || e.stato !== 'ok' || !Array.isArray(e.periodi)) continue;
+        if (!Array.isArray(e.chiusure)) e.chiusure = [];
+        if (e.adesso !== 'chiuso' && e.adesso !== 'aperto') delete e.adesso;
+        if (e.periodi.length || e.chiusure.length || e.adesso) webData.set(e.osm, e);
       }
     }),
     getJson('data/rifugi.json', []),
@@ -324,8 +327,9 @@
 
   function web(hut) { return webData.get(hut.id) || (hut.osmId && webData.get(hut.osmId)) || null; }
 
-  function webPeriods(w) {
-    return w.periodi
+  const STATE_VALID_DAYS = 10; // "attualmente chiuso" vale solo per i giorni vicini alla lettura (il giro è settimanale)
+  function webPeriods(w, key = 'periodi') {
+    return w[key]
       .map((p) => ({ from: parseDay(p.apertura, false), to: parseDay(p.chiusura, true) }))
       .filter((p) => p.from && p.to)
       .sort((a, b) => a.from - b.from);
@@ -338,12 +342,19 @@
     const w = web(hut);
     const oh = hours(hut);
     if (w) {
+      const shut = webPeriods(w, 'chiusure').find((x) => x.from <= date && date <= x.to);
+      if (shut) return { status: 'closed', text: 'chiuso fino al ' + dayLabel(shut.to, date), source: 'sito' };
       const periods = webPeriods(w);
       const cur = periods.find((x) => x.from <= date && date <= x.to);
       if (cur) return { status: 'open', text: 'fino al ' + dayLabel(cur.to, date), source: 'sito' };
+      const read = new Date(String(w.letto_il || ''));
+      const near = !isNaN(read) && date >= new Date(read.getTime() - 864e5) && date <= new Date(read.getTime() + STATE_VALID_DAYS * 864e5);
       const next = periods.find((x) => x.from > date);
+      if (w.adesso === 'chiuso' && near) return { status: 'closed', text: next ? 'apre il ' + dayLabel(next.from, date) : 'attualmente chiuso', source: 'sito' };
+      if (w.adesso === 'aperto' && near) return { status: 'open', text: 'attualmente aperto', source: 'sito' };
       if (next) return { status: 'closed', text: 'apre il ' + dayLabel(next.from, date), source: 'sito' };
-      if (!oh) return { status: 'unknown', text: 'stagione sul sito già finita, date nuove non ancora lette', source: 'sito' };
+      if (!oh) return { status: 'unknown', text: periods.length ? 'stagione sul sito già finita, date nuove non ancora lette'
+        : 'date non ancora pubblicate' + (w.prova ? ' · «' + w.prova + '»' : ''), source: 'sito' };
     }
     if (!oh) {
       if (p && hut.kind === 'bivouac') return { status: 'open', text: 'sempre accessibile', source: 'portale' };
@@ -396,7 +407,7 @@
     if (p && PORTAL_CLOSED.has(p.stato)) out = Array(12).fill(false);
     else if (w) {
       const ps = webPeriods(w);
-      out = Array.from({ length: 12 }, (_, m) => ps.some((x) => x.from <= new Date(year, m + 1, 0, 23) && x.to >= new Date(year, m, 1)));
+      out = ps.length ? Array.from({ length: 12 }, (_, m) => ps.some((x) => x.from <= new Date(year, m + 1, 0, 23) && x.to >= new Date(year, m, 1))) : [];
       if (!out.some(Boolean)) out = null;
     } else if (hours(hut)) {
       try { out = Array.from({ length: 12 }, (_, m) => [5, 15, 25].some((d) => hut.oh.getState(new Date(year, m, d, 12)))); } catch (e) { out = null; }
@@ -650,11 +661,14 @@
   function webHtml(w) {
     if (!w) return '';
     const fmt = (iso) => { const d = parseDay(iso, false); return d ? fmtDayYear.format(d) : ''; };
-    const periods = w.periodi.map((p) => esc(fmt(p.apertura)) + ' – ' + esc(fmt(p.chiusura))).join('<br>');
+    const periods = w.periodi.map((p) => 'aperto ' + esc(fmt(p.apertura)) + ' – ' + esc(fmt(p.chiusura)))
+      .concat(w.chiusure.map((p) => 'chiuso ' + esc(fmt(p.apertura)) + ' – ' + esc(fmt(p.chiusura))))
+      .concat(w.adesso ? ['al momento della lettura: ' + (w.adesso === 'chiuso' ? 'chiuso' : 'aperto')] : []).join('<br>');
     const read = parseDay(String(w.letto_il || '').slice(0, 10), false);
     const url = safeUrl(w.url);
+    const who = w.metodo === 'sat' ? 'Dall\'elenco aperture della SAT' : 'Dal sito del rifugio';
     return '<div class="web">' +
-      '<div><strong>Dal sito del rifugio</strong>' + (read ? ', letto il ' + esc(fmtDayYear.format(read)) : '') + ':</div>' +
+      '<div><strong>' + who + '</strong>' + (read ? ', letto il ' + esc(fmtDayYear.format(read)) : '') + ':</div>' +
       '<div>' + periods + '</div>' +
       (w.prova ? '<blockquote>“' + esc(w.prova) + '”</blockquote>' : '') +
       (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Verifica sul sito</a>' : '') +

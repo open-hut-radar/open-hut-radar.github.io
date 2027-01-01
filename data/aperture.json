@@ -1563,580 +1563,483 @@
       "url": "https://www.caiarsago.it"
     },
     "cai-921800101": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Vioz",
       "osm": "cai/921800101",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-vioz-mantova/"
     },
     "cai-921800106": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Boè",
       "osm": "cai/921800106",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-boe/"
     },
     "cai-921800109": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Cevedale",
       "osm": "cai/921800109",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-cevedale-guido-larcher/"
     },
     "cai-921800110": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Rosetta",
       "osm": "cai/921800110",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-rosetta-g-pedrotti/"
     },
     "cai-921800111": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Antermoia",
       "osm": "cai/921800111",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-antermoia/"
     },
     "cai-921800112": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Tosa Pedrotti",
       "osm": "cai/921800112",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-tosa-e-tommaso-pedrotti/"
     },
     "cai-921800113": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio XII Apostoli",
       "osm": "cai/921800113",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-xii-apostoli-fratelli-garbari/"
     },
     "cai-921800114": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Cima d'Asta",
       "osm": "cai/921800114",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/cima-dasta-rifugio-ottone-brentari/"
     },
     "cai-921800115": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Carè Alto",
       "osm": "cai/921800115",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-care-alto-dante-ongari/"
     },
     "cai-921800116": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Mandron",
       "osm": "cai/921800116",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-mandron-citta-di-trento/"
     },
     "cai-921800117": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Dorigoni",
       "osm": "cai/921800117",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-saent-silvio-dorigoni/"
     },
     "cai-921800118": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Agostini",
       "osm": "cai/921800118",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-val-dambiez-silvio-agostini/"
     },
     "cai-921800119": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Segantini",
       "osm": "cai/921800119",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-val-damola-giovanni-segantini/"
     },
     "cai-921800123": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Velo della Madonna",
       "osm": "cai/921800123",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-velo-della-madonna/"
     },
     "cai-921800124": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Denza",
       "osm": "cai/921800124",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-stavel-francesco-denza/"
     },
     "cai-921800125": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Roda di Vael",
       "osm": "cai/921800125",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-roda-di-vael/"
     },
     "cai-921800127": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Tuckett e Sella",
       "osm": "cai/921800127",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-f-f-tuckett-e-quintino-sella/"
     },
     "cai-921800128": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio Graffer",
       "osm": "cai/921800128",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-groste-g-graffer/"
     },
     "cai-921800129": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Vajolet",
       "osm": "cai/921800129",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/vajolet/"
     },
     "cai-921800134": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Altissimo",
       "osm": "cai/921800134",
       "periodi": [
         {
-          "apertura": "2026-12-27",
+          "apertura": "2026-12-26",
           "chiusura": "2027-01-06"
         }
       ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "prova": "Aperto dal 26/12 al 06/01/27 tutti i giorni, meteo e condizioni neve permettendo. Sarà poi aperto nei weekend da metà gennaio fino a fine maggio, meteo e condizioni neve permettendo. Contattare al cellulare il rifugista ogni giovedì antecedente al weekend per valutare l'apertura.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-altissimo-damiano-chiesa/"
     },
     "cai-921800135": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Taramelli",
       "osm": "cai/921800135",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-monzoni-t-taramelli/"
     },
     "cai-921800137": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Peller",
       "osm": "cai/921800137",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-peller/"
     },
     "cai-921800139": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio Sette Selle",
       "osm": "cai/921800139",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/gruppo-lagorai-rifugio-sette-selle/"
     },
     "cai-921800140": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Stivo",
       "osm": "cai/921800140",
       "periodi": [
         {
+          "apertura": "2026-06-01",
+          "chiusura": "2026-11-02"
+        },
+        {
           "apertura": "2026-12-27",
           "chiusura": "2027-01-06"
         }
       ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "prova": "Aperto tutti i giorni dal 01/06/2026 al 02/11/2026. Prima e dopo tali date, tutti i fine settimana di bel tempo, notti di luna piena, vacanze di Natale (dal 27 dicembre 2026 al 6 gennaio 2027) e i ponti.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-stivo-prospero-marchetti/"
     },
     "cai-921800141": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Ciampediè",
       "osm": "cai/921800141",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-ciampedie/"
     },
     "cai-921800142": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Val di Fumo",
       "osm": "cai/921800142",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-val-di-fumo/"
     },
     "cai-921800147": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio Lancia",
       "osm": "cai/921800147",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-alpe-pozza-v-lancia/"
     },
     "cai-921800152": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio Don Zio",
       "osm": "cai/921800152",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-don-zio-pisoni-al-monte-casale/"
     },
     "cai-921800153": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "chiusure": [
+        {
+          "apertura": "2026-12-09",
+          "chiusura": "2026-12-25"
+        }
+      ],
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Finonchio",
       "osm": "cai/921800153",
       "periodi": [
         {
-          "apertura": "2026-12-27",
+          "apertura": "2026-06-20",
+          "chiusura": "2026-09-20"
+        },
+        {
+          "apertura": "2026-12-26",
           "chiusura": "2027-01-06"
         }
       ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "prova": "Aperto tutti i giorni dal 20/06 al 20/09/2026, poi nei fine settimana di meteo favorevole. Chiuso dal 09/12/2026 al 25/12/2026. Meteo permettendo aperto tutti i giorni dal 26/12/2026 al 06/01/2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-finonchio-f-lli-filzi/"
     },
     "cai-921800154": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Pernici",
       "osm": "cai/921800154",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per Natale e Capodanno 2026.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-bocca-di-trat-nino-pernici/"
     },
     "cai-921800155": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
-      "metodo": "regole",
+      "adesso": "chiuso",
+      "fonte_date": "servizio aperture SAT",
+      "letto_il": "2027-01-01T16:29:02+00:00",
+      "metodo": "sat",
       "nome": "Rifugio Casarota",
       "osm": "cai/921800155",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
+      "periodi": [],
+      "prova": "Attualmente chiuso. Riapertura per la stagione estiva 2027.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-casarota-l-ciola/"
     },
     "cai-921800161": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio Paludei",
       "osm": "cai/921800161",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-paludei/"
     },
     "cai-921800164": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio San Pietro",
       "osm": "cai/921800164",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-monte-calino-san-pietro/"
     },
     "cai-921800165": {
-      "letto_il": "2027-01-01T15:04:22+00:00",
+      "letto_il": "2027-01-01T16:29:02+00:00",
       "metodo": "regole",
       "nome": "Rifugio Bindesi",
       "osm": "cai/921800165",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T15:04:22+00:00",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T16:29:02+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-bindesi-pino-prati/"
     },

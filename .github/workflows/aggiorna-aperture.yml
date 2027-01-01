@@ -28,6 +28,9 @@ jobs:
         continue-on-error: true   # se il portale non risponde si usano i dati della settimana prima
         run: python3 scripts/seed_from_cai.py
 
+      - name: Prova le regole di lettura delle date
+        run: python3 scripts/test_update_hours.py
+
       - name: Leggi i siti ed estrai le date
         run: python3 scripts/update_hours.py
 

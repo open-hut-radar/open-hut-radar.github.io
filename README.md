@@ -44,6 +44,22 @@ senza pubblicare (e GitHub ti avvisa).
    (per un rifugio puoi aggiungere `"pagine": ["https://.../orari"]` se le date sono in un'altra pagina).
 2. Per un primo giro senza aspettare lunedì: **Actions → "Aggiorna aperture dai siti dei rifugi" → Run workflow**.
 
+### Come si leggono le date
+
+`scripts/update_hours.py` usa solo regole fisse, senza intelligenza artificiale:
+
+- **Rifugi SAT (Trentino):** prima il servizio ufficiale della SAT con lo stato di ogni rifugio, lo stesso testo
+  della pagina [Elenco rifugi e aperture](https://www.sat.tn.it/elenco-rifugi-e-aperture/)
+  (es. "Attualmente chiuso. Riapertura per la stagione estiva 2027").
+- **Pagine dei rifugi:** si tolgono i feed dei social (Instagram, Facebook) e i menu, poi si cercano gli intervalli
+  di date ("dal 20 giugno al 20 settembre", "20/06 – 20/09/27"). Un intervallo preceduto da "chiuso" è una chiusura.
+- **Frasi senza date** come "attualmente chiuso" o "chiuso per ristrutturazione": la mappa le usa solo per i giorni
+  vicini alla lettura (il giro è settimanale).
+- Se le date sono ambigue il rifugio resta "da verificare": meglio nessuna data che una data sbagliata.
+
+Le frasi vere usate per provare le regole sono in `scripts/test_update_hours.py`
+(`python3 scripts/test_update_hours.py`); il workflow settimanale le prova prima di leggere i siti.
+
 ### Portale rifugi CAI
 
 La fonte principale dei rifugi CAI è il portale ufficiale [Unico Rifugi CAI](https://rifugi.cai.it), che ha un'API

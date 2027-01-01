@@ -5,8 +5,14 @@ Pipeline, per ogni rifugio in data/rifugi.json:
   1. scarica le pagine (rispettando robots.txt, con pause tra le richieste);
   2. estrae il testo e tiene solo le righe che parlano di aperture/date;
   3. se il testo non è cambiato dall'ultimo giro, tiene il risultato precedente;
-  4. legge le date con regole fisse e le valida in modo rigido;
+  4. legge le date con regole fisse e le valida in modo rigido; riconosce anche
+     le frasi come "attualmente chiuso" e i periodi di chiusura;
   5. scrive data/aperture.json.
+
+Per i rifugi SAT usa prima il servizio ufficiale della SAT con lo stato di
+apertura di ogni rifugio (lo stesso testo dell'elenco "Rifugi e aperture").
+Dalle pagine si tolgono i feed dei social (Instagram, Facebook), che nei siti
+SAT mostrano i post di tutti i rifugi insieme.
 
 Il testo delle pagine è considerato non affidabile: se ne estraggono solo
 date, che vengono validate; il resto viene scartato.
@@ -72,10 +78,31 @@ RANGE_WORDS = re.compile(
     r"(?:al|a|fino al|bis|to|until|till|au|-|–|—)\s*(\d{1,2})\.?\s*(" + MONTH_RE + r")\b\.?\s*(\d{4})?",
     re.I,
 )
-# "20/06 - 20/09/2027", "20.06. – 20.09."
+# "20/06 - 20/09/2027", "20.06. – 20.09.", "dal 26/12 al 06/01/27"
 RANGE_NUM = re.compile(
-    r"(\d{1,2})[./](\d{1,2})\.?(?:[./](\d{4}))?\s*(?:-|–|—|al|bis|to)\s*(\d{1,2})[./](\d{1,2})\.?(?:[./](\d{4}))?"
+    r"(?<![\d/.])(\d{1,2})[./](\d{1,2})\.?(?:[./](\d{4}|\d{2}))?\s*(?:-|–|—|al|bis|to|au)\s*"
+    r"(\d{1,2})[./](\d{1,2})\.?(?:[./](\d{4}|\d{2}))?(?![\d/])"
 )
+# una data subito preceduta da queste parole indica una chiusura, non un'apertura
+CLOSED_BEFORE = re.compile(r"(chius[oa]|closed|geschlossen|fermé|ferm[eé]e?)\W+(?:\w+\W+){0,2}$", re.I)
+# stato dichiarato senza date: "Attualmente chiuso", "chiuso per ristrutturazione", "derzeit geschlossen"
+CLOSED_NOW = re.compile(
+    r"\b(?:attualmente|al momento|momentaneamente|temporaneamente|ora|oggi)\s+(?:il rifugio\s+)?(?:è\s+|e'\s+|risulta\s+)?chius[oa]\b"
+    r"|\bchius[oa]\s+per\s+(?:la\s+)?(?:fine\s+stagione|stagione\s+invernale|l'inverno|inverno|ristrutturazione|prossima\s+ristrutturazione|lavori)"
+    r"|\b(?:derzeit|momentan|zurzeit)\s+geschlossen\b|\bcurrently\s+closed\b|\bclosed\s+for\s+the\s+season\b",
+    re.I,
+)
+OPEN_NOW = re.compile(
+    r"\b(?:attualmente|al momento|ora|oggi)\s+(?:il rifugio\s+)?(?:è\s+)?apert[oa]\b|\bderzeit\s+geöffnet\b|\bcurrently\s+open\b",
+    re.I,
+)
+REOPEN = re.compile(r"\b(?:riapertura|riaprirà|riapre|verrà riaperto|apertura)\b[^.\n]{0,60}", re.I)
+# elementi delle pagine da non leggere: feed dei social, banner dei cookie, menu
+NOISE_ATTR = re.compile(r"\bsbi|sb_instagram|instagram|facebook|\bcff|twitter|\bsocial|\bfeed\b|cookie|newsletter", re.I)
+VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+SAT_LIST_URL = "https://www.sat.tn.it/elenco-rifugi-e-aperture/"
+SAT_STATUS_URL = "https://piattaforma.sat.tn.it/ws/website/getrifugioapertura.ashx?id={}"
 
 # ---------- utilità ----------
 
@@ -110,21 +137,37 @@ class TextExtractor(html.parser.HTMLParser):
         super().__init__(convert_charrefs=True)
         self.parts: list[str] = []
         self.skip_depth = 0
+        self.noise: list | None = None  # [tag, profondità] dell'elemento da saltare (feed social, menu)
 
     def handle_starttag(self, tag, attrs):
+        if self.noise:
+            if tag == self.noise[0] and tag not in VOID_TAGS:
+                self.noise[1] += 1
+            return
         if tag in self.SKIP:
             self.skip_depth += 1
-        elif tag in self.BLOCK:
+            return
+        a = dict(attrs)
+        if tag not in VOID_TAGS and (tag == "nav" or NOISE_ATTR.search((a.get("class") or "") + " " + (a.get("id") or ""))):
+            self.noise = [tag, 1]
+            return
+        if tag in self.BLOCK:
             self.parts.append("\n")
 
     def handle_endtag(self, tag):
+        if self.noise:
+            if tag == self.noise[0]:
+                self.noise[1] -= 1
+                if not self.noise[1]:
+                    self.noise = None
+            return
         if tag in self.SKIP and self.skip_depth:
             self.skip_depth -= 1
         elif tag in self.BLOCK:
             self.parts.append("\n")
 
     def handle_data(self, data):
-        if not self.skip_depth:
+        if not self.skip_depth and not self.noise:
             self.parts.append(data)
 
     def text(self) -> str:
@@ -166,7 +209,14 @@ def wait_for_host(url: str) -> None:
     time.sleep(max(0.0, slot - now))
 
 
-def fetch_text(url: str) -> str:
+def html_to_text(page: str) -> str:
+    parser = TextExtractor()
+    parser.feed(page)
+    parser.close()
+    return parser.text()
+
+
+def fetch_html(url: str) -> str:
     wait_for_host(url)
     p = urllib.parse.urlsplit(url)
     if p.scheme not in ("http", "https") or not p.netloc:
@@ -178,9 +228,53 @@ def fetch_text(url: str) -> str:
             raise ValueError(f"contenuto non testuale ({ctype})")
         raw = r.read(MAX_PAGE_BYTES + 1)[:MAX_PAGE_BYTES]
         charset = r.headers.get_content_charset() or "utf-8"
-    parser = TextExtractor()
-    parser.feed(raw.decode(charset, "replace"))
-    return parser.text()
+    return raw.decode(charset, "replace")
+
+
+def fetch_text(url: str) -> str:
+    return html_to_text(fetch_html(url))
+
+
+# ---------- servizio ufficiale SAT ----------
+
+_sat_ids: dict[str, str] | None = None
+_sat_lock = threading.Lock()
+
+
+def sat_slug(url: str) -> str:
+    p = urllib.parse.urlsplit(url)
+    return p.path.strip("/").lower() if p.netloc.lower().endswith("sat.tn.it") else ""
+
+
+def sat_ids() -> dict[str, str]:
+    """pagina del rifugio sul sito SAT -> id nel servizio delle aperture, dall'elenco "Rifugi e aperture"."""
+    global _sat_ids
+    with _sat_lock:
+        if _sat_ids is None:
+            _sat_ids = {}
+            try:
+                page = fetch_html(SAT_LIST_URL)
+                # ogni voce dell'elenco: link alla pagina del rifugio, poi il riquadro con l'id dell'apertura
+                for m in re.finditer(r'href="(https://www\.sat\.tn\.it/[^"#?]+)"|getrifugioapertura\.ashx\?id=(\d+)', page):
+                    if m.group(1):
+                        last = sat_slug(m.group(1))
+                    elif last:
+                        _sat_ids.setdefault(last, m.group(2))
+                        last = ""
+            except Exception as err:  # noqa: BLE001
+                log(f"elenco aperture SAT non letto: {err}")
+        return _sat_ids
+
+
+def sat_status(url: str) -> str | None:
+    sid = sat_ids().get(sat_slug(url)) if sat_slug(url) else None
+    if not sid or not re.fullmatch(r"\d{1,4}", sid):
+        return None
+    try:
+        return html_to_text(fetch_html(SAT_STATUS_URL.format(sid))).strip()[:1000] or None
+    except Exception as err:  # noqa: BLE001
+        log(f"stato SAT {sid} non letto: {err}")
+        return None
 
 
 def relevant_text(full: str) -> str:
@@ -219,26 +313,56 @@ def build_period(d1, m1, y1, d2, m2, y2) -> dict | None:
             c = make_date(int(d2), m2, a.year + 1, ref)
             if not c:
                 return None
+        elif c < a and y2 and not y1:  # "dal 26/12 al 06/01/27": l'anno scritto vale per la fine
+            a = make_date(int(d1), m1, c.year - 1, ref)
+            if not a:
+                return None
         if explicit or c >= TODAY:
             return {"apertura": a.isoformat(), "chiusura": c.isoformat()}
     return None
 
 
-def rule_based(text: str) -> tuple[list[dict], str] | None:
-    """Restituisce (periodi, frase) se le regole trovano date non ambigue, altrimenti None."""
+def year4(y: str | None) -> str | None:
+    return None if not y else y if len(y) == 4 else str(2000 + int(y))
+
+
+def find_ranges(text: str) -> tuple[dict[tuple, str], dict[tuple, str]]:
+    """Intervalli di date nel testo: (aperture, chiusure), ognuno {(inizio, fine): frase}."""
     found: dict[tuple, str] = {}
+    closed: dict[tuple, str] = {}
+    hits = []
     for m in RANGE_WORDS.finditer(text):
         d1, mo1, y1, d2, mo2, y2 = m.groups()
-        p = build_period(d1, MONTHS[mo1.lower()], y1, d2, MONTHS[mo2.lower()], y2)
-        if p:
-            found.setdefault((p["apertura"], p["chiusura"]), m.group(0))
+        hits.append((m, build_period(d1, MONTHS[mo1.lower()], y1, d2, MONTHS[mo2.lower()], y2)))
     for m in RANGE_NUM.finditer(text):
         d1, m1, y1, d2, m2, y2 = m.groups()
         if not (1 <= int(m1) <= 12 and 1 <= int(m2) <= 12):
             continue
-        p = build_period(d1, int(m1), y1, d2, int(m2), y2)
-        if p:
-            found.setdefault((p["apertura"], p["chiusura"]), m.group(0))
+        hits.append((m, build_period(d1, int(m1), year4(y1), d2, int(m2), year4(y2))))
+    for m, p in hits:
+        if not p:
+            continue
+        target = closed if CLOSED_BEFORE.search(text[max(0, m.start() - 40):m.start()]) else found
+        target.setdefault((p["apertura"], p["chiusura"]), m.group(0).strip())
+    return found, closed
+
+
+def declared_state(text: str) -> tuple[str, str] | None:
+    """Stato scritto a parole, senza date: ("chiuso" | "aperto", frase)."""
+    m = CLOSED_NOW.search(text)
+    if m:
+        line = next((l for l in text.split("\n") if m.group(0) in l), m.group(0))
+        r = REOPEN.search(line[line.find(m.group(0)):])
+        return "chiuso", clean_text(m.group(0) + (". " + r.group(0).strip() if r else ""), 160)
+    m = OPEN_NOW.search(text)
+    if m:
+        return "aperto", clean_text(m.group(0), 160)
+    return None
+
+
+def rule_based(text: str) -> tuple[list[dict], str] | None:
+    """Restituisce (periodi, frase) se le regole trovano date non ambigue, altrimenti None."""
+    found, _ = find_ranges(text)
     periods = [{"apertura": a, "chiusura": c} for a, c in sorted(found)]
     # Accetta solo casi semplici: uno o due periodi che non si sovrappongono (estate/inverno).
     if not periods or len(periods) > 2:
@@ -275,10 +399,40 @@ def hut_urls(hut: dict) -> list[str]:
     return [u for u in ([hut.get("url")] + list(hut.get("pagine") or [])) if u][:3]
 
 
+def read_official(text: str, source: str) -> dict | None:
+    """Legge un testo ufficiale di stato (servizio SAT): date, chiusure e stato dichiarato."""
+    found, closed = find_ranges(text)
+    entry: dict = {"metodo": source, "prova": clean_text(text, 300)}
+    periods = [{"apertura": a, "chiusura": c} for a, c in sorted(found)]
+    try:
+        periods = validate_periods(periods) if 0 < len(periods) <= 3 else []
+    except ValueError:
+        periods = []
+    chiusure = []
+    for a, c in sorted(closed):
+        try:
+            chiusure += validate_periods([{"apertura": a, "chiusura": c}])
+        except ValueError:
+            pass
+    state = declared_state(text)
+    if not periods and not chiusure and not state:
+        return None
+    entry.update(stato="ok", periodi=periods)
+    if chiusure:
+        entry["chiusure"] = chiusure
+    if state:
+        entry["adesso"] = state[0]
+    return entry
+
+
 def download(hut: dict) -> tuple[list[str], bool]:
-    """Scarica le pagine di un rifugio. Restituisce (testi, bloccato_da_robots)."""
+    """Scarica le pagine di un rifugio. Restituisce (testi, bloccato_da_robots).
+    Se c'è un testo ufficiale di stato (SAT), è il primo e inizia con "UFFICIALE-SAT:"."""
     hid = str(hut.get("id") or "")
     texts, blocked = [], False
+    official = sat_status(hut_urls(hut)[0]) if hut_urls(hut) else None
+    if official:
+        texts.append("UFFICIALE-SAT:" + official)
     for url in hut_urls(hut):
         try:
             if not allowed_by_robots(url):
@@ -309,6 +463,17 @@ def main() -> int:
         old = previous.get(hid)
         base = {"nome": clean_text(str(hut.get("nome", "")), 120), "url": urls[0], "osm": hut.get("osm")}
 
+        official = texts[0][len("UFFICIALE-SAT:"):] if texts and texts[0].startswith("UFFICIALE-SAT:") else None
+        if official:
+            texts = texts[1:]
+            entry = read_official(official, "sat")
+            if entry:
+                entry = {**base, **entry, "letto_il": now, "ultimo_controllo": now, "ultimo_controllo_esito": "letta",
+                         "fonte_date": "servizio aperture SAT"}
+                results[hid] = entry
+                log(f"[{hid}] {entry['stato']} sat {entry.get('adesso', '')} {entry['periodi']}")
+                continue
+
         full = "\n".join(texts)
         if not full:
             if old:
@@ -328,9 +493,17 @@ def main() -> int:
         entry = {**base, "letto_il": now, "ultimo_controllo": now, "ultimo_controllo_esito": "letta"}
         # 4. regole
         rb = rule_based(text)
+        state = declared_state(text)
         if rb:
             periods, prova = rb
             entry.update(stato="ok", metodo="regole", periodi=periods, prova=prova)
+            _, closed = find_ranges(text)
+            if closed:
+                entry["chiusure"] = [{"apertura": a, "chiusura": c} for a, c in sorted(closed)]
+            if state:
+                entry["adesso"] = state[0]
+        elif state:
+            entry.update(stato="ok", metodo="regole", periodi=[], adesso=state[0], prova=state[1])
         elif not text.strip():
             entry.update(stato="non_trovato", metodo="regole", periodi=[])
         else:
@@ -346,8 +519,10 @@ def main() -> int:
         log(f"[{hid}] {entry.get('stato')} {entry.get('metodo', '')} {entry.get('periodi')}")
 
     # 6. controllo anomalie
+    # (un rifugio che passa a una fonte migliore, es. il servizio SAT, non conta come anomalia)
     known = [h for h, v in previous.items() if v.get("stato") == "ok"]
-    changed = [h for h in known if h in results and results[h].get("periodi") != previous[h].get("periodi")]
+    changed = [h for h in known if h in results and results[h].get("periodi") != previous[h].get("periodi")
+               and results[h].get("metodo") == previous[h].get("metodo")]
     if len(changed) >= ANOMALY_MIN and len(changed) > ANOMALY_SHARE * len(known):
         log(f"ANOMALIA: cambiati {len(changed)} rifugi su {len(known)} già noti. Non pubblico nulla.")
         log("Rifugi cambiati: " + ", ".join(changed[:30]))
