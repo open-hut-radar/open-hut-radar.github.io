@@ -70,7 +70,7 @@
       "pagina": 101,
       "regione": "Valle d'Aosta",
       "nome": "Alberto Deffeyes",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/136187621",
       "osm_nome": "Rifugio Albert Deffeyes",
       "gestore": "C.A.I.",
@@ -118,7 +118,7 @@
       "pagina": 98,
       "regione": "Valle d'Aosta",
       "nome": "Monte Bianco - CAI UGET",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "node/353085969",
       "osm_nome": "Rifugio Monte Bianco",
       "gestore": "",
@@ -206,16 +206,13 @@
       "pagina": 96,
       "regione": "Valle d'Aosta",
       "nome": "Torino",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/148212583",
       "osm_nome": "Rifugio Torino nuovo",
       "gestore": "",
       "sito": "https://www.rifugiotorino.com/",
       "lat": 45.84512,
-      "lon": 6.93372,
-      "alternative": [
-        "Rifugio Torino Vecchio"
-      ]
+      "lon": 6.93372
     },
     {
       "pagina": 103,
@@ -380,16 +377,13 @@
       "pagina": 131,
       "regione": "Piemonte",
       "nome": "Dante Livio Bianco",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/152009066",
       "osm_nome": "Rifugio Livio Bianco",
       "gestore": "Club Alpino Italiano sezione Cuneo",
       "sito": null,
       "lat": 44.24615,
-      "lon": 7.24795,
-      "alternative": [
-        "Rifugio Olmo Bianco"
-      ]
+      "lon": 7.24795
     },
     {
       "pagina": 193,
@@ -605,7 +599,7 @@
       "pagina": 186,
       "regione": "Piemonte",
       "nome": "Anna Crespi Calderini",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/152019843",
       "osm_nome": "Rifugio Crespi-Calderini",
       "gestore": "CAI Varallo Sesia",
@@ -761,7 +755,7 @@
       "pagina": 159,
       "regione": "Piemonte",
       "nome": "GEAT",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/108801928",
       "osm_nome": "Rifugio GEAT Val Gravio",
       "gestore": "CAI Torino",
@@ -971,16 +965,13 @@
       "pagina": 176,
       "regione": "Piemonte",
       "nome": "Gaspare Oberto - Paolo Maroli",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "node/9427942453",
       "osm_nome": "Rifugio Gaspare Oberto e Paolo Maroli",
       "gestore": "Club Alpino Italiano sezione di Macugnaga",
       "sito": null,
       "lat": 45.99651,
-      "lon": 7.97883,
-      "alternative": [
-        "Rifugio Gaspare Oberto - Paolo Maroli"
-      ]
+      "lon": 7.97883
     },
     {
       "pagina": 188,
@@ -1322,7 +1313,7 @@
       "pagina": 198,
       "regione": "Liguria",
       "nome": "Parco dell'Antola",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/204444002",
       "osm_nome": "Rifugio Parco Antola",
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
@@ -1454,7 +1445,7 @@
       "pagina": 209,
       "regione": "Trentino-Alto Adige",
       "nome": "Cesare Calciati al Tribulaun",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "node/9917807792",
       "osm_nome": "Tribulaunhütte - Rifugio Cesare Calciati al Tribulaun",
       "gestore": "",
@@ -1556,17 +1547,13 @@
       "pagina": 211,
       "regione": "Trentino-Alto Adige",
       "nome": "Città di Bressanone alla Plose",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "node/439594940",
       "osm_nome": "Plosehütte - Rifugio Plose",
       "gestore": "",
       "sito": "https://www.plosehuette.com/",
       "lat": 46.69499,
-      "lon": 11.73217,
-      "alternative": [
-        "Plosehütte - Rifugio Plose",
-        "Brixner Hütte - Rifugio Bressanone"
-      ]
+      "lon": 11.73217
     },
     {
       "pagina": 208,
@@ -1584,16 +1571,13 @@
       "pagina": 210,
       "regione": "Trentino-Alto Adige",
       "nome": "Cremona",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "node/9917807793",
       "osm_nome": "Magdeburger Hütte - Rif. Cremona alla Stua",
       "gestore": "Frida Lanthaler",
       "sito": "https://www.magdeburger.13h.de/",
       "lat": 46.97357,
-      "lon": 11.28417,
-      "alternative": [
-        "Magdeburger Hütte - Rif. Cremona alla Stua"
-      ]
+      "lon": 11.28417
     },
     {
       "pagina": 248,
@@ -1623,17 +1607,13 @@
       "pagina": 245,
       "regione": "Trentino-Alto Adige",
       "nome": "Grostè - Giorgio Graffer",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "node/6592652529",
       "osm_nome": "Rifugio Giorgio Graffer al Grostè",
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "http://www.graffer.com/",
       "lat": 46.21965,
-      "lon": 10.88941,
-      "alternative": [
-        "Rifugio Graffer",
-        "Rifugio Stoppani"
-      ]
+      "lon": 10.88941
     },
     {
       "pagina": 215,
@@ -1963,16 +1943,13 @@
       "pagina": 236,
       "regione": "Trentino-Alto Adige",
       "nome": "Vioz - Mantova",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/76139910",
       "osm_nome": "Rifugio Mantova al Vioz",
       "gestore": "Società degli Alpinisti Tridentini",
       "sito": "https://www.rifugiovioz.it/",
       "lat": 46.3992,
-      "lon": 10.63578,
-      "alternative": [
-        "Rifugio Mythe Peio 3000"
-      ]
+      "lon": 10.63578
     },
     {
       "pagina": 254,
@@ -2321,7 +2298,7 @@
       "pagina": 295,
       "regione": "Veneto",
       "nome": "Enrico Scarpa - Ohannés Gurekian",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/199056277",
       "osm_nome": "Rifugio Scarpa - Gurekian all'Agner",
       "gestore": "CAI Agordo",
@@ -2795,23 +2772,19 @@
       "pagina": 361,
       "regione": "Lombardia",
       "nome": "Arnaldo Bogani - Monza",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/63499531",
       "osm_nome": "Rifugio Arnaldo Bogani",
       "gestore": "Mariangela Buzzoni",
       "sito": "http://www.rifugiobogani.com/",
       "lat": 45.96742,
-      "lon": 9.37884,
-      "alternative": [
-        "Capanna Alpinisti Monzesi",
-        "Rifugio Arnaldo Berni"
-      ]
+      "lon": 9.37884
     },
     {
       "pagina": 398,
       "regione": "Lombardia",
       "nome": "Carlo Bosio e Anna Bosio Galli",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/151537260",
       "osm_nome": "Rifugio Bosio-Galli",
       "gestore": "CAI sezione di Desio",
@@ -2883,7 +2856,7 @@
       "pagina": 389,
       "regione": "Lombardia",
       "nome": "Capanna Vetta di Rhon",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/178842971",
       "osm_nome": "Rifugio Capanna Vetta di Ron",
       "gestore": "CAI Ponte in Valtellina",
@@ -3027,7 +3000,7 @@
       "pagina": 404,
       "regione": "Lombardia",
       "nome": "Giulio De Grandi Adamoli",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/99614976",
       "osm_nome": "Rifugio De Grandi Adamoli",
       "gestore": "Enrico Finotto",
@@ -3393,16 +3366,13 @@
       "pagina": 388,
       "regione": "Lombardia",
       "nome": "Pesciöla",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/306575934",
       "osm_nome": "Rifugio Pesciöla",
       "gestore": "CAI Ponte in Valtellina",
       "sito": "https://www.rifugiopesciola.it/",
       "lat": 46.10823,
-      "lon": 10.01614,
-      "alternative": [
-        "Bivacco Pesciöla"
-      ]
+      "lon": 10.01614
     },
     {
       "pagina": 391,
@@ -3783,16 +3753,13 @@
       "pagina": 414,
       "regione": "Toscana",
       "nome": "Enrico Rossi alla Pania",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/252694007",
       "osm_nome": "Rifugio Enrico Rossi",
       "gestore": "Sezione CAI Lucca",
       "sito": "https://www.rifugioenricorossi.it/",
       "lat": 44.03952,
-      "lon": 10.3325,
-      "alternative": [
-        "Baita Pania"
-      ]
+      "lon": 10.3325
     },
     {
       "pagina": 428,
@@ -3834,7 +3801,7 @@
       "pagina": 431,
       "regione": "Marche",
       "nome": "Mario Paci",
-      "esito": "da_verificare",
+      "esito": "forzato",
       "osm": "way/151770924",
       "osm_nome": "Rifugio Mario Paci - Centro di educazione ambientale",
       "gestore": "CAI - Sezione di Ascoli Piceno",
