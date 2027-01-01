@@ -4,71 +4,170 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Open Hut Radar</title>
-  <meta name="description" content="Trova i rifugi di montagna aperti oggi o nel giorno della tua gita, con i dati di OpenStreetMap.">
-  <meta name="theme-color" content="#1f4d3a">
+  <meta name="description" content="Trova i rifugi CAI aperti nel giorno o nel periodo della tua gita, con le date lette dai siti dei rifugi.">
+  <meta name="theme-color" content="#18221E">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Open Hut Radar, home">
-      <img src="icon.svg" alt="" width="28" height="28">
+  <div id="map" aria-label="Mappa dei rifugi"></div>
+
+  <header class="bar">
+    <a class="brand" href="./" aria-label="Open Hut Radar, pagina iniziale">
+      <img src="icon.svg" alt="" width="26" height="26">
       <span>Open Hut Radar</span>
     </a>
-
     <form class="search" id="search-form" role="search">
-      <input id="search-input" type="search" placeholder="Cerca un luogo (es. Cortina, Gran Paradiso)" autocomplete="off" aria-label="Cerca un luogo">
-      <button type="submit">Vai</button>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="search-input" type="search" placeholder="Cerca un rifugio, una valle o una cima" autocomplete="off" aria-label="Cerca un rifugio, una valle o una cima">
     </form>
-
-    <div class="when">
-      <label for="when-input">Quando</label>
-      <input id="when-input" type="datetime-local">
-      <button type="button" id="now-btn" class="ghost">Adesso</button>
-    </div>
-
-    <div class="filters">
-      <label class="chip" title="Rifugi e bivacchi gestiti o di proprietà del CAI (SAT inclusa)"><input type="checkbox" id="only-cai" checked> Solo CAI</label>
-      <label class="chip"><input type="checkbox" id="only-open"> Solo aperti</label>
-      <label class="chip"><input type="checkbox" id="show-bivouacs" checked> Bivacchi</label>
+    <button type="button" class="date-btn" id="date-btn" aria-haspopup="dialog" aria-controls="filters">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span id="date-label">Oggi</span><span class="muted" id="date-sub"></span>
+    </button>
+    <div class="chips" role="group" aria-label="Filtri rapidi">
+      <button type="button" class="chip" id="chip-cai" aria-pressed="true" title="Rifugi e bivacchi del CAI (SAT inclusa)">Solo CAI</button>
+      <button type="button" class="chip" id="chip-open" aria-pressed="false">Solo aperti</button>
+      <button type="button" class="chip" id="chip-biv" aria-pressed="true">Bivacchi</button>
+      <button type="button" class="chip chip--dark" id="filters-btn" aria-haspopup="dialog" aria-controls="filters">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        Filtri <span class="badge" id="filters-count" hidden></span>
+      </button>
     </div>
   </header>
 
-  <main class="layout">
-    <div id="map" aria-label="Mappa dei rifugi"></div>
-
-    <div class="map-actions">
-      <button type="button" id="scan-btn" class="primary">Cerca rifugi in quest'area</button>
-      <button type="button" id="locate-btn" class="round" title="Vicino a me" aria-label="Vicino a me">
-        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-      </button>
-    </div>
-
-    <aside class="panel" id="panel" aria-label="Elenco rifugi">
-      <button type="button" class="panel-handle" id="panel-handle" aria-expanded="true">
-        <span class="grip" aria-hidden="true"></span>
-        <span id="summary">Sposta la mappa su una zona di montagna e premi “Cerca”.</span>
-      </button>
-      <div class="legend">
-        <span><i class="dot open"></i>Aperto</span>
-        <span><i class="dot closed"></i>Chiuso</span>
-        <span><i class="dot unknown"></i>Orari non noti</span>
+  <aside class="panel" id="panel" aria-label="Rifugi">
+    <button type="button" class="sheet-handle" id="sheet-handle" aria-expanded="false" aria-label="Apri o chiudi l'elenco"><span></span></button>
+    <section id="list-view" class="list-view">
+      <div class="panel-head">
+        <h1 id="count-title">Rifugi</h1>
+        <p id="count-sub" class="muted">Carico i rifugi…</p>
+        <div class="tags" id="active-tags"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i class="dot open"></i>Aperto</span><span><i class="dot closed"></i>Chiuso</span><span><i class="dot unknown"></i>Da verificare</span>
+        </div>
       </div>
-      <ol class="list" id="list"></ol>
+      <ol class="cards" id="list"></ol>
       <footer class="credits">
-        Dati © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributori OpenStreetMap</a> (ODbL).
-        Gli orari possono essere incompleti: telefona sempre prima di partire.
-        Manca un rifugio o un orario? <a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">Aggiungilo su OSM</a>.
-        · <a href="https://github.com/open-hut-radar/open-hut-radar.github.io" target="_blank" rel="noopener">Codice</a>
+        Schede dei rifugi dal <a href="https://rifugi.cai.it/" target="_blank" rel="noopener">portale rifugi CAI</a>,
+        altri dati © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">contributori OpenStreetMap</a>.
+        Le date possono essere incomplete o cambiare: <strong>telefona sempre prima di partire</strong>.
+        · <a href="https://github.com/open-hut-radar/open-hut-radar.github.io" target="_blank" rel="noopener">Codice e segnalazioni</a>
       </footer>
-    </aside>
+    </section>
+    <section id="detail-view" class="detail-view" hidden aria-live="polite"></section>
+  </aside>
 
-    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-  </main>
+  <div class="controls">
+    <div class="seg" role="radiogroup" aria-label="Tipo di mappa" id="style-seg">
+      <button type="button" role="radio" aria-checked="true" data-style="rilievo">Rilievo</button>
+      <button type="button" role="radio" aria-checked="false" data-style="3d">3D</button>
+      <button type="button" role="radio" aria-checked="false" data-style="topo">Topo</button>
+    </div>
+    <button type="button" class="ctl" id="locate-btn" aria-label="Vicino a me" title="Vicino a me">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="zoom">
+      <button type="button" class="ctl" id="zoom-in" aria-label="Avvicina">+</button>
+      <button type="button" class="ctl" id="zoom-out" aria-label="Allontana">−</button>
+    </div>
+  </div>
 
-  <script src="vendor/leaflet/leaflet.js"></script>
+  <div class="filters" id="filters" hidden>
+    <div class="scrim" data-close></div>
+    <div class="filters-sheet" role="dialog" aria-modal="true" aria-labelledby="filters-title">
+      <div class="filters-head">
+        <h2 id="filters-title">Filtri</h2>
+        <button type="button" class="ctl" data-close aria-label="Chiudi i filtri">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="filters-body">
+        <section id="period">
+          <h3>Periodo della gita</h3>
+          <div class="quick">
+            <button type="button" data-quick="oggi">Oggi</button>
+            <button type="button" data-quick="weekend">Questo weekend</button>
+            <button type="button" data-quick="domani">Domani</button>
+          </div>
+          <div class="two">
+            <label class="field"><span>Arrivo</span><input type="date" id="f-from" required></label>
+            <label class="field"><span>Partenza</span><input type="date" id="f-to"></label>
+          </div>
+          <p class="hint" id="period-hint">Un solo giorno: lascia vuota la partenza.</p>
+        </section>
+
+        <section>
+          <div class="row"><h3>Quota</h3><output id="ele-out" class="value"></output></div>
+          <div class="dual" id="ele-range">
+            <input type="range" id="f-ele-min" min="0" max="4600" step="100" aria-label="Quota minima">
+            <input type="range" id="f-ele-max" min="0" max="4600" step="100" aria-label="Quota massima">
+          </div>
+          <div class="row hint"><span>0 m</span><span>4.600 m</span></div>
+        </section>
+
+        <section>
+          <h3 id="dist-label">Distanza</h3>
+          <div class="seg seg--full" role="radiogroup" aria-labelledby="dist-label" id="f-dist">
+            <button type="button" role="radio" data-km="5">5 km</button>
+            <button type="button" role="radio" data-km="15">15 km</button>
+            <button type="button" role="radio" data-km="30">30 km</button>
+            <button type="button" role="radio" data-km="">Tutti</button>
+          </div>
+          <p class="hint" id="dist-hint">Da te se hai attivato la posizione, altrimenti dal centro della mappa.</p>
+        </section>
+
+        <section>
+          <h3>Da dove arrivano le date</h3>
+          <label class="check"><input type="checkbox" data-src="sito" checked>Dal sito del rifugio</label>
+          <label class="check"><input type="checkbox" data-src="osm" checked>Da OpenStreetMap</label>
+          <label class="check"><input type="checkbox" data-src="portale" checked>Dal portale CAI (bivacchi, rifugi chiusi)</label>
+          <label class="check"><input type="checkbox" data-src="none" checked>Date non note</label>
+        </section>
+
+        <section>
+          <h3>Servizi</h3>
+          <div class="toggles">
+            <button type="button" class="toggle" aria-pressed="false" data-svc="inverno">Locale invernale</button>
+            <button type="button" class="toggle" aria-pressed="false" data-svc="animali">Animali ammessi</button>
+            <button type="button" class="toggle" aria-pressed="false" data-svc="carta">Pagamento con carta</button>
+          </div>
+          <div class="stepper">
+            <span>Posti letto, almeno</span>
+            <span class="step">
+              <button type="button" id="beds-minus" aria-label="Meno posti">−</button>
+              <output id="beds-out">0</output>
+              <button type="button" id="beds-plus" aria-label="Più posti">+</button>
+            </span>
+          </div>
+          <label class="check note"><input type="checkbox" id="f-unknown" checked>
+            <span>Mostra anche i rifugi senza questa informazione. Per molti rifugi non c'è ancora.</span></label>
+        </section>
+
+        <section>
+          <h3 id="sort-label">Ordina per</h3>
+          <div class="seg seg--full" role="radiogroup" aria-labelledby="sort-label" id="f-sort">
+            <button type="button" role="radio" data-sort="dist">Distanza</button>
+            <button type="button" role="radio" data-sort="ele">Quota</button>
+            <button type="button" role="radio" data-sort="name">Nome</button>
+          </div>
+        </section>
+      </div>
+      <div class="filters-foot">
+        <button type="button" class="link" id="filters-reset">Azzera</button>
+        <button type="button" class="primary" id="filters-apply" data-close>Mostra i rifugi</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="vendor/maplibre/maplibre-gl.js"></script>
+  <script src="vendor/maplibre-contour.min.js"></script>
   <script src="vendor/opening_hours.min.js"></script>
+  <script src="js/mapstyle.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

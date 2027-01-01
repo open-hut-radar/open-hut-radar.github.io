@@ -44,6 +44,19 @@ senza pubblicare (e GitHub ti avvisa).
    (per un rifugio puoi aggiungere `"pagine": ["https://.../orari"]` se le date sono in un'altra pagina).
 2. Per un primo giro senza aspettare lunedì: **Actions → "Aggiorna aperture dai siti dei rifugi" → Run workflow**.
 
+### Portale rifugi CAI
+
+La fonte principale dei rifugi CAI è il portale ufficiale [Unico Rifugi CAI](https://rifugi.cai.it), che ha un'API
+pubblica. Ogni lunedì, prima di leggere le date, `scripts/seed_from_cai.py` scarica le strutture (solo le schede
+cambiate, con pause) e scrive `data/cai-portale.json` con i soli dati pubblici: nome, posizione, quota, tipo
+(rifugio custodito o incustodito, bivacco…), stato (in attività, momentaneamente chiuso…), sito e telefono del rifugio,
+posti letto e invernali, animali ammessi, pagamento con carta. **I dati personali dei gestori presenti nelle schede
+non vengono mai salvati.**
+
+La mappa mostra queste strutture anche se OpenStreetMap non risponde; un rifugio OSM a meno di 300 m da una scheda
+del portale è considerato lo stesso e ne prende solo gli orari OSM. I rifugi custoditi con un sito entrano
+nell'elenco da cui si leggono le date (`"fonte": "cai"`). Il portale non pubblica le date di apertura.
+
 ### Rifugi dal libro CAI
 
 `data/libro-cai.txt` contiene l'indice della *Guida ai Rifugi del CAI* (numero di pagina e nome, per regione).
@@ -81,6 +94,11 @@ Viene pubblicato con GitHub Pages dal branch `main`.
 ## Crediti e licenze
 
 - Dati © contributori OpenStreetMap, licenza [ODbL](https://www.openstreetmap.org/copyright).
-- Mappe: OpenStreetMap e [OpenTopoMap](https://opentopomap.org) (CC-BY-SA).
-- [Leaflet](https://leafletjs.com) (BSD-2-Clause), [opening_hours.js](https://github.com/opening-hours/opening_hours.js) (LGPL-3.0),
+- Schede dei rifugi CAI: Club Alpino Italiano, portale [Unico Rifugi CAI](https://rifugi.cai.it) (API pubblica;
+  il portale non indica una licenza d'uso dei dati).
+- Mappa: dati vettoriali [OpenFreeMap](https://openfreemap.org) / [OpenMapTiles](https://openmaptiles.org), rilievo e curve
+  di livello da [Mapzen Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) (AWS Open Data),
+  stile topografico [OpenTopoMap](https://opentopomap.org) (CC-BY-SA).
+- Caratteri Inter e Space Grotesk (SIL Open Font License 1.1), ospitati sul sito.
+- [MapLibre GL JS](https://maplibre.org) e [maplibre-contour](https://github.com/onthegomap/maplibre-contour) (BSD-3-Clause), [opening_hours.js](https://github.com/opening-hours/opening_hours.js) (LGPL-3.0),
   [SunCalc](https://github.com/mourner/suncalc) (BSD-2-Clause).
