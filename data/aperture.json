@@ -1,5 +1,5 @@
 {
-  "generato": "2027-01-01T12:40:37+00:00",
+  "generato": "2027-01-01T12:44:49+00:00",
   "rifugi": {
     "node-1013365540": {
       "letto_il": "2027-01-01T11:28:54+00:00",
@@ -7,7 +7,7 @@
       "osm": "node/1013365540",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caitortona.net/rifugio.htm"
     },
@@ -18,25 +18,19 @@
       "osm": "node/12179754462",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://organizzazione.cai.it/sez-boffalora-sopra-ticino/rifugio/"
     },
     "node-12389967734": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Don Zio Pisoni",
       "osm": "node/12389967734",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-don-zio-pisoni-al-monte-casale/"
     },
     "node-13100829531": {
@@ -46,8 +40,8 @@
       "osm": "node/13100829531",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/capanna-resegotti/"
     },
     "node-13984772785": {
@@ -56,7 +50,7 @@
       "osm": "node/13984772785",
       "periodi": [],
       "stato": "robots",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "robots",
       "url": "https://www.comune.mignanego.ge.it/vivere_il_comune/luoghi/luogo_2.html"
     },
@@ -77,19 +71,19 @@
       ],
       "prova": "26.12.2026 - 31.01. / 06.05.2027 - 28.10.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.klausnerhuette.it"
     },
     "node-1437227056": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Carestia",
       "osm": "node/1437227056",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugimonterosa.it/"
     },
     "node-1666029174": {
@@ -99,25 +93,19 @@
       "osm": "node/1666029174",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiosella.com/"
     },
     "node-2119277094": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Barba Ferrero",
       "osm": "node/2119277094",
-      "periodi": [
-        {
-          "apertura": "2026-05-30",
-          "chiusura": "2026-09-06"
-        }
-      ],
-      "prova": "dal 30 maggio al 6 settembre 2026",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugimonterosa.it/it/web/rifugio-barba-ferrero-13"
     },
     "node-2187349647": {
@@ -126,7 +114,7 @@
       "osm": "node/2187349647",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caiolgiate.it/rifugio.php"
     },
@@ -136,7 +124,7 @@
       "osm": "node/2196135325",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.grandehalte.it/"
     },
@@ -146,7 +134,7 @@
       "osm": "node/2414426628",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caivilladossola.it/catasto/rifugi.htm?A"
     },
@@ -157,8 +145,8 @@
       "osm": "node/2949696747",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/capanna-gugliermina/"
     },
     "node-3332208420": {
@@ -168,7 +156,7 @@
       "osm": "node/3332208420",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caivigezzo.org/rifugi/rifugio-regi/"
     },
@@ -185,7 +173,7 @@
       ],
       "prova": "dal 26 dicembre al 6 gennaio.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugioalpenzu.it/"
     },
@@ -202,7 +190,7 @@
       ],
       "prova": "dal 20 Giugno 2026 al 06 Settembre 2026",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caitorino.it/rifugi/nacamuli/"
     },
@@ -213,7 +201,7 @@
       "osm": "node/353049833",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioaosta.it/"
     },
@@ -224,7 +212,7 @@
       "osm": "node/353049840",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.caitorino.it/"
     },
@@ -235,7 +223,7 @@
       "osm": "node/353049847",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiocreteseche.eu/"
     },
@@ -252,7 +240,7 @@
       ],
       "prova": "dal 27 Giugno 2026 al 06 Settembre 2026",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caitorino.it/rifugi/dalmazzi/"
     },
@@ -263,8 +251,8 @@
       "osm": "node/353085969",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiomontebianco.com/"
     },
     "node-439594940": {
@@ -284,18 +272,19 @@
       ],
       "prova": "09.01.2027 - 30.01. / 13.03.2027 - 04.04.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "https://www.plosehuette.com/"
     },
     "node-5098180156": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
       "nome": "Rifugio Delfo e Agostino Coda",
       "osm": "node/5098180156",
       "periodi": [],
-      "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "errore",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugiocoda.it"
     },
     "node-6592652529": {
@@ -305,7 +294,7 @@
       "osm": "node/6592652529",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.graffer.com/"
     },
@@ -316,7 +305,7 @@
       "osm": "node/9425858364",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiozamboni.com/zamboni-zappa-berghutte/"
     },
@@ -333,7 +322,7 @@
       ],
       "prova": "15 Giugno - 30 Settembre.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caisaronno.it/pagine/info/"
     },
@@ -350,7 +339,7 @@
       ],
       "prova": "06.05. – 28.05.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.europahuette.it/"
     },
@@ -367,8 +356,8 @@
       ],
       "prova": "vom 1. Juli bis 30. September",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "https://tribulaunhuette.com/"
     },
     "node-9917807793": {
@@ -377,27 +366,19 @@
       "osm": "node/9917807793",
       "periodi": [],
       "stato": "errore",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "https://www.magdeburger.13h.de/"
     },
     "way-1013138686": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Vincenzo Sebastiani",
       "osm": "way/1013138686",
-      "periodi": [
-        {
-          "apertura": "2026-12-28",
-          "chiusura": "2027-01-06"
-        },
-        {
-          "apertura": "2027-01-27",
-          "chiusura": "2027-02-20"
-        }
-      ],
-      "prova": "Dal 28 Dicembre 2026 al 06 Gennaio 2027 / dal 27 gennaio al 20 febbraio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiovincenzosebastiani.it/"
     },
     "way-106224699": {
@@ -406,19 +387,19 @@
       "osm": "way/106224699",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caimassamarittima.it/caimassamarittima/index.php?option=com_content&view=article&id=62&Itemid=79"
     },
     "way-108801928": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio GEAT Val Gravio",
       "osm": "way/108801928",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugiovalgravio.it"
     },
     "way-1092213079": {
@@ -427,19 +408,9 @@
       "osm": "way/1092213079",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiociampedie.it/"
-    },
-    "way-110978043": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
-      "nome": "Rifugio Pian de Fontana",
-      "osm": "way/110978043",
-      "periodi": [],
-      "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "errore",
-      "url": "http://www.piandefontana.it/"
     },
     "way-111825720": {
       "letto_il": "2027-01-01T11:28:54+00:00",
@@ -454,7 +425,7 @@
       ],
       "prova": "30 maggio – 27 settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiosettimoalpini.it"
     },
@@ -465,7 +436,7 @@
       "osm": "way/112184075",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.casacanada.eu"
     },
@@ -476,19 +447,19 @@
       "osm": "way/112674224",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/sondrio/novate-mezzola/rifugio-brasca.html"
     },
     "way-112864550": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio C.A.I. Valtrompia",
       "osm": "way/112864550",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://caivaltrompia.it/rifugio/"
     },
     "way-112961845": {
@@ -504,7 +475,7 @@
       ],
       "prova": "dal 27 Dicembre al 6 Gennaio",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugio-battisti.it/"
     },
@@ -515,7 +486,7 @@
       "osm": "way/113144370",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiomargarolicai.com/"
     },
@@ -526,19 +497,19 @@
       "osm": "way/119431803",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiofederico.it/"
     },
     "way-119939325": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Resegone",
       "osm": "way/119939325",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.caivalleimagna.it/index.php?option=com_content&view=article&id=8&Itemid=321"
     },
     "way-120656176": {
@@ -547,7 +518,7 @@
       "osm": "way/120656176",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugioolmo.it/"
     },
@@ -564,7 +535,7 @@
       ],
       "prova": "8. Juni bis 10. Oktober 2027",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.schlernhaus.it/"
     },
@@ -581,20 +552,31 @@
       ],
       "prova": "dal 13 giugno al 27 settembre 2026",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiotaramelli.it/"
     },
     "way-122593477": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Ifinger Hütte - Rifugio Ivigna",
       "osm": "way/122593477",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.visitmeran.it/ifingerhuette"
+    },
+    "way-123838729": {
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
+      "nome": "Rifugio CAI Plan de Corones - Kronplatzhütte CAI",
+      "osm": "way/123838729",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
+      "url": "https://www.caibrunico.it/index.php/rifugio-plan-de-corones/"
     },
     "way-124047317": {
       "letto_il": "2027-01-01T12:17:11+00:00",
@@ -603,7 +585,7 @@
       "osm": "way/124047317",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/de/sondrio/madesimo/hutten-bertacchi.html"
     },
@@ -620,7 +602,7 @@
       ],
       "prova": "DAL 1 GIUGNO AL 30 SETTEMBRE",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioducadegliabruzzi.it/"
     },
@@ -630,7 +612,7 @@
       "osm": "way/126705557",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.cailaquila.it/rifugi-e-opere-alpine/attivita-del-rifugio-garibaldi/"
     },
@@ -641,7 +623,7 @@
       "osm": "way/127317594",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiocittadibusto.it/pages/it/home.php"
     },
@@ -658,7 +640,7 @@
       ],
       "prova": "Dal 15 Giugno al 12 Settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogerliporro.it/"
     },
@@ -668,19 +650,19 @@
       "osm": "way/129947081",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiopradidali.com"
     },
     "way-132416702": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Vitale Giacoletti",
       "osm": "way/132416702",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.giacoletti.it"
     },
     "way-133327655": {
@@ -690,7 +672,7 @@
       "osm": "way/133327655",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiovallanta.it/"
     },
@@ -701,8 +683,8 @@
       "osm": "way/136187621",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiodeffeyes.it/"
     },
     "way-1414138413": {
@@ -712,7 +694,7 @@
       "osm": "way/1414138413",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugi.cai.it/shelters/921600803"
     },
@@ -723,25 +705,19 @@
       "osm": "way/145204125",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiojervis.it/"
     },
     "way-146493394": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Carate Brianza",
       "osm": "way/146493394",
-      "periodi": [
-        {
-          "apertura": "2026-12-19",
-          "chiusura": "2027-01-07"
-        }
-      ],
-      "prova": "dal 19 dicembre al 7 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.caicaratebrianza.it"
     },
     "way-146493449": {
@@ -750,40 +726,30 @@
       "osm": "way/146493449",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiomarinellibombardieri.it"
     },
     "way-146494920": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Roberto Bignami",
       "osm": "way/146494920",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://rifugiobignami.it"
     },
     "way-147172024": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Gian Federico Benevolo",
       "osm": "way/147172024",
-      "periodi": [
-        {
-          "apertura": "2027-02-27",
-          "chiusura": "2027-05-09"
-        },
-        {
-          "apertura": "2027-06-17",
-          "chiusura": "2027-09-19"
-        }
-      ],
-      "prova": "27/02 – 9/05 / 17/06 – 19/09",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiobenevolo.com/"
     },
     "way-148212583": {
@@ -793,30 +759,30 @@
       "osm": "way/148212583",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiotorino.com/"
     },
     "way-149862628": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Capanna Giovanni Gnifetti",
       "osm": "way/149862628",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugimonterosa.it/de/web/gnifetti-h%C3%BCtte-95"
     },
     "way-149862629": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Capanna Regina Margherita",
       "osm": "way/149862629",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugimonterosa.it/"
     },
     "way-1501316504": {
@@ -826,7 +792,7 @@
       "osm": "way/1501316504",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cai-pontremoli.it/171957908"
     },
@@ -836,7 +802,7 @@
       "osm": "way/151520528",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.caicolico.it/rifugio-scoggione-colico"
     },
@@ -846,7 +812,7 @@
       "osm": "way/151524218",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.rifugio-brunone.appspot.com/"
     },
@@ -857,7 +823,7 @@
       "osm": "way/151532103",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/sondrio/valfurva/rifugio-berni.html"
     },
@@ -868,7 +834,7 @@
       "osm": "way/151537260",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/sondrio/torre-di-santa-maria/rifugio-bosio-galli.html"
     },
@@ -889,9 +855,20 @@
       ],
       "prova": "dal 6 marzo al 9 maggio. / dal 12 giugno al 19 settembre.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobranca.it/"
+    },
+    "way-151544118": {
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
+      "nome": "Rifugio Gianni Casati",
+      "osm": "way/151544118",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
+      "url": "https://www.rifugiocasati.it/"
     },
     "way-151548985": {
       "letto_il": "2027-01-01T11:28:54+00:00",
@@ -906,7 +883,7 @@
       ],
       "prova": "31/5 al 2/6",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cai-lissone.it/rifugio-e-ferrata/"
     },
@@ -917,7 +894,7 @@
       "osm": "way/151620600",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.sondrioevalmalenco.it/it/dove-dormire/rifugio-marco-e-rosa"
     },
@@ -928,7 +905,7 @@
       "osm": "way/151622401",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.diska.it/rifdonati.asp"
     },
@@ -939,7 +916,7 @@
       "osm": "way/151660093",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DLONGO"
     },
@@ -950,7 +927,7 @@
       "osm": "way/151708931",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://rifugiognutti.it/"
     },
@@ -961,8 +938,8 @@
       "osm": "way/151711050",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "http://www.caibarzano.it/rifugio/"
     },
     "way-151713565": {
@@ -971,7 +948,7 @@
       "osm": "way/151713565",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.cai.it/sezione/brescia/rifugi/"
     },
@@ -982,7 +959,7 @@
       "osm": "way/151713751",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.caiseregno.it/rifugi/longoni"
     },
@@ -993,7 +970,7 @@
       "osm": "way/151748682",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiopizzini.it/"
     },
@@ -1004,7 +981,7 @@
       "osm": "way/151749682",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/brescia/saviore-delladamello/rifugio-prudenzini.html"
     },
@@ -1021,7 +998,7 @@
       ],
       "prova": "31 luglio -1 agosto",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioquintoalpini.it/"
     },
@@ -1032,7 +1009,7 @@
       "osm": "way/151754766",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DTAGLI"
     },
@@ -1042,7 +1019,7 @@
       "osm": "way/151767951",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.cai.it/sezione/brescia/rifugi/"
     },
@@ -1052,7 +1029,7 @@
       "osm": "way/151770924",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.rifugiopaci.it"
     },
@@ -1063,7 +1040,7 @@
       "osm": "way/151773489",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobalma.it/"
     },
@@ -1074,7 +1051,7 @@
       "osm": "way/151775928",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogranero.com"
     },
@@ -1085,7 +1062,7 @@
       "osm": "way/151776547",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogardetta.it/"
     },
@@ -1095,7 +1072,7 @@
       "osm": "way/151778547",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.rifugiolagoverde.it/"
     },
@@ -1106,7 +1083,7 @@
       "osm": "way/151780187",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobarbara.it/"
     },
@@ -1116,19 +1093,9 @@
       "osm": "way/151781152",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugioguidorey.it/"
-    },
-    "way-151782165": {
-      "letto_il": "2027-01-01T12:36:29+00:00",
-      "nome": "Rifugio Scarfiotti",
-      "osm": "way/151782165",
-      "periodi": [],
-      "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "errore",
-      "url": "http://www.rifugioscarfiotti.com"
     },
     "way-151782419": {
       "letto_il": "2027-01-01T12:36:29+00:00",
@@ -1143,7 +1110,7 @@
       ],
       "prova": "20 Giugno – 20 Settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiosella.it/"
     },
@@ -1153,7 +1120,7 @@
       "osm": "way/151944018",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.caileini.it/it/rifugiocibrario"
     },
@@ -1164,7 +1131,7 @@
       "osm": "way/151947378",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caicvl.eu/index.php/i-rifugi/valchiusella/rifugio-bruno-piazza"
     },
@@ -1175,18 +1142,19 @@
       "osm": "way/152000872",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiocastiglioni.it/"
     },
     "way-152001800": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
       "nome": "Rifugio Citta Di Arona",
       "osm": "way/152001800",
       "periodi": [],
-      "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "errore",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.caiarona.it/il-rifugio-citta-di-arona-alpe-veglia.html"
     },
     "way-152003351": {
@@ -1195,7 +1163,7 @@
       "osm": "way/152003351",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://rifugiocrosta.info"
     },
@@ -1206,7 +1174,7 @@
       "osm": "way/152004021",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiofantoli.it/"
     },
@@ -1217,19 +1185,19 @@
       "osm": "way/152004899",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiomarialuisa.it/"
     },
     "way-152008386": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Mondovì - Havis De Giorgio",
       "osm": "way/152008386",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiomondovi.com"
     },
     "way-152010650": {
@@ -1245,7 +1213,7 @@
       ],
       "prova": "dal 15 giugno al 15 settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiomorellibuzzi.com/"
     },
@@ -1256,7 +1224,7 @@
       "osm": "way/152010654",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobozano.it/"
     },
@@ -1267,7 +1235,7 @@
       "osm": "way/152011740",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiolaus.com/"
     },
@@ -1278,7 +1246,7 @@
       "osm": "way/152013250",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiopagari.com/"
     },
@@ -1295,7 +1263,7 @@
       ],
       "prova": "dal 23 maggio al 4 ottobre.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugioremondino.it/"
     },
@@ -1312,7 +1280,7 @@
       ],
       "prova": "15/06 al 15/09",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiomalinvern.it/"
     },
@@ -1323,7 +1291,7 @@
       "osm": "way/152014504",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caifossano.it/migliorero/"
     },
@@ -1333,19 +1301,19 @@
       "osm": "way/152017461",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.rifugionovara.com/"
     },
     "way-152017549": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Andolla",
       "osm": "way/152017549",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://rifugidellossola.it/project/rifugio-andolla/"
     },
     "way-152019843": {
@@ -1355,8 +1323,8 @@
       "osm": "way/152019843",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "https://www.caivarallo.com/rifugi-cai-piemonte-valsesia/bors-rifugio-crespi-calderini/"
     },
     "way-152020401": {
@@ -1366,19 +1334,19 @@
       "osm": "way/152020401",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiocortevecchio.it/"
     },
     "way-152021994": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Pastore",
       "osm": "way/152021994",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugiopastore.it/"
     },
     "way-152022713": {
@@ -1387,7 +1355,7 @@
       "osm": "way/152022713",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caibiella.it/wptemp/rifugi/"
     },
@@ -1398,7 +1366,7 @@
       "osm": "way/152222844",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://schutzhaus-rittner-horn.com/"
     },
@@ -1415,7 +1383,7 @@
       ],
       "prova": "dal 5 giugno al 10 ottobre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiofronza.com/"
     },
@@ -1426,7 +1394,7 @@
       "osm": "way/152260076",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.payerhuette.com/"
     },
@@ -1436,7 +1404,7 @@
       "osm": "way/152263569",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.weisskugelhuette.com/"
     },
@@ -1447,7 +1415,7 @@
       "osm": "way/152266832",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiopuez.it/"
     },
@@ -1458,7 +1426,7 @@
       "osm": "way/152522288",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiomarini.it/"
     },
@@ -1468,7 +1436,7 @@
       "osm": "way/153415710",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caivaldesino.it/CAPANNA/capanna.htm"
     },
@@ -1479,7 +1447,7 @@
       "osm": "way/1559124351",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugi.cai.it/shelters/924400501"
     },
@@ -1490,7 +1458,7 @@
       "osm": "way/162061684",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiolagoscaffaiolo.it/"
     },
@@ -1501,25 +1469,19 @@
       "osm": "way/165632946",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiosoralsass.com/"
     },
     "way-168422144": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Città di Sarzana",
       "osm": "way/168422144",
-      "periodi": [
-        {
-          "apertura": "2026-12-29",
-          "chiusura": "2027-01-03"
-        }
-      ],
-      "prova": "29 dicembre-3 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugiosarzana.it"
     },
     "way-173086106": {
@@ -1528,7 +1490,7 @@
       "osm": "way/173086106",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.gandino.it/public/modules/ppages/index.php?url=baitamontealto"
     },
@@ -1539,8 +1501,8 @@
       "osm": "way/178842971",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "https://www.diska.it/rifvettadirhon.asp"
     },
     "way-179868578": {
@@ -1556,20 +1518,9 @@
       ],
       "prova": "dal 26 dicembre al 6 gennaio.",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiomariotti.eu"
-    },
-    "way-180141573": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
-      "metodo": "regole",
-      "nome": "Rifugio Bruno Boz",
-      "osm": "way/180141573",
-      "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
-      "url": "https://www.rifugioboz.it/"
     },
     "way-181008971": {
       "letto_il": "2027-01-01T11:28:54+00:00",
@@ -1578,25 +1529,19 @@
       "osm": "way/181008971",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioalpetto.it/"
     },
     "way-183195927": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Mario Vazzoler",
       "osm": "way/183195927",
-      "periodi": [
-        {
-          "apertura": "2027-06-12",
-          "chiusura": "2027-09-25"
-        }
-      ],
-      "prova": "12 GIUGNO – 25 SETTEMBRE",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiovazzoler.com/"
     },
     "way-183196061": {
@@ -1606,25 +1551,19 @@
       "osm": "way/183196061",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caiconegliano.it/informazioni/rifugi-e-opere-alpine/rifugio-torrani/"
     },
     "way-183196074": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Attilio Tissi",
       "osm": "way/183196074",
-      "periodi": [
-        {
-          "apertura": "2027-06-09",
-          "chiusura": "2027-09-18"
-        }
-      ],
-      "prova": "dal 9 Giugno al 18 Settembre 2027",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.rifugiotissi.com"
     },
     "way-183203075": {
@@ -1640,7 +1579,7 @@
       ],
       "prova": "dal 27 dicembre al 10 gennaio",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiocarestiato.com/"
     },
@@ -1651,7 +1590,7 @@
       "osm": "way/183315385",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiosommarivaalpramperet.it/"
     },
@@ -1668,19 +1607,19 @@
       ],
       "prova": "DAL 20 GIUGNO AL 20 SETTEMBRE",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiotosapedrotti.it/"
     },
     "way-186519265": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Auronzo",
       "osm": "way/186519265",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugioauronzo.it/"
     },
     "way-191046346": {
@@ -1690,7 +1629,7 @@
       "osm": "way/191046346",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugi-omg.org"
     },
@@ -1700,9 +1639,20 @@
       "osm": "way/195710674",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://rifugiogaribaldiadamello.jimdofree.com/"
+    },
+    "way-196336098": {
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
+      "nome": "Rifugio Leonesi",
+      "osm": "way/196336098",
+      "periodi": [],
+      "stato": "da_leggere",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
+      "url": "https://www.caitorino.it/rifugi/leonesi"
     },
     "way-196574943": {
       "letto_il": "2027-01-01T12:17:11+00:00",
@@ -1711,20 +1661,9 @@
       "osm": "way/196574943",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioberti.it/"
-    },
-    "way-196574944": {
-      "letto_il": "2027-01-01T12:36:29+00:00",
-      "metodo": "regole",
-      "nome": "Rifugio Carducci",
-      "osm": "way/196574944",
-      "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
-      "url": "http://www.rifugiocarducci.eu/"
     },
     "way-198366475": {
       "letto_il": "2027-01-01T11:28:54+00:00",
@@ -1733,25 +1672,19 @@
       "osm": "way/198366475",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caivenaria.it/"
     },
     "way-199052486": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Giuseppe Volpi di Misurata al Mulaz",
       "osm": "way/199052486",
-      "periodi": [
-        {
-          "apertura": "2027-06-20",
-          "chiusura": "2027-09-20"
-        }
-      ],
-      "prova": "20/06-20/09",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://caivenezia.it/s/rifugi-e-bivacchi/rifugio-giuseppe-volpi-al-mulaz/"
     },
     "way-199052577": {
@@ -1761,7 +1694,7 @@
       "osm": "way/199052577",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobottari.it/"
     },
@@ -1782,7 +1715,7 @@
       ],
       "prova": "dal 12 DICEMBRE 2026 al 07 MARZO 2027 / dal 29 MAGGIO al 30 OTTOBRE",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioscarpa.com/"
     },
@@ -1799,7 +1732,7 @@
       ],
       "prova": "dal 20 giugno al 20 settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://rifugiofalier.altervista.org/"
     },
@@ -1816,7 +1749,7 @@
       ],
       "prova": "12/06/2027 - 03/10/2027",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiokostner.it/"
     },
@@ -1827,19 +1760,19 @@
       "osm": "way/200217396",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiocittadifiume.it/"
     },
     "way-200218638": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Adolfo Sonino al Coldai",
       "osm": "way/200218638",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiocoldai.com/"
     },
     "way-200226208": {
@@ -1855,7 +1788,7 @@
       ],
       "prova": "dal 20 giugno al 20 settembre 2027",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugionuvolau.it/"
     },
@@ -1866,19 +1799,19 @@
       "osm": "way/200296327",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caivalpellice.it/bivacco-soardi"
     },
     "way-200336782": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Camillo Giussani",
       "osm": "way/200336782",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiogiussani.com/"
     },
     "way-200785535": {
@@ -1888,7 +1821,7 @@
       "osm": "way/200785535",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.fonda-savio.it/"
     },
@@ -1899,7 +1832,7 @@
       "osm": "way/200785544",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiocittadicarpi.com"
     },
@@ -1910,19 +1843,19 @@
       "osm": "way/200789472",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiovandelli.it/"
     },
     "way-201021755": {
-      "letto_il": "2027-01-01T12:36:29+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Croda da Lago",
       "osm": "way/201021755",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.crodadalago.it/"
     },
     "way-201971488": {
@@ -1932,7 +1865,7 @@
       "osm": "way/201971488",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogigicasentini.it/"
     },
@@ -1943,7 +1876,7 @@
       "osm": "way/202148123",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caitreviso.it/rifugi/rifugio-antelao/"
     },
@@ -1954,7 +1887,7 @@
       "osm": "way/210004305",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiotreviso.it/"
     },
@@ -1965,19 +1898,19 @@
       "osm": "way/219331671",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caiprovaglio.it/madonna-del-corno/"
     },
     "way-219907556": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Cesare Battisti",
       "osm": "way/219907556",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiocesarebattisti.com"
     },
     "way-219907777": {
@@ -1987,7 +1920,7 @@
       "osm": "way/219907777",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiobertagnoli.it/"
     },
@@ -1998,7 +1931,7 @@
       "osm": "way/228873234",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiocevedale.it/"
     },
@@ -2009,19 +1942,19 @@
       "osm": "way/230147364",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugioiseo.it/"
     },
     "way-232381119": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Silvio Dorigoni",
       "osm": "way/232381119",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiodorigoni.it/"
     },
     "way-236289501": {
@@ -2030,7 +1963,7 @@
       "osm": "way/236289501",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.caisestosg.it/caisestosg.php?id=19"
     },
@@ -2051,7 +1984,7 @@
       ],
       "prova": "dal 24 dicembre al 7 gennaio / 20 giugno - 26 settembre 2027",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiorosetta.it/"
     },
@@ -2062,7 +1995,7 @@
       "osm": "way/252694007",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugioenricorossi.it/"
     },
@@ -2073,7 +2006,7 @@
       "osm": "way/254760036",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caivigezzo.org/rifugi/rifugio-d-castelnuovo-al-cedo/"
     },
@@ -2083,7 +2016,7 @@
       "osm": "way/257816409",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.caisaluzzo.it/index.php/rifugi/rifugio-stroppia"
     },
@@ -2093,7 +2026,7 @@
       "osm": "way/274305272",
       "periodi": [],
       "stato": "robots",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "robots",
       "url": "http://www.caimacugnaga.org/rifugi/30-gaspare-oberto.html"
     },
@@ -2104,7 +2037,7 @@
       "osm": "way/288188156",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caimilano.org/rifugio-carlo-porta/"
     },
@@ -2114,7 +2047,7 @@
       "osm": "way/288934427",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.baitafontaneto.it/"
     },
@@ -2125,7 +2058,7 @@
       "osm": "way/292970157",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rodadivael.it/"
     },
@@ -2136,7 +2069,7 @@
       "osm": "way/295875967",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cervinia.it/"
     },
@@ -2147,7 +2080,7 @@
       "osm": "way/303518020",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioquintinosella.com/index_d.asp"
     },
@@ -2158,7 +2091,7 @@
       "osm": "way/304597254",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/de/sondrio/val-masino/hutten-omio.html"
     },
@@ -2169,7 +2102,7 @@
       "osm": "way/304597255",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugioallievibonacossa.it/"
     },
@@ -2180,7 +2113,7 @@
       "osm": "way/304597257",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/sondrio/val-masino/rifugio-gianetti.html"
     },
@@ -2191,18 +2124,18 @@
       "osm": "way/304597534",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioponti.it/"
     },
     "way-306575934": {
-      "letto_il": "2027-01-01T12:40:37+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Pesciöla",
       "osm": "way/306575934",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiopesciola.it/"
     },
@@ -2212,7 +2145,7 @@
       "osm": "way/306849261",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.estmonterosa.it/bivacco-rifugio-amedeo-pirozzini.html"
     },
@@ -2223,7 +2156,7 @@
       "osm": "way/322840101",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cairivoli.it/"
     },
@@ -2233,7 +2166,7 @@
       "osm": "way/34525787",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.prabello.it/"
     },
@@ -2244,7 +2177,7 @@
       "osm": "way/355326941",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiovelodellamadonna.it/"
     },
@@ -2261,7 +2194,7 @@
       ],
       "prova": "26 dicembre – 10 gennaio",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogiaf.it"
     },
@@ -2272,7 +2205,7 @@
       "osm": "way/35944076",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiomarinelli.com/"
     },
@@ -2283,7 +2216,7 @@
       "osm": "way/35945271",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifdegasperi.it/"
     },
@@ -2300,7 +2233,7 @@
       ],
       "prova": "dal 1 Giugno al 30 Settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiograuzaria.it/"
     },
@@ -2310,7 +2243,7 @@
       "osm": "way/36020656",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiokugy.com/"
     },
@@ -2320,7 +2253,7 @@
       "osm": "way/36021303",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.turismofvg.it/en/mountain365/rifugio-giacomo-di-brazza"
     },
@@ -2331,7 +2264,7 @@
       "osm": "way/36021484",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cai-fvg.it/sentieri-e-rifugi/rifugi-e-opere-alpine/rifugi-in-fvg/615-rifugio-corsi/"
     },
@@ -2341,19 +2274,19 @@
       "osm": "way/36021486",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.rifugiopellarini.com"
     },
     "way-36021602": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Pordenone",
       "osm": "way/36021602",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiopordenone.it/"
     },
     "way-36051557": {
@@ -2362,7 +2295,7 @@
       "osm": "way/36051557",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://explorerfvg.com/luoghi/de/rifugi/rifugio-gilberti/"
     },
@@ -2373,7 +2306,7 @@
       "osm": "way/36052390",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cividale.com/it/il_rifugio_pelizzo"
     },
@@ -2384,7 +2317,7 @@
       "osm": "way/36743997",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiolancia.it/"
     },
@@ -2395,7 +2328,7 @@
       "osm": "way/380137580",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogarelli.com/"
     },
@@ -2405,20 +2338,9 @@
       "osm": "way/38221584",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.caibergamo.it/uo.php?uo=ALPEC"
-    },
-    "way-383696227": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
-      "metodo": "regole",
-      "nome": "Rifugio \"Alba Maria De Luca\" Venezia",
-      "osm": "way/383696227",
-      "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
-      "url": "https://www.rifugiovenezia.it/"
     },
     "way-383877717": {
       "letto_il": "2027-01-01T12:36:29+00:00",
@@ -2427,7 +2349,7 @@
       "osm": "way/383877717",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiochiggiato.it/"
     },
@@ -2438,7 +2360,7 @@
       "osm": "way/383877720",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogalassi.it/"
     },
@@ -2449,7 +2371,7 @@
       "osm": "way/38564403",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioagostini.com/"
     },
@@ -2460,7 +2382,7 @@
       "osm": "way/38612573",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobrentei.it"
     },
@@ -2471,7 +2393,7 @@
       "osm": "way/38613134",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugio-tuckett.it/"
     },
@@ -2482,29 +2404,30 @@
       "osm": "way/39670282",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiovaccarone.eu/"
     },
     "way-39670289": {
-      "letto_il": "2027-01-01T12:36:29+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Levi Molinari",
       "osm": "way/39670289",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiolevimolinari.it/"
     },
     "way-415094720": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
       "nome": "Alpe Nuovo",
       "osm": "way/415094720",
       "periodi": [],
-      "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "errore",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.caibaveno.it/rifugio-alpe-nuovo.html"
     },
     "way-42224521": {
@@ -2520,7 +2443,7 @@
       ],
       "prova": "Dal 20 Giugno al 27 settembre",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioboe.it/"
     },
@@ -2531,7 +2454,7 @@
       "osm": "way/42227260",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiopisciadu.it/"
     },
@@ -2542,7 +2465,7 @@
       "osm": "way/430219752",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiotazzetti.it/"
     },
@@ -2553,7 +2476,7 @@
       "osm": "way/43476290",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiobiettibuzzi.it"
     },
@@ -2564,9 +2487,17 @@
       "osm": "way/435148477",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caimacerata.it"
+    },
+    "way-44177573": {
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "nome": "Rifugio Giovannino Sapienza",
+      "osm": "way/44177573",
+      "periodi": [],
+      "stato": "errore",
+      "url": "https://www.rifugiosapienza.com/"
     },
     "way-441925375": {
       "letto_il": "2027-01-01T11:28:54+00:00",
@@ -2575,7 +2506,7 @@
       "osm": "way/441925375",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://cairieti.it/"
     },
@@ -2586,7 +2517,7 @@
       "osm": "way/467819720",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiofontanelle.it"
     },
@@ -2597,18 +2528,19 @@
       "osm": "way/474904366",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://caiavezzano.it/"
     },
     "way-487174724": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
+      "metodo": "regole",
       "nome": "Rifugio Paludei",
       "osm": "way/487174724",
       "periodi": [],
-      "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "errore",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-paludei/QQ"
     },
     "way-490686818": {
@@ -2617,7 +2549,7 @@
       "osm": "way/490686818",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.isoladelgransasso.it/"
     },
@@ -2628,7 +2560,7 @@
       "osm": "way/495498456",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiodalpiaz.com/"
     },
@@ -2639,7 +2571,7 @@
       "osm": "way/519313720",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caipistoia.org/webcam-rifugio-portafranca/"
     },
@@ -2650,7 +2582,7 @@
       "osm": "way/528342047",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://caiavezzano.it/"
     },
@@ -2661,7 +2593,7 @@
       "osm": "way/55693706",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogastaldi.com/"
     },
@@ -2672,29 +2604,19 @@
       "osm": "way/58507354",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.satbrentonico.com/sezione-1/rifugio-fos-ce/"
     },
     "way-58526794": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Vittorio Emanuele II Nuovo",
       "osm": "way/58526794",
-      "periodi": [
-        {
-          "apertura": "2027-03-25",
-          "chiusura": "2027-05-02"
-        },
-        {
-          "apertura": "2027-05-20",
-          "chiusura": "2027-09-13"
-        }
-      ],
-      "prova": "25/03/2027 al 02/05/2027 / 20/05/2027 al 13/09/2027",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiovittorioemanuele.com"
     },
     "way-59467218": {
@@ -2704,7 +2626,7 @@
       "osm": "way/59467218",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugioguglielmojervis.it/"
     },
@@ -2715,19 +2637,19 @@
       "osm": "way/595431950",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugi.cai.it/shelters/924400401"
     },
     "way-60798744": {
-      "letto_il": "2027-01-01T12:17:11+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Elisabetta Soldini Montanaro",
       "osm": "way/60798744",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugioelisabetta.com/"
     },
     "way-60972192": {
@@ -2737,7 +2659,7 @@
       "osm": "way/60972192",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiooltradigealroen.it/"
     },
@@ -2748,7 +2670,7 @@
       "osm": "way/61376550",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiostivo.it/"
     },
@@ -2759,7 +2681,7 @@
       "osm": "way/61579174",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.caichivasso.it/RifugioCittaDiChivasso/"
     },
@@ -2770,8 +2692,8 @@
       "osm": "way/61579198",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "errore",
       "url": "http://www.rifugiosavoia.com/"
     },
     "way-61840394": {
@@ -2781,7 +2703,7 @@
       "osm": "way/61840394",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DALBAN"
     },
@@ -2792,19 +2714,19 @@
       "osm": "way/61870813",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiomagnolini.it/"
     },
     "way-61970640": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Giuseppe Buzzoni",
       "osm": "way/61970640",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiobuzzoni.it/"
     },
     "way-62030411": {
@@ -2814,7 +2736,7 @@
       "osm": "way/62030411",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.carealto.it/"
     },
@@ -2825,7 +2747,7 @@
       "osm": "way/62297304",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioaviolo.com/"
     },
@@ -2836,8 +2758,8 @@
       "osm": "way/63499531",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "http://www.rifugiobogani.com/"
     },
     "way-63505785": {
@@ -2847,7 +2769,7 @@
       "osm": "way/63505785",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiobrioschi.com/"
     },
@@ -2858,7 +2780,7 @@
       "osm": "way/639168094",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://caiterni.it/"
     },
@@ -2869,7 +2791,7 @@
       "osm": "way/66387405",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugio-cimadasta.it"
     },
@@ -2879,7 +2801,7 @@
       "osm": "way/68760152",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.cai.bs.it/vedit/pagina.asp?pagina=1274"
     },
@@ -2890,19 +2812,19 @@
       "osm": "way/70215945",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiocirie.eu/"
     },
     "way-71261250": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Laghi Gemelli",
       "osm": "way/71261250",
       "periodi": [],
-      "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://rifugiolaghigemelli.it/"
     },
     "way-71377687": {
@@ -2912,7 +2834,7 @@
       "osm": "way/71377687",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.cai.lecco.it/?page_id=prodotti&idcontenuto=279&idparent=455&LID=0"
     },
@@ -2922,7 +2844,7 @@
       "osm": "way/71653398",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://rifugiofortedeimarmi.blog/"
     },
@@ -2933,7 +2855,7 @@
       "osm": "way/71884381",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "http://www.caibergamo.it/index.php?inurl=uo.php%3Fuo%3DGHERA"
     },
@@ -2944,7 +2866,7 @@
       "osm": "way/722065936",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.sicilytrekkingtour.it/"
     },
@@ -2955,7 +2877,7 @@
       "osm": "way/73130756",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiococa.it/"
     },
@@ -2966,7 +2888,7 @@
       "osm": "way/73133270",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugi.lombardia.it/de/sondrio/campodolcino/hutten-chiavenna.html"
     },
@@ -2977,7 +2899,7 @@
       "osm": "way/73138332",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.antoniocuro.it/"
     },
@@ -2988,25 +2910,19 @@
       "osm": "way/73196824",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://cairieti.it/"
     },
     "way-74324575": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio XII Apostoli",
       "osm": "way/74324575",
-      "periodi": [
-        {
-          "apertura": "2027-06-17",
-          "chiusura": "2027-09-20"
-        }
-      ],
-      "prova": "dal 17 giugno al 20 settembre",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "http://www.dodiciapostoli.it/"
     },
     "way-74495656": {
@@ -3022,7 +2938,7 @@
       ],
       "prova": "DAL 11 GIUGNO AL 9 OTTOBRE",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioantermoia.com/"
     },
@@ -3033,7 +2949,7 @@
       "osm": "way/74495667",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiovajolet.com/"
     },
@@ -3044,7 +2960,7 @@
       "osm": "way/75614681",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogenova.it/"
     },
@@ -3055,7 +2971,7 @@
       "osm": "way/76139910",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiovioz.it/"
     },
@@ -3065,7 +2981,7 @@
       "osm": "way/76258503",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugioamprimo.com"
     },
@@ -3075,7 +2991,7 @@
       "osm": "way/76706584",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiotoesca.com"
     },
@@ -3086,7 +3002,7 @@
       "osm": "way/77455428",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiogonella.com/"
     },
@@ -3103,7 +3019,7 @@
       ],
       "prova": "DAL 6 OTTOBRE AL 29 NOVEMBRE",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://caibiella.it"
     },
@@ -3113,7 +3029,7 @@
       "osm": "way/80361837",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "https://www.rifugiocitelli.it/"
     },
@@ -3123,42 +3039,30 @@
       "osm": "way/82330247",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://rifugiomenaggio.eu"
     },
     "way-82629883": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Bajon",
       "osm": "way/82629883",
-      "periodi": [
-        {
-          "apertura": "2027-07-04",
-          "chiusura": "2027-10-01"
-        }
-      ],
-      "prova": "Dal 4 luglio al 1 ottobre",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiobaion.it/"
     },
     "way-82967465": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Val Di Fumo",
       "osm": "way/82967465",
-      "periodi": [
-        {
-          "apertura": "2026-12-27",
-          "chiusura": "2027-01-06"
-        }
-      ],
-      "prova": "Dal 27 dicembre al 6 gennaio",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.sat.tn.it/rifugio-val-di-fumo/"
     },
     "way-83069649": {
@@ -3167,7 +3071,7 @@
       "osm": "way/83069649",
       "periodi": [],
       "stato": "robots",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "robots",
       "url": "http://it-it.facebook.com/pages/rifugio-riella/106902016025021"
     },
@@ -3184,7 +3088,7 @@
       ],
       "prova": "15/6 al 15/9",
       "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiosoria.com/"
     },
@@ -3195,18 +3099,18 @@
       "osm": "way/84679331",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.dreizinnenhuette.com/"
     },
     "way-84697874": {
-      "letto_il": "2027-01-01T12:40:37+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Casera Vecchia di Varrone",
       "osm": "way/84697874",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiovarrone.com/"
     },
@@ -3216,7 +3120,7 @@
       "osm": "way/86554746",
       "periodi": [],
       "stato": "errore",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "errore",
       "url": "http://www.capannamonza.it/"
     },
@@ -3227,7 +3131,7 @@
       "osm": "way/87793189",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugioscalorbi.it/"
     },
@@ -3238,25 +3142,19 @@
       "osm": "way/94750442",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiosegantini.com"
     },
     "way-95877357": {
-      "letto_il": "2027-01-01T11:28:54+00:00",
+      "letto_il": "2027-01-01T12:44:49+00:00",
       "metodo": "regole",
       "nome": "Rifugio Stavèl Francesco Denza",
       "osm": "way/95877357",
-      "periodi": [
-        {
-          "apertura": "2027-06-12",
-          "chiusura": "2027-09-20"
-        }
-      ],
-      "prova": "dal 12 giugno al 20 settembre",
-      "stato": "ok",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "invariata",
+      "periodi": [],
+      "stato": "non_trovato",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "letta",
       "url": "https://www.rifugiodenza.com/"
     },
     "way-96109724": {
@@ -3266,7 +3164,7 @@
       "osm": "way/96109724",
       "periodi": [],
       "stato": "non_trovato",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.satcles.it/rifpeller/"
     },
@@ -3277,7 +3175,7 @@
       "osm": "way/96207220",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://rifugiofranchetti.it/"
     },
@@ -3288,7 +3186,7 @@
       "osm": "way/96655614",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
       "ultimo_controllo_esito": "invariata",
       "url": "https://www.rifugiostoppani.it"
     },
@@ -3299,8 +3197,8 @@
       "osm": "way/99614976",
       "periodi": [],
       "stato": "da_leggere",
-      "ultimo_controllo": "2027-01-01T12:40:37+00:00",
-      "ultimo_controllo_esito": "letta",
+      "ultimo_controllo": "2027-01-01T12:44:49+00:00",
+      "ultimo_controllo_esito": "invariata",
       "url": "https://organizzazione.cai.it/sez-besozzo-superiore/strutture/rifugio-adamoli/"
     }
   }
