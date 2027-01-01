@@ -119,7 +119,11 @@ def fetch_region(code: str) -> list[dict]:
         kind = {"alpine_hut": "rifugio", "wilderness_hut": "bivacco"}.get(tags.get("tourism"), "altro")
         huts.append({"osm": f"{el['type']}/{el['id']}", "tags": tags, "variants": variants,
                      "lat": round(lat, 5), "lon": round(lon, 5), "kind": kind, "bivacco": kind == "bivacco"})
+    RAW.update((h["osm"], h) for h in huts)  # anche i doppioni, per gli abbinamenti forzati
     return dedupe(huts)
+
+
+RAW: dict[str, dict] = {}
 
 
 def dedupe(huts: list[dict]) -> list[dict]:
@@ -174,7 +178,7 @@ def score(book_name: str, hut: dict) -> tuple[float, float, float, bool]:
 
 def choose(row: dict, region_huts: list[dict], all_huts: dict[str, dict]) -> dict:
     if "osm_forzato" in row:
-        hut = all_huts.get(row["osm_forzato"])
+        hut = all_huts.get(row["osm_forzato"]) or RAW.get(row["osm_forzato"])
         return {"esito": "forzato" if hut else "forzato_non_trovato", "hut": hut}
     ranked = sorted(((score(row["nome"], h), h) for h in region_huts), key=lambda x: x[0][0], reverse=True)
     ranked = [r for r in ranked if r[0][0] > 0]
@@ -185,7 +189,7 @@ def choose(row: dict, region_huts: list[dict], all_huts: dict[str, dict]) -> dic
         fuori = True
     if not ranked:
         rare = {t for t in tokens(row["nome"]) if len(t) >= 4 and t not in COMMON}
-        similar = [h["tags"].get("name", "") for h in region_huts if rare & {t for v in h["variants"] for t in v}]
+        similar = [f'{h["tags"].get("name", "")} ({h["osm"]})' for h in region_huts if rare & {t for v in h["variants"] for t in v}]
         return {"esito": "non_trovato", "hut": None, "simili": similar[:3]}
     (s, cov, prec, main_only), hut = ranked[0]
     margin = s - ranked[1][0][0] if len(ranked) > 1 else 1.0
