@@ -80,7 +80,7 @@
     inflight = controller;
     setScanning(true);
     try {
-      const data = await overpass(query, controller.signal);
+      const [data] = await Promise.all([overpass(query, controller.signal), webDataReady]);
       const elements = data.elements || [];
       const countryEl = elements.find((e) => e.type === 'area');
       state.scanCenter = c;
@@ -146,7 +146,45 @@
     }
   }
 
+  /* ---------- Dates read from the huts' own websites (data/aperture.json) ---------- */
+  const webData = new Map(); // "node/123" -> entry
+  const webDataReady = fetch('data/aperture.json', { cache: 'no-cache' })
+    .then((r) => (r.ok ? r.json() : { rifugi: {} }))
+    .then((d) => {
+      for (const e of Object.values(d.rifugi || {})) {
+        if (e && e.osm && e.stato === 'ok' && Array.isArray(e.periodi) && e.periodi.length) webData.set(e.osm, e);
+      }
+    })
+    .catch(() => {});
+
+  function parseDay(iso, endOfDay) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso));
+    if (!m) return null;
+    return endOfDay ? new Date(+m[1], +m[2] - 1, +m[3], 23, 59, 59) : new Date(+m[1], +m[2] - 1, +m[3]);
+  }
+
+  function evaluateWeb(web, date) {
+    const periods = web.periodi
+      .map((p) => ({ from: parseDay(p.apertura, false), to: parseDay(p.chiusura, true) }))
+      .filter((p) => p.from && p.to)
+      .sort((a, b) => a.from - b.from);
+    const current = periods.find((p) => p.from <= date && date <= p.to);
+    if (current) {
+      return { status: 'open', text: 'Aperto · stagione fino al ' + dayLabel(current.to, date) + ' (dal sito)', source: 'sito' };
+    }
+    const next = periods.find((p) => p.from > date);
+    if (next) {
+      return { status: 'closed', text: 'Chiuso · apre il ' + dayLabel(next.from, date) + ' (dal sito)', source: 'sito' };
+    }
+    return { status: 'unknown', text: 'Stagione indicata sul sito già conclusa: date nuove non ancora lette', source: 'sito' };
+  }
+
   function evaluate(hut, date) {
+    const web = webData.get(hut.id);
+    if (web) {
+      const r = evaluateWeb(web, date);
+      if (r.status !== 'unknown' || !hut.oh) return r;
+    }
     if (!hut.oh) {
       return {
         status: 'unknown',
@@ -281,9 +319,24 @@
       '<div class="sub">' + esc(sub) + '</div>' +
       '<div class="status ' + r.status + '">' + esc(r.text) + '</div>' +
       (r.comment ? '<div>' + esc(r.comment) + '</div>' : '') +
+      webHtml(webData.get(hut.id)) +
       (t.opening_hours ? '<div>Orari su OSM:</div><code>' + esc(t.opening_hours) + '</code>' : '') +
       (t.description ? '<p>' + esc(t.description) + '</p>' : '') +
       '<div class="links">' + links.join('') + '</div>' +
+      '</div>';
+  }
+
+  function webHtml(web) {
+    if (!web) return '';
+    const fmt = (iso) => { const d = parseDay(iso, false); return d ? fmtDayYear.format(d) : ''; };
+    const periods = web.periodi.map((p) => esc(fmt(p.apertura)) + ' – ' + esc(fmt(p.chiusura))).join('<br>');
+    const read = parseDay(String(web.letto_il || '').slice(0, 10), false);
+    const url = safeUrl(web.url);
+    return '<div class="web">' +
+      '<div><strong>Dal sito del rifugio</strong>' + (read ? ' (letto il ' + esc(fmtDayYear.format(read)) + ')' : '') + ':</div>' +
+      '<div>' + periods + '</div>' +
+      (web.prova ? '<blockquote>“' + esc(web.prova) + '”</blockquote>' : '') +
+      (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Verifica sul sito</a>' : '') +
       '</div>';
   }
 
@@ -418,6 +471,7 @@
     if (sameDay(d, tomorrow)) return 'domani alle ' + fmtTime.format(d);
     return 'il ' + (d.getFullYear() === ref.getFullYear() ? fmtDay : fmtDayYear).format(d);
   }
+  function dayLabel(d, ref) { return (d.getFullYear() === ref.getFullYear() ? fmtDay : fmtDayYear).format(d); }
   function formatFull(d) { return 'il ' + fmtFull.format(d); }
 
   function toLocalInput(d) {

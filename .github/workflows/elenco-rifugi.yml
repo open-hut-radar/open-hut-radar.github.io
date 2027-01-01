@@ -1,0 +1,45 @@
+name: Aggiungi rifugi da OpenStreetMap
+
+on:
+  workflow_dispatch:
+    inputs:
+      bbox:
+        description: "Zona: sud,ovest,nord,est (es. Dolomiti 46.2,11.0,46.9,12.6). Più zone separate da spazio."
+        required: true
+        default: "46.2,11.0,46.9,12.6"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dati-rifugi
+  cancel-in-progress: false
+
+jobs:
+  elenco:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Scarica rifugi con sito web
+        env:
+          BBOX: ${{ inputs.bbox }}   # passato come variabile, mai inserito nel comando
+        run: |
+          read -r -a zone <<< "$BBOX"
+          python3 scripts/seed_from_osm.py "${zone[@]}"
+
+      - name: Pubblica l'elenco
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- data/rifugi.json; then echo "Nessun rifugio nuovo."; exit 0; fi
+          git config user.name "open-hut-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rifugi.json
+          git commit -m "Dati: nuovi rifugi da OpenStreetMap"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
