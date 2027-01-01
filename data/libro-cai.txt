@@ -8,7 +8,7 @@
 90 Aosta
 105 Giovanni Bobba
 93 Gabriele Boccalatte - Mario Piolti
-102 Francesco Chiarella - Amiante
+102 Francesco Chiarella - Amiante | node/353049840
 88 Crête Sèche
 97 Cesare Dalmazzi
 101 Alberto Deffeyes | way/136187621
@@ -134,7 +134,7 @@
 228 Boè
 217 Bolzano
 209 Cesare Calciati al Tribulaun | node/9917807792
-221 Umberto Canziani
+221 Umberto Canziani | way/95032339
 238 Carè Alto - Dante Ongari
 230 Casarota - Livio Ciola
 214 Franco Cavazza al Pisciadù
@@ -171,7 +171,7 @@
 224 Stivo - Prospero Marchetti
 250 Tosa - Tommaso Pedrotti
 256 Treviso in Val Canali
-246 Tuckett e Sella
+246 Tuckett e Sella | way/38613134
 240 Vajolet
 249 Val d'Ambiez - Silvio Agostini
 233 Val d'Amola - Giovanni Segantini
