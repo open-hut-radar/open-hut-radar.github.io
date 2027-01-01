@@ -118,7 +118,7 @@
       "pagina": 98,
       "regione": "Valle d'Aosta",
       "nome": "Monte Bianco - CAI UGET",
-      "esito": "sicuro",
+      "esito": "da_verificare",
       "osm": "node/353085969",
       "osm_nome": "Rifugio Monte Bianco",
       "gestore": "",
@@ -281,7 +281,7 @@
       "pagina": 142,
       "regione": "Piemonte",
       "nome": "Onelio Amprimo",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/76258503",
       "osm_nome": "Rifugio Amprimo",
       "gestore": "",
@@ -344,7 +344,7 @@
       "pagina": 190,
       "regione": "Piemonte",
       "nome": "Giovanni Barba - Luciano Ferrero",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "node/2119277094",
       "osm_nome": "Rifugio Barba Ferrero",
       "gestore": "Club Alpino Italiano Sezione di Vercelli",
@@ -368,16 +368,13 @@
       "pagina": 158,
       "regione": "Piemonte",
       "nome": "Severino Bessone al Lago Verde",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151778547",
       "osm_nome": "Rifugio Lago Verde",
       "gestore": "",
       "sito": "http://www.rifugiolagoverde.it/",
       "lat": 44.82816,
-      "lon": 7.02055,
-      "alternative": [
-        "Rifugio Brunello"
-      ]
+      "lon": 7.02055
     },
     {
       "pagina": 131,
@@ -422,7 +419,7 @@
       "pagina": 129,
       "regione": "Piemonte",
       "nome": "Lorenzo Bozano",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/152010654",
       "osm_nome": "Rifugio Bozano",
       "gestore": "Club Alpino Italiano sezione \"Ligure\" - Genova",
@@ -446,7 +443,7 @@
       "pagina": 130,
       "regione": "Piemonte",
       "nome": "Alvaro Buzzi - Costanzo Morelli",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/152010650",
       "osm_nome": "Rifugio Morelli Buzzi",
       "gestore": "CAI Cuneo",
@@ -482,7 +479,7 @@
       "pagina": 194,
       "regione": "Piemonte",
       "nome": "Abate Antonio Carestia",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "node/1437227056",
       "osm_nome": "Rifugio Carestia",
       "gestore": "Club Alpino Italiano Sezione di Varallo Sesia",
@@ -518,7 +515,7 @@
       "pagina": 162,
       "regione": "Piemonte",
       "nome": "Luigi Cibrario",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151944018",
       "osm_nome": "Rifugio Cibrario",
       "gestore": "Club Alpino Italiano - Sezione di Leinì",
@@ -668,22 +665,19 @@
       "pagina": 118,
       "regione": "Piemonte",
       "nome": "Gianni Ellena - Edoardo Soria",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/83490821",
       "osm_nome": "Rifugio Soria Ellena",
       "gestore": "",
       "sito": "https://rifugiosoria.com/",
       "lat": 44.13998,
-      "lon": 7.36405,
-      "alternative": [
-        "Winter room Rifugio Soria Ellena"
-      ]
+      "lon": 7.36405
     },
     {
       "pagina": 180,
       "regione": "Piemonte",
       "nome": "Antonio Fantoli",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/152004021",
       "osm_nome": "Rifugio CAI Fantoli",
       "gestore": "CAI Pallanza",
@@ -803,16 +797,13 @@
       "pagina": 139,
       "regione": "Piemonte",
       "nome": "Willy Jervis al Prà",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/145204125",
       "osm_nome": "Rifugio Willy Jervis",
       "gestore": "Cai Uget Val Pellice",
       "sito": "http://www.rifugiojervis.it/",
       "lat": 44.77341,
-      "lon": 7.03941,
-      "alternative": [
-        "Rifugio Guglielmo Jervis"
-      ]
+      "lon": 7.03941
     },
     {
       "pagina": 144,
@@ -824,7 +815,7 @@
       "pagina": 151,
       "regione": "Piemonte",
       "nome": "Mariannina Levi - Magda Molinari",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/39670289",
       "osm_nome": "Rifugio Levi Molinari",
       "gestore": "",
@@ -944,7 +935,7 @@
       "pagina": 111,
       "regione": "Piemonte",
       "nome": "Alberto Morgantini",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/232299042",
       "osm_nome": "Capanna Morgantini",
       "gestore": "",
@@ -995,7 +986,7 @@
       "pagina": 188,
       "regione": "Piemonte",
       "nome": "Francesco Pastore",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/152021994",
       "osm_nome": "Rifugio Pastore",
       "gestore": "CAI Varallo Sesia",
@@ -1133,32 +1124,25 @@
       "pagina": 138,
       "regione": "Piemonte",
       "nome": "Camillo Scarfiotti",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151782165",
       "osm_nome": "Rifugio Scarfiotti",
       "gestore": "",
       "sito": "http://www.rifugioscarfiotti.com",
       "lat": 45.13253,
-      "lon": 6.80186,
-      "alternative": [
-        "Bivacco San Camillo"
-      ]
+      "lon": 6.80186
     },
     {
       "pagina": 115,
       "regione": "Piemonte",
       "nome": "Quintino Sella al Monviso",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151782419",
       "osm_nome": "Rifugio Quintino Sella",
       "gestore": "",
       "sito": "https://www.rifugiosella.it/",
       "lat": 44.66565,
-      "lon": 7.10972,
-      "alternative": [
-        "Rifugio Rocca Sella",
-        "Capanna Eugenio Sella"
-      ]
+      "lon": 7.10972
     },
     {
       "pagina": 171,
@@ -1194,7 +1178,7 @@
       "pagina": 161,
       "regione": "Piemonte",
       "nome": "Ernesto Tazzetti",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/430219752",
       "osm_nome": "Rifugio Tazzetti",
       "gestore": "CAI Chieri",
@@ -1206,7 +1190,7 @@
       "pagina": 143,
       "regione": "Piemonte",
       "nome": "Gioacchino Toesca",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/76706584",
       "osm_nome": "Rifugio Toesca",
       "gestore": "CAI Torino",
@@ -1290,7 +1274,7 @@
       "pagina": 200,
       "regione": "Liguria",
       "nome": "Franco Allavena",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/201729123",
       "osm_nome": "Rifugio Allavena",
       "gestore": "Club Alpino Italiano sezione Bordighera",
@@ -1580,8 +1564,8 @@
       "lat": 46.69499,
       "lon": 11.73217,
       "alternative": [
-        "Brixner Hütte - Rifugio Bressanone",
-        "Plosehütte - Rifugio Plose"
+        "Plosehütte - Rifugio Plose",
+        "Brixner Hütte - Rifugio Bressanone"
       ]
     },
     {
@@ -1703,7 +1687,7 @@
       "pagina": 241,
       "regione": "Trentino-Alto Adige",
       "nome": "Monzoni - Torquato Taramelli",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/122374780",
       "osm_nome": "Rifugio Taramelli",
       "gestore": "Società degli Alpinisti Tridentini",
@@ -1889,16 +1873,13 @@
       "pagina": 256,
       "regione": "Trentino-Alto Adige",
       "nome": "Treviso in Val Canali",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/210004305",
       "osm_nome": "Rifugio Treviso",
       "gestore": "",
       "sito": "http://www.rifugiotreviso.it/",
       "lat": 46.23682,
-      "lon": 11.90291,
-      "alternative": [
-        "Bivacco Jack Canali"
-      ]
+      "lon": 11.90291
     },
     {
       "pagina": 246,
@@ -2117,7 +2098,7 @@
       "pagina": 280,
       "regione": "Veneto",
       "nome": "Lorenzo Bottari",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/199052577",
       "osm_nome": "Rifugio Bottari",
       "gestore": "CAI Oderzo",
@@ -2141,7 +2122,7 @@
       "pagina": 265,
       "regione": "Veneto",
       "nome": "Giosuè Carducci",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/196574944",
       "osm_nome": "Rifugio Carducci",
       "gestore": "",
@@ -2165,7 +2146,7 @@
       "pagina": 272,
       "regione": "Veneto",
       "nome": "Dino e Giovanni Chiggiato",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/383877717",
       "osm_nome": "Rifugio Chiggiato",
       "gestore": "",
@@ -2273,7 +2254,7 @@
       "pagina": 275,
       "regione": "Veneto",
       "nome": "Gianni Palmieri alla Croda da Lago",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/201021755",
       "osm_nome": "Rifugio Croda da Lago",
       "gestore": "Modesto Alverà",
@@ -2418,7 +2399,7 @@
       "pagina": 276,
       "regione": "Veneto",
       "nome": "Alfonso Vandelli",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/200789472",
       "osm_nome": "Rifugio Vandelli",
       "gestore": "CAI Venezia",
@@ -2682,16 +2663,13 @@
       "pagina": 400,
       "regione": "Lombardia",
       "nome": "Allievi-Bonacossa",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/304597255",
       "osm_nome": "Rifugio Bonacossa",
       "gestore": "C.A.I. sezione di Milano",
       "sito": "https://rifugioallievibonacossa.it/",
       "lat": 46.28764,
-      "lon": 9.66377,
-      "alternative": [
-        "Rifugio Francesco Allievi"
-      ]
+      "lon": 9.66377
     },
     {
       "pagina": 336,
@@ -2917,7 +2895,7 @@
       "pagina": 370,
       "regione": "Lombardia",
       "nome": "Amerino Caprari",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151542349",
       "osm_nome": "Rifugio Caprari",
       "gestore": "CAI Sondrio",
@@ -2959,7 +2937,7 @@
       "pagina": 375,
       "regione": "Lombardia",
       "nome": "Antonio Cederna - Fratelli Maffina",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151545353",
       "osm_nome": "Capanna Cederna-Maffina",
       "gestore": "CAI Ponte in Valtellina",
@@ -3085,7 +3063,7 @@
       "pagina": 377,
       "regione": "Lombardia",
       "nome": "Enrico Falck",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/151626581",
       "osm_nome": "Rifugio Falck",
       "gestore": "",
@@ -3097,16 +3075,13 @@
       "pagina": 401,
       "regione": "Lombardia",
       "nome": "Federico in Dosdè",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "node/14498710811",
       "osm_nome": "capanna Dosdè",
       "gestore": "",
       "sito": null,
       "lat": 46.38321,
-      "lon": 10.1811,
-      "alternative": [
-        "Rifugio Federico Valgoi"
-      ]
+      "lon": 10.1811
     },
     {
       "pagina": 324,
@@ -3160,7 +3135,7 @@
       "pagina": 332,
       "regione": "Lombardia",
       "nome": "Angelo Gherardi",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/71884381",
       "osm_nome": "Rifugio Gherardi",
       "gestore": "CAI Bergamo",
@@ -3172,7 +3147,7 @@
       "pagina": 339,
       "regione": "Lombardia",
       "nome": "Maffeo Gheza",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/132131941",
       "osm_nome": "Rifugio Gheza",
       "gestore": "",
@@ -3214,7 +3189,7 @@
       "pagina": 383,
       "regione": "Lombardia",
       "nome": "Ermanno Gugiatti - Oscar Sertorelli",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/143047507",
       "osm_nome": "Rifugio Gugiatti-Sertorelli",
       "gestore": "",
@@ -3286,7 +3261,7 @@
       "pagina": 328,
       "regione": "Lombardia",
       "nome": "Leonida Magnolini",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/61870813",
       "osm_nome": "Rifugio Magnolini",
       "gestore": "",
@@ -3622,7 +3597,7 @@
       "pagina": 403,
       "regione": "Lombardia",
       "nome": "Alessandro Volta",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/178844463",
       "osm_nome": "Capanna Volta",
       "gestore": "CAI Novate Mezzola-Verceia",
@@ -3919,16 +3894,13 @@
       "pagina": 440,
       "regione": "Abruzzo",
       "nome": "Duca degli Abruzzi al Gran Sasso",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/126705553",
       "osm_nome": "Rifugio Duca degli Abruzzi",
       "gestore": "CAI Roma",
       "sito": "https://www.rifugioducadegliabruzzi.it/",
       "lat": 42.44812,
-      "lon": 13.5521,
-      "alternative": [
-        "Sasso Vivo"
-      ]
+      "lon": 13.5521
     },
     {
       "pagina": 445,
@@ -3958,16 +3930,13 @@
       "pagina": 450,
       "regione": "Abruzzo",
       "nome": "Giuseppe Garibaldi al Gran Sasso",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/126705557",
       "osm_nome": "Rifugio Garibaldi",
       "gestore": "CAI L’Aquila",
       "sito": "https://www.cailaquila.it/rifugi-e-opere-alpine/attivita-del-rifugio-garibaldi/",
       "lat": 42.46074,
-      "lon": 13.55036,
-      "alternative": [
-        "Sasso Vivo"
-      ]
+      "lon": 13.55036
     },
     {
       "pagina": 447,
@@ -4045,7 +4014,7 @@
       "pagina": 453,
       "regione": "Calabria",
       "nome": "Biagio Longo",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/1559124351",
       "osm_nome": "Rifugio Longo",
       "gestore": "Cai Castrovillari",
@@ -4087,7 +4056,7 @@
       "pagina": 462,
       "regione": "Sicilia",
       "nome": "Salvatore Citelli",
-      "esito": "da_verificare",
+      "esito": "sicuro",
       "osm": "way/80361837",
       "osm_nome": "Rifugio Citelli",
       "gestore": "CAI CATANIA",
