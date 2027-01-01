@@ -21,6 +21,8 @@ import html.parser
 import json
 import re
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 import time
 import urllib.error
 import urllib.parse
@@ -34,7 +36,8 @@ OUT_FILE = ROOT / "data" / "aperture.json"
 CACHE_FILE = ROOT / "data" / "cache" / "pagine.json"
 
 USER_AGENT = "OpenHutRadarBot/1.0 (+https://open-hut-radar.github.io)"
-REQUEST_PAUSE_S = 2.0
+REQUEST_PAUSE_S = 2.0   # pausa minima tra due richieste allo stesso sito
+WORKERS = 8             # siti diversi letti in parallelo
 MAX_PAGE_BYTES = 2_000_000
 MAX_TEXT = 12_000
 MAX_SEASON_DAYS = 250
@@ -136,6 +139,7 @@ def allowed_by_robots(url: str) -> bool:
     p = urllib.parse.urlsplit(url)
     base = f"{p.scheme}://{p.netloc}"
     if base not in _robots:
+        wait_for_host(base)
         rp = urllib.robotparser.RobotFileParser()
         try:
             req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": USER_AGENT})
@@ -148,7 +152,22 @@ def allowed_by_robots(url: str) -> bool:
     return True if rp is None else rp.can_fetch(USER_AGENT, url)
 
 
+_host_lock = threading.Lock()
+_host_next: dict[str, float] = {}
+
+
+def wait_for_host(url: str) -> None:
+    """Rispetta la pausa tra richieste allo stesso sito, anche con più thread."""
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    with _host_lock:
+        now = time.monotonic()
+        slot = max(now, _host_next.get(host, 0.0))
+        _host_next[host] = slot + REQUEST_PAUSE_S
+    time.sleep(max(0.0, slot - now))
+
+
 def fetch_text(url: str) -> str:
+    wait_for_host(url)
     p = urllib.parse.urlsplit(url)
     if p.scheme not in ("http", "https") or not p.netloc:
         raise ValueError("URL non valido")
@@ -252,6 +271,25 @@ def validate_periods(periods: list[dict]) -> list[dict]:
 
 # ---------- main ----------
 
+def hut_urls(hut: dict) -> list[str]:
+    return [u for u in ([hut.get("url")] + list(hut.get("pagine") or [])) if u][:3]
+
+
+def download(hut: dict) -> tuple[list[str], bool]:
+    """Scarica le pagine di un rifugio. Restituisce (testi, bloccato_da_robots)."""
+    hid = str(hut.get("id") or "")
+    texts, blocked = [], False
+    for url in hut_urls(hut):
+        try:
+            if not allowed_by_robots(url):
+                blocked = True
+                continue
+            texts.append(fetch_text(url))
+        except Exception as err:  # noqa: BLE001 - un sito rotto non deve fermare gli altri
+            log(f"[{hid}] download fallito {url}: {err}")
+    return texts, blocked
+
+
 def main() -> int:
     huts = load_json(HUTS_FILE, [])
     previous = load_json(OUT_FILE, {}).get("rifugi", {})
@@ -260,26 +298,17 @@ def main() -> int:
     results: dict[str, dict] = {}
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
-    for hut in huts:
-        hid = str(hut.get("id") or "").strip()
-        urls = [u for u in ([hut.get("url")] + list(hut.get("pagine") or [])) if u]
-        if not hid or not urls:
-            continue
+    huts = [h for h in huts if str(h.get("id") or "").strip() and hut_urls(h)]
+    log(f"Leggo {len(huts)} rifugi con {WORKERS} download in parallelo…")
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        downloads = list(pool.map(download, huts))
+
+    for hut, (texts, blocked) in zip(huts, downloads):
+        hid = str(hut["id"]).strip()
+        urls = hut_urls(hut)
         old = previous.get(hid)
         base = {"nome": clean_text(str(hut.get("nome", "")), 120), "url": urls[0], "osm": hut.get("osm")}
 
-        # 1-2. download
-        texts = []
-        blocked = False
-        for url in urls[:3]:
-            if not allowed_by_robots(url):
-                blocked = True
-                continue
-            try:
-                texts.append(fetch_text(url))
-            except Exception as err:  # noqa: BLE001 - un sito rotto non deve fermare gli altri
-                log(f"[{hid}] download fallito {url}: {err}")
-            time.sleep(REQUEST_PAUSE_S)
         full = "\n".join(texts)
         if not full:
             if old:

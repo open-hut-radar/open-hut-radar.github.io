@@ -6,6 +6,7 @@ Trova i rifugi di montagna aperti **adesso** o **nel giorno della tua gita**.
 
 ## Come funziona
 
+- Di base la mappa mostra solo rifugi e bivacchi **CAI** (SAT inclusa); togli "Solo CAI" per vedere anche gli altri.
 - Sposta la mappa su una zona (o cerca un luogo, o usa "Vicino a me") e premi **Cerca rifugi in quest'area**.
 - Il sito chiede a [OpenStreetMap](https://www.openstreetmap.org) (tramite l'API Overpass) i rifugi
   (`tourism=alpine_hut`) e i bivacchi (`tourism=wilderness_hut`) dell'area visibile.
@@ -36,8 +37,10 @@ senza pubblicare (e GitHub ti avvisa).
 
 ### Attivazione
 
-1. Riempi l'elenco dei rifugi: **Actions → "Aggiungi rifugi da OpenStreetMap" → Run workflow**,
-   indicando la zona (`sud,ovest,nord,est`). Puoi anche modificare `data/rifugi.json` a mano
+1. Riempi l'elenco dei rifugi CAI: **Actions → "Aggiorna elenco rifugi CAI da OpenStreetMap" → Run workflow**,
+   con zona `IT` (tutta Italia) oppure un riquadro `sud,ovest,nord,est`. Sono considerati CAI i rifugi il cui
+   gestore o proprietario su OSM contiene CAI, Club Alpino Italiano o SAT; le voci che non lo sono più vengono tolte
+   (tranne quelle segnate `"manuale": true`). Puoi anche modificare `data/rifugi.json` a mano
    (per un rifugio puoi aggiungere `"pagine": ["https://.../orari"]` se le date sono in un'altra pagina).
 2. Per un primo giro senza aspettare lunedì: **Actions → "Aggiorna aperture dai siti dei rifugi" → Run workflow**.
 

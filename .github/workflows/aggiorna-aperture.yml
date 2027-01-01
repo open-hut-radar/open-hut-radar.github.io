@@ -15,7 +15,7 @@ concurrency:
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     permissions:
       contents: write   # solo per il commit finale di data/
     steps:
@@ -39,4 +39,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           git commit -m "Dati: aggiornamento aperture $(date -u +%Y-%m-%d)"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4; do
+            git pull --rebase "$remote" main && git push "$remote" HEAD:main && exit 0
+            echo "Push non riuscito, riprovo tra $((i * 10)) secondi…"; sleep $((i * 10))
+          done
+          exit 1

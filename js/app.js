@@ -9,13 +9,15 @@
   ];
   const NOMINATIM = 'https://nominatim.openstreetmap.org/search';
   const MIN_SCAN_ZOOM = 9;
+  // Gestore o proprietario CAI (SAT = sezione trentina del CAI). Stessa regola di scripts/seed_from_osm.py.
+  const CAI_RE = /(^|[^a-z])(cai|sat)([^a-z]|$)|club alpino italiano|alpinisti tridentini/i;
   const DEFAULT_VIEW = { lat: 46.53, lon: 11.85, zoom: 11 }; // Dolomiti
 
   const $ = (id) => document.getElementById(id);
   const els = {
     list: $('list'), summary: $('summary'), toast: $('toast'), panel: $('panel'),
     handle: $('panel-handle'), when: $('when-input'), now: $('now-btn'),
-    onlyOpen: $('only-open'), bivouacs: $('show-bivouacs'), scan: $('scan-btn'),
+    onlyOpen: $('only-open'), onlyCai: $('only-cai'), bivouacs: $('show-bivouacs'), scan: $('scan-btn'),
     locate: $('locate-btn'), searchForm: $('search-form'), searchInput: $('search-input'),
   };
 
@@ -93,6 +95,7 @@
       renderMarkers();
       renderList();
       if (!state.huts.length) toast('Nessun rifugio trovato in quest\'area.');
+      else if (els.onlyCai.checked && !state.huts.some((h) => h.cai)) toast('Nessun rifugio CAI in quest\'area: togli “Solo CAI” per vedere gli altri.');
     } catch (err) {
       if (err.name === 'AbortError') return;
       console.error(err);
@@ -130,6 +133,7 @@
       lat, lon,
       tags: e.tags,
       kind: e.tags.tourism === 'wilderness_hut' ? 'bivouac' : 'hut',
+      cai: CAI_RE.test(e.tags.operator || '') || CAI_RE.test(e.tags.owner || ''),
     };
   }
 
@@ -234,6 +238,7 @@
   function visibleHuts() {
     return state.huts.filter((h) =>
       (els.bivouacs.checked || h.kind !== 'bivouac') &&
+      (!els.onlyCai.checked || h.cai) &&
       (!els.onlyOpen.checked || h.result.status === 'open')
     );
   }
@@ -357,6 +362,7 @@
   /* ---------- Controls ---------- */
   els.scan.addEventListener('click', scan);
   els.onlyOpen.addEventListener('change', () => { renderMarkers(); renderList(); });
+  els.onlyCai.addEventListener('change', () => { renderMarkers(); renderList(); });
   els.bivouacs.addEventListener('change', () => { renderMarkers(); renderList(); });
 
   els.when.addEventListener('change', () => {

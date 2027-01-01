@@ -1,12 +1,12 @@
-name: Aggiungi rifugi da OpenStreetMap
+name: Aggiorna elenco rifugi CAI da OpenStreetMap
 
 on:
   workflow_dispatch:
     inputs:
       bbox:
-        description: "Zona: sud,ovest,nord,est (es. Dolomiti 46.2,11.0,46.9,12.6). Più zone separate da spazio."
+        description: "Zona: IT per tutta Italia (anche CH, AT, FR, SI), oppure sud,ovest,nord,est. Più zone separate da spazio."
         required: true
-        default: "46.2,11.0,46.9,12.6"
+        default: "IT"
 
 permissions:
   contents: read
@@ -26,7 +26,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Scarica rifugi con sito web
+      - name: Scarica rifugi CAI con sito web
         env:
           BBOX: ${{ inputs.bbox }}   # passato come variabile, mai inserito nel comando
         run: |
@@ -37,9 +37,14 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- data/rifugi.json; then echo "Nessun rifugio nuovo."; exit 0; fi
+          if git diff --quiet -- data/rifugi.json; then echo "Elenco invariato."; exit 0; fi
           git config user.name "open-hut-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/rifugi.json
-          git commit -m "Dati: nuovi rifugi da OpenStreetMap"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+          git commit -m "Dati: elenco rifugi CAI da OpenStreetMap"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for i in 1 2 3 4; do
+            git pull --rebase "$remote" main && git push "$remote" HEAD:main && exit 0
+            echo "Push non riuscito, riprovo tra $((i * 10)) secondi…"; sleep $((i * 10))
+          done
+          exit 1
