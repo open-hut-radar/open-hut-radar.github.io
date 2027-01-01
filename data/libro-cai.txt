@@ -11,18 +11,18 @@
 102 Francesco Chiarella - Amiante
 88 Crête Sèche
 97 Cesare Dalmazzi
-101 Alberto Deffeyes
+101 Alberto Deffeyes | way/136187621
 95 Francesco Gonella
 100 Giovanni Gnifetti
 87 Ottorino Mezzalama
-98 Monte Bianco - CAI UGET
+98 Monte Bianco - CAI UGET | node/353085969
 89 Alessandro Nacamuli - Col Collon
 99 Quintino Sella al Felik
 94 Quintino Sella al Monte Bianco
 91 Vittorio Sella
 92 Elisabetta Soldini Montanaro
 104 Teodulo
-96 Torino
+96 Torino | way/148212583
 103 Vittorio Emanuele II
 
 ## Piemonte
@@ -38,7 +38,7 @@
 190 Giovanni Barba - Luciano Ferrero
 141 Battaglione Alpini Monte Granero
 158 Severino Bessone al Lago Verde
-131 Dante Livio Bianco
+131 Dante Livio Bianco | way/152009066
 193 Boffalora - Paolo Majerna
 182 Primo Bonasson
 129 Lorenzo Bozano
@@ -57,7 +57,7 @@
 164 Città di Novara
 150 Coazze al Ciargiur
 109 Agostino e Delfo Coda
-186 Anna Crespi Calderini
+186 Anna Crespi Calderini | way/152019843
 184 Pietro Crosta
 154 Paolo Daviso
 133 De Alexandris - Foches
@@ -70,7 +70,7 @@
 112 Gardetta
 113 Piero Garelli
 136 Bartolomeo Gastaldi
-159 GEAT
+159 GEAT | way/108801928
 117 Genova - Bartolomeo Figari
 146 Guglielmo Jervis
 139 Willy Jervis al Prà
@@ -88,7 +88,7 @@
 111 Alberto Morgantini
 145 Guido Muzio
 156 Noaschetta
-176 Gaspare Oberto - Paolo Maroli
+176 Gaspare Oberto - Paolo Maroli | node/9427942453
 188 Francesco Pastore
 173 Pian Cavallone
 147 Pian della Ballotta
@@ -120,7 +120,7 @@
 197 Antonio Devoto - Passo del Bocco
 199 Patrick Gambino
 201 Grai - Silvio Lepanto
-198 Parco dell'Antola
+198 Parco dell'Antola | way/204444002
 203 Pian delle Bosse
 202 Sanremo
 
@@ -133,7 +133,7 @@
 247 Bocca di Trat - Nino Pernici
 228 Boè
 217 Bolzano
-209 Cesare Calciati al Tribulaun
+209 Cesare Calciati al Tribulaun | node/9917807792
 221 Umberto Canziani
 238 Carè Alto - Dante Ongari
 230 Casarota - Livio Ciola
@@ -142,12 +142,12 @@
 213 Chiusa al Campaccio
 260 Ciampedie
 239 Cima d'Asta - Ottone Brentari
-211 Città di Bressanone alla Plose
+211 Città di Bressanone alla Plose | node/439594940
 208 Corno del Renon
-210 Cremona
+210 Cremona | node/9917807793
 248 Finonchio - Fratelli Filzi
 223 Mario Fraccaroli
-245 Grostè - Giorgio Graffer
+245 Grostè - Giorgio Graffer | node/6592652529
 215 Franz Kostner al Vallon
 216 Antonio Locatelli - Sepp Innerkofler
 253 Mandron - Città di Trento
@@ -178,7 +178,7 @@
 232 Val di Fumo
 252 Velo della Madonna
 222 Venna alla Gerla - Europa
-236 Vioz - Mantova
+236 Vioz - Mantova | way/76139910
 254 XII Apostoli - Fratelli Garbari
 
 ## Veneto
@@ -210,7 +210,7 @@
 289 Pier Fortunato Calvi
 271 Pietro Galassi
 288 San Marco
-295 Enrico Scarpa - Ohannés Gurekian
+295 Enrico Scarpa - Ohannés Gurekian | way/199056277
 293 Carlo e Massimo Semenza
 269 Settimo Alpini
 284 Sommariva al Pramperet
@@ -254,14 +254,14 @@
 382 Giovanni Bertacchi
 365 Bietti-Buzzi
 378 Roberto Bignami
-361 Arnaldo Bogani - Monza
-398 Carlo Bosio e Anna Bosio Galli
+361 Arnaldo Bogani - Monza | way/63499531
+398 Carlo Bosio e Anna Bosio Galli | way/151537260
 345 Bozzi Angelino
 393 Cesare Branca
 385 Luigi Brasca
 366 Luigi Brioschi
 362 Giuseppe Buzzoni
-389 Capanna Vetta di Rhon
+389 Capanna Vetta di Rhon | way/178842971
 370 Amerino Caprari
 379 Carate Brianza
 394 Gianni Casati - Alessandro Guasti
@@ -274,7 +274,7 @@
 357 Cristè
 333 Antonio Curò
 384 Bruno De Dosso
-404 Giulio De Grandi Adamoli
+404 Giulio De Grandi Adamoli | way/99614976
 372 Mario Del Grande - Remo Camerini
 387 Ottorino Donati
 377 Enrico Falck
@@ -306,7 +306,7 @@
 326 Rino Olmo
 399 Antonio Omio
 354 Palanzone
-388 Pesciöla
+388 Pesciöla | way/306575934
 391 Carlo Piatti - Emilio Castelli
 351 Giorgio Pirlo
 395 Pizzini-Frattola
@@ -343,7 +343,7 @@
 422 Luigi Pacini
 423 Portafranca
 415 Adelmo Puliti
-414 Enrico Rossi alla Pania
+414 Enrico Rossi alla Pania | way/252694007
 
 ## Umbria
 428 Buca d'Ansciano
@@ -351,7 +351,7 @@
 
 ## Marche
 432 Fratelli Cioci
-431 Mario Paci
+431 Mario Paci | way/151770924
 
 ## Lazio
 436 Massimo Rinaldi
