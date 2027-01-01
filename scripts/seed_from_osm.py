@@ -29,6 +29,7 @@ HUTS_FILE = ROOT / "data" / "rifugi.json"
 ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
 ]
 USER_AGENT = "OpenHutRadarBot/1.0 (+https://open-hut-radar.github.io)"
 COUNTRY_RE = re.compile(r"^[A-Z]{2}$")
@@ -40,9 +41,9 @@ MAX_BBOX_DEG2 = 4.0  # evita richieste enormi a Overpass
 
 def overpass(query: str) -> dict:
     last = None
-    for attempt in range(3):  # errori di rete momentanei: riprova con pause crescenti
+    for attempt in range(5):  # rete o server sovraccarichi: riprova con pause crescenti (fino a ~10 minuti)
         if attempt:
-            time.sleep(30 * attempt)
+            time.sleep(60 * attempt)
         for url in ENDPOINTS:
             try:
                 body = urllib.parse.urlencode({"data": query}).encode()
