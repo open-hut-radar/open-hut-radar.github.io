@@ -99,11 +99,7 @@ def read_book() -> list[dict]:
 
 def fetch_region(code: str) -> list[dict]:
     q = (f'[out:json][timeout:180];area["ISO3166-2"="{code}"]->.r;'
-         '(nwr(area.r)["tourism"~"^(alpine_hut|wilderness_hut)$"];'
-         # rifugi segnati su OSM in altro modo (albergo, ristorante, edificio) ma chiamati "Rifugio ..."
-         'nwr(area.r)["name"~"^(rifugio|capanna|rif\\.)",i]["tourism"];'
-         'nwr(area.r)["name"~"^(rifugio|capanna|rif\\.)",i]["amenity"];'
-         'nwr(area.r)["name"~"^(rifugio|capanna|rif\\.)",i]["building"];);out center tags;')
+         'nwr(area.r)["tourism"~"^(alpine_hut|wilderness_hut)$"];out center tags;')
     huts = []
     for el in overpass(q).get("elements", []):
         tags = el.get("tags", {})
