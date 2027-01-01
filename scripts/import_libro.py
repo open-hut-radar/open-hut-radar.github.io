@@ -44,7 +44,7 @@ NAME_KEYS = ("name", "official_name", "name:it", "name:de", "alt_name", "old_nam
 STOP = {
     "rifugio", "rif", "refuge", "refugio", "capanna", "cap", "casa", "baita", "hutte", "haus", "schutzhutte",
     "bivacco", "cai", "sez", "sezione", "sat", "al", "alla", "alle", "all", "ai", "agli", "di", "del", "della",
-    "dei", "delle", "d", "e", "ed", "in", "a", "la", "lo", "il", "l", "gli", "le", "i", "zum", "zur", "der", "die",
+    "dei", "delle", "d", "da", "de", "e", "ed", "in", "a", "la", "lo", "il", "l", "gli", "le", "i", "zum", "zur", "der", "die",
 }
 # parole troppo comuni per bastare da sole (luoghi generici e nomi di battesimo frequenti);
 # in più, conta come comune ogni parola che compare in molti nomi di rifugi OSM
@@ -121,12 +121,19 @@ def same(book_tok: str, cand_tok: str) -> bool:
     return book_tok == cand_tok or (len(cand_tok) == 1 and book_tok.startswith(cand_tok))
 
 
-def score(book_name: str, hut: dict) -> tuple[float, float, float]:
-    """(punteggio, copertura del nome del libro, precisione sul nome OSM), sulla variante migliore."""
-    parts = [tokens(p) for p in re.split(r"\s+-\s+", book_name)]
+# separano il nome del rifugio da altri nomi o dal luogo: "Garibaldi al Gran Sasso", "Treviso in Val Canali"
+PART_SEP = re.compile(r"\s+-\s+|\s+(?:al|alla|alle|ai|agli|in)\s+|\s+all['’]", re.I)
+
+
+def score(book_name: str, hut: dict) -> tuple[float, float, float, bool]:
+    """(punteggio, copertura del nome del libro, precisione sul nome OSM, solo_nomi_principali)
+    sulla variante migliore. solo_nomi_principali: il nome OSM usa solo parole del libro
+    e quelle rare sono tutte "principali" (l'ultima di ogni parte: cognomi, nome del luogo)."""
+    parts = [tokens(p) for p in PART_SEP.split(book_name)]
     parts = [p for p in parts if p] or [tokens(book_name)]
     whole = [t for p in parts for t in p]
-    best = (0.0, 0.0, 0.0)
+    mains = {p[-1] for p in parts}
+    best = (0.0, 0.0, 0.0, False)
     for cand in hut["variants"]:
         # serve almeno una parola vera in comune (non basta un'iniziale puntata)
         exact = [c for c in cand if len(c) >= 3 and c in whole and c not in COMMON]
@@ -139,7 +146,8 @@ def score(book_name: str, hut: dict) -> tuple[float, float, float]:
             if not any(c in group for c in exact) or (cov < 0.99 and prec < 0.5):
                 continue
             s = cov + prec + 0.1 * len(group) / len(whole) - (0.2 if hut["bivacco"] else 0)
-            best = max(best, (s, cov, prec))
+            main_only = prec >= 0.99 and all(c in mains for c in exact)
+            best = max(best, (s, cov, prec, main_only))
     return best
 
 
@@ -156,9 +164,9 @@ def choose(row: dict, region_huts: list[dict], all_huts: dict[str, dict]) -> dic
         fuori = True
     if not ranked:
         return {"esito": "non_trovato", "hut": None}
-    (s, cov, prec), hut = ranked[0]
+    (s, cov, prec, main_only), hut = ranked[0]
     margin = s - ranked[1][0][0] if len(ranked) > 1 else 1.0
-    sure = cov >= SURE_COVERAGE and prec >= SURE_PRECISION and margin >= SURE_MARGIN
+    sure = margin >= SURE_MARGIN and ((cov >= SURE_COVERAGE and prec >= SURE_PRECISION) or main_only)
     alt = [h["tags"].get("name") for _, h in ranked[1:3]]
     return {"esito": "sicuro" if sure else "da_verificare", "hut": hut, "fuori_regione": fuori, "punti": s,
             "alternative": [a for a in alt if a]}
